@@ -150,6 +150,24 @@ export function normalizeAircraft(scene, dims, yaw = 0) {
 }
 
 /**
+ * 无 UV 网格的兜底材质:保留底色/双面/粗糙度,去掉全部贴图并按不透明渲染。
+ * three.js 对缺失的 uv 属性按常量 (0,0) 采样,整段网格只会取到贴图左上角那一个纹素——
+ * FG 系 .ac 转换的 11 款里有 35 个图元缺 UV:a310 左上角纹素透明(材质又是 BLEND)→ 整机隐形;
+ * b722 左上角纹素是深色 → 整架发黑。真正的修复在转换器补 UV,这里先保证飞机看得见。
+ */
+function untexturedFallback(src, cache) {
+  if (!cache.has(src)) {
+    const m = src.clone();
+    for (const key of ['map', 'normalMap', 'roughnessMap', 'metalnessMap', 'emissiveMap', 'alphaMap', 'aoMap']) m[key] = null;
+    m.transparent = false;
+    m.depthWrite = true;
+    m.needsUpdate = true;
+    cache.set(src, m);
+  }
+  return cache.get(src);
+}
+
+/**
  * 真实模型通道:返回与 buildAircraft 兼容的接口。
  * 动画:GLB 自带动画则播放(风扇/舵面),否则静态;开关面板仅夜间模式生效。
  * @param {string} url GLB 地址(变体基础模型或涂装模型)
@@ -164,9 +182,17 @@ export async function buildGltfAircraftUrl(url, renderer, dims) {
 
   // 环境反射:GLB 材质接入 PMREM RoomEnvironment,观感与参数化通道一致
   const envMap = getEnvMap(renderer);
+  const fallback = new Map(); // 原材质 → 去 UV 兜底材质(本次构建内共享)
   scene.traverse((o) => {
-    const mats = Array.isArray(o.material) ? o.material : o.material ? [o.material] : [];
-    for (const m of mats) {
+    if (!o.isMesh) return;
+    const list = Array.isArray(o.material) ? o.material : o.material ? [o.material] : [];
+    if (o.geometry && !o.geometry.attributes.uv) {
+      for (let i = 0; i < list.length; i++) {
+        if (list[i].map) list[i] = untexturedFallback(list[i], fallback);
+      }
+      o.material = Array.isArray(o.material) ? list : list[0];
+    }
+    for (const m of list) {
       if ('envMap' in m) {
         m.envMap = envMap;
         m.envMapIntensity = 0.85;

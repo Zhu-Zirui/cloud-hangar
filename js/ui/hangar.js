@@ -1,11 +1,12 @@
 /**
  * ui/hangar.js — 机库首页(#/hangar)
- * hero 区:文案 + 3D 场景(场景基座 + 占位验证机 + 1.8m 人形剪影立牌)
- * 机队区:12 个机型卡片栅格(读 data/aircraft/*.json,P1 迁移完成)
+ * hero 区:文案 + 3D 场景(场景基座 + 真实 GLB 整机轮展 + 1.8m 人形剪影立牌)
+ * 机队区:机型卡片栅格(读 data/aircraft/*.json;封面为 dev/thumbs.html 离线渲染的真实模型缩略图)
  */
 import * as THREE from 'three';
 import { createSceneBase } from '../scene.js';
-import { loadAllVariants } from '../engine/aircraft.js';
+import { loadAllVariants, loadVariant } from '../engine/aircraft.js';
+import { buildGltfAircraft } from '../engine/gltfModel.js';
 import { getAllLiveries } from '../engine/livery.js';
 import { storeGet } from '../core/store.js';
 import { checkAchievements, RANKS } from './game.js';
@@ -61,7 +62,15 @@ const CARD_DESC = {
   b77w: '777 家族旗舰,全球最大双发客机,洲际航线绝对主力。',
 };
 
-/* 机型卡顶部:自绘民航客机俯视剪影(内联 SVG) */
+/* 首页 hero 轮展机型(点击切换、按需加载;必须是已有真实 GLB 的变体) */
+const HERO_PICKS = [
+  { id: 'b788', label: '787-8' },
+  { id: 'a359', label: 'A350-900' },
+  { id: 'b738', label: '737-800' },
+  { id: 'a388', label: 'A380' },
+];
+
+/* 机型卡封面缺失时的回退:自绘民航客机俯视剪影(内联 SVG) */
 const SILHOUETTE_SVG = `
 <svg viewBox="0 0 96 72" fill="none" stroke="currentColor" stroke-width="1.6"
      stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
@@ -73,70 +82,6 @@ const SILHOUETTE_SVG = `
   <rect x="19" y="36" width="6.5" height="9" rx="2.2"/>
   <rect x="70.5" y="36" width="6.5" height="9" rx="2.2"/>
 </svg>`;
-
-/* ---------- 占位验证机(P1 由 engine/ 参数化整机取代) ---------- */
-
-/** 胶囊机身 + 板状平直翼 + 垂尾/平尾 + 简易起落架,浅灰材质 */
-function buildPlaceholderPlane() {
-  const g = new THREE.Group();
-  const gray = new THREE.MeshStandardMaterial({ color: 0xd8dde3, roughness: 0.42, metalness: 0.22 });
-  const dark = new THREE.MeshStandardMaterial({ color: 0x39424d, roughness: 0.55, metalness: 0.35 });
-
-  // 机身:胶囊(半径 1.85m,柱段 33m → 全长约 36.7m,近似 737 级),机头朝 +Z
-  const fuselage = new THREE.Mesh(new THREE.CapsuleGeometry(1.85, 33, 10, 24), gray);
-  fuselage.geometry.rotateX(Math.PI / 2);
-  fuselage.position.y = 3.1;
-  g.add(fuselage);
-
-  // 机翼:板状平直翼(翼展 35m)
-  const wing = new THREE.Mesh(new THREE.BoxGeometry(35, 0.38, 3.4), gray);
-  wing.position.set(0, 2.7, 0.8);
-  g.add(wing);
-
-  // 平尾 + 垂尾
-  const hstab = new THREE.Mesh(new THREE.BoxGeometry(12.6, 0.3, 2.2), gray);
-  hstab.position.set(0, 3.7, -16.4);
-  const vstab = new THREE.Mesh(new THREE.BoxGeometry(0.34, 6.4, 4.3), gray);
-  vstab.position.set(0, 6.1, -16.6);
-  g.add(hstab, vstab);
-
-  // 发动机短舱(占位圆柱 ×2,含深色进气口环)
-  const podGeo = new THREE.CylinderGeometry(1.0, 0.92, 3.1, 20);
-  podGeo.rotateX(Math.PI / 2);
-  const ringGeo = new THREE.CylinderGeometry(0.86, 0.86, 0.14, 20);
-  ringGeo.rotateX(Math.PI / 2);
-  for (const sx of [-5.4, 5.4]) {
-    const pod = new THREE.Mesh(podGeo, gray);
-    pod.position.set(sx, 2.1, 1.0);
-    const ring = new THREE.Mesh(ringGeo, dark);
-    ring.position.set(sx, 2.1, 2.58);
-    g.add(pod, ring);
-  }
-
-  // 简易起落架:1 前支柱 + 2 主支柱,让占位机"落地"
-  const strutGeo = new THREE.CylinderGeometry(0.11, 0.11, 2.05, 10);
-  const wheelGeo = new THREE.CylinderGeometry(0.46, 0.46, 0.3, 16);
-  wheelGeo.rotateZ(Math.PI / 2); // 轮轴沿 X
-  for (const [gx, gz] of [[0, 12.2], [-1.95, -1.6], [1.95, -1.6]]) {
-    const strut = new THREE.Mesh(strutGeo, dark);
-    strut.position.set(gx, 1.03, gz);
-    const wheel = new THREE.Mesh(wheelGeo, dark);
-    wheel.position.set(gx, 0.46, gz);
-    g.add(strut, wheel);
-  }
-
-  // 机背红色防撞灯(闪烁,顺便验证动画循环)
-  const beacon = new THREE.Mesh(
-    new THREE.SphereGeometry(0.11, 10, 8),
-    new THREE.MeshStandardMaterial({ color: 0xff4444, emissive: 0xff2020, emissiveIntensity: 2 }),
-  );
-  beacon.name = 'beacon';
-  beacon.position.set(0, 5.0, -6);
-  g.add(beacon);
-
-  g.traverse((o) => { if (o.isMesh) o.castShadow = true; });
-  return g;
-}
 
 /** 1.8m 人形剪影立牌:Canvas 画剪影,双面贴片,旁置对比比例 */
 function buildHumanStandee() {
@@ -171,43 +116,17 @@ function buildHumanStandee() {
   return standee;
 }
 
-/** 机库内悬浮标签 Sprite(Canvas 文字) */
-function buildLabelSprite(text) {
-  const cv = document.createElement('canvas');
-  cv.width = 640;
-  cv.height = 150;
-  const ctx = cv.getContext('2d');
-  ctx.beginPath();
-  ctx.roundRect(8, 8, 624, 134, 26);
-  ctx.fillStyle = 'rgba(7,15,28,0.85)';
-  ctx.fill();
-  ctx.strokeStyle = 'rgba(56,189,248,0.85)';
-  ctx.lineWidth = 4;
-  ctx.stroke();
-  ctx.fillStyle = '#eaf3fc';
-  ctx.font = 'bold 56px "PingFang SC","Microsoft YaHei",sans-serif';
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
-  ctx.fillText(text, 320, 78);
-
-  const tex = new THREE.CanvasTexture(cv);
-  tex.colorSpace = THREE.SRGBColorSpace;
-  const sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false }));
-  sprite.renderOrder = 999;
-  sprite.scale.set(11, 11 * 150 / 640, 1); // 保持画布宽高比
-  return sprite;
-}
-
 /* ---------- 页面渲染 ---------- */
 
 export function render(container) {
+  let disposed = false;
   container.innerHTML = `
   <div class="container">
     <section class="hero">
       <div class="hero-copy glass-card anim-fade-up">
         <div class="hero-en">AEROATLAS · CHINA CIVIL AVIATION 3D</div>
         <h1>AeroAtlas</h1>
-        <p class="hero-desc">高精度参数化还原中国各航司主力客机与国产 C919:
+        <p class="hero-desc"><span id="hero-count">-- 款真实民航机型的 3D 模型:</span>
           360° 赏机、切换真实涂装、点选部件学知识——你的私人民航图鉴机库。</p>
         <div class="hero-chips">
           <span class="chip">360° 赏机</span><span class="chip">涂装切换</span>
@@ -222,16 +141,19 @@ export function render(container) {
       </div>
       <div class="hero-stage glass-card hud-frame anim-fade-up anim-delay-1">
         <div class="stage-3d" id="hero-3d"></div>
-        <div class="stage-flag">PLACEHOLDER · 占位机,P1 替换</div>
+        <div class="stage-pick" id="hero-pick" role="group" aria-label="切换展示机型"></div>
+        <div class="stage-name" id="hero-name"></div>
+        <div class="v-loading" id="hero-loading"><div class="ring"></div>整机总装中…</div>
         <div class="stage-hint">
           <span>拖拽 旋转</span><span>滚轮 缩放</span><span>右键 平移</span>
         </div>
+        <a class="btn btn-primary btn-sm stage-enter" id="hero-enter" href="#/aircraft/b788">进入机库 →</a>
       </div>
     </section>
 
     <section id="fleet">
       <h2 class="section-title">机队图鉴
-        <span class="sub">FLEET · 12 VARIANTS · 点击卡片进入机库</span>
+        <span class="sub" id="fleet-sub">FLEET · -- VARIANTS · 点击卡片进入机库</span>
       </h2>
       <div class="grid grid-cards" id="fleet-cards">
         <div class="v-loading" style="grid-column:1/-1;position:static;padding:40px 0"><div class="ring"></div>加载机型数据…</div>
@@ -248,12 +170,16 @@ export function render(container) {
   }
   checkAchievements().catch(() => {});
 
-  /* 机队卡片:异步读全量变体 JSON;涂装角标读 liveries.json(可切换涂装数) */
-  let disposed = false;
+  /* 机队卡片:异步读全量变体 JSON;涂装角标读 liveries.json(可切换涂装数);
+     机型数量回填 hero 文案与标题(不再写死) */
   Promise.all([loadAllVariants(), getAllLiveries().catch(() => ({ liveries: [] }))]).then(([variants, lv]) => {
     if (disposed) return;
     const wrap = container.querySelector('#fleet-cards');
     if (!wrap) return;
+    const countEl = container.querySelector('#hero-count');
+    const subEl = container.querySelector('#fleet-sub');
+    if (countEl) countEl.textContent = `${variants.length} 款真实民航机型的 3D 模型:`;
+    if (subEl) subEl.textContent = `FLEET · ${variants.length} VARIANTS · 点击卡片进入机库`;
     const lvCount = {};
     for (const l of lv.liveries) lvCount[l.variant] = (lvCount[l.variant] || 0) + 1;
     const exploredN = (storeGet('exploredParts', []) || []).length;   // P3 部件打卡进度
@@ -263,42 +189,116 @@ export function render(container) {
       const seenN = vLv.filter((l) => seenLv.has(l.id)).length;
       return `
       <article class="ac-card glass-card anim-fade-up anim-delay-${(i % 3) + 1}">
-        <div class="collect-badge" title="该机型涂装收集进度(看过即点亮)"><span class="dot"></span>涂装 ${seenN}/${vLv.length}</div>
-        <div class="livery-badge" title="该机型可选涂装数量(含原厂)">涂装 ×${vLv.length}</div>
-        <div class="parts-badge" title="部件图鉴探索进度(共 30 项)">部件 ${exploredN}/30</div>
-        <div class="ac-family">${v.familyCn}</div>
+        <div class="ac-art">
+          <img class="ac-thumb" src="assets/thumbs/${v.id}.webp" alt="" loading="lazy" decoding="async" width="640" height="400">
+          <span class="art-badges">
+            <span class="parts-badge" title="部件图鉴探索进度(共 30 项)">部件 ${exploredN}/30</span>
+            <span class="livery-badge" title="该机型可选涂装数量(含原厂)">涂装 ×${vLv.length}</span>
+          </span>
+        </div>
+        <div class="ac-meta">
+          <span class="ac-family">${v.familyCn}</span>
+          <span class="collect-badge" title="该机型涂装收集进度(看过即点亮)"><span class="dot"></span>涂装 ${seenN}/${vLv.length}</span>
+        </div>
         <h3>${v.cnName.replace(/^空客 |^波音 |^中国商飞 /, '')}</h3>
-        <div class="ac-art">${SILHOUETTE_SVG}</div>
         <p class="ac-desc">${CARD_DESC[v.id] || ''}</p>
         <a class="btn btn-ghost btn-sm" href="#/aircraft/${v.id}">进入机库 →</a>
       </article>`;
     }).join('');
+    /* 封面缺失(新增机型尚未跑 dev/thumbs.html)时回退为剪影,不留破图 */
+    const tpl = document.createElement('template');
+    tpl.innerHTML = SILHOUETTE_SVG.trim();
+    wrap.querySelectorAll('.ac-thumb').forEach((img) => {
+      img.addEventListener('error', () => {
+        const art = img.closest('.ac-art');
+        art.classList.add('no-thumb');
+        img.replaceWith(tpl.content.firstElementChild.cloneNode(true));
+      }, { once: true });
+    });
   }).catch((err) => console.error('[hangar] 机型数据加载失败:', err));
 
-  /* 3D 场景:基座 + 占位验证机 + 剪影立牌 + 悬浮标签 */
+  /* 3D 场景:基座 + 真实 GLB 整机 + 剪影立牌 */
   const stageEl = container.querySelector('#hero-3d');
   const base = createSceneBase(stageEl, {
     cameraPos: [40, 12, 48],
     target: [0, 3.5, 0],
     minDistance: 12,
-    maxDistance: 150,
+    maxDistance: 260,
   });
-  base.scene.add(buildPlaceholderPlane());
-  base.scene.add(buildHumanStandee());
-  const label = buildLabelSprite('占位验证机 · P1 替换');
-  label.position.set(0, 11, 0);
-  base.scene.add(label);
+  const standee = buildHumanStandee();
+  base.scene.add(standee);
 
-  // 防撞灯闪烁(验证动画循环通、tick 可用)
-  const beacon = base.scene.getObjectByName('beacon');
-  base.addTick((_dt, t) => {
-    beacon.material.emissiveIntensity = Math.sin(t * 4.2) > 0.55 ? 3.4 : 0.3;
-  });
+  /* hero 真机轮展:默认首项,点机型标签按需加载替换;换机过程中旧机留在台上,不出现空场 */
+  const heroPick = container.querySelector('#hero-pick');
+  const heroName = container.querySelector('#hero-name');
+  const heroEnter = container.querySelector('#hero-enter');
+  const heroLoading = container.querySelector('#hero-loading');
+  heroPick.innerHTML = HERO_PICKS.map((p) => `<button type="button" data-id="${p.id}">${p.label}</button>`).join('');
+  const hero = { cur: null, tick: null, token: 0, id: null };
+
+  /* 取景:停机坪前左上方 3/4 视角。距离按"机长与翼展较大者"取,
+     保证自转一圈任何方位整机都在画面内(hero 舞台约 1.5:1) */
+  function frameHero(v) {
+    const R = Math.max(v.length, v.span) / 2;
+    const d = R * 2.8;
+    base.camera.position.set(d * 0.60, d * 0.30 + v.height * 0.5, d * 0.74);
+    base.controls.target.set(0, v.height * 0.42, 0);
+    base.controls.minDistance = R * 0.9;
+    base.controls.maxDistance = R * 7;
+    base.controls.update();
+  }
+
+  async function showHero(id) {
+    const token = ++hero.token;
+    hero.loadingId = id;
+    heroLoading.hidden = false;
+    try {
+      const info = await loadVariant(id);
+      const v = info && info.variant;
+      if (!v) throw new Error(`机型数据缺失:${id}`);
+      const ac = await buildGltfAircraft(id, base.renderer, { length: v.length, span: v.span, height: v.height });
+      if (disposed || token !== hero.token) { ac.dispose(); return; } // 已换机/已离开页面
+      if (hero.cur) {
+        base.removeTick(hero.tick);
+        base.scene.remove(hero.cur.root);
+        hero.cur.dispose();
+      }
+      hero.cur = ac;
+      hero.id = id;
+      base.scene.add(ac.root);
+      hero.tick = (dt, t) => ac.update(dt, t);
+      base.addTick(hero.tick);
+      frameHero(v);
+      standee.position.set(-(v.span / 2) - 6, 1.05, v.length * 0.18); // 人形立牌挪到左翼尖外
+      heroName.textContent = v.cnName;
+      heroEnter.href = `#/aircraft/${id}`;
+      heroPick.querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.id === id));
+      base.controls.autoRotate = true; // 换机后重新开始展示自转
+    } catch (err) {
+      console.error('[hangar] hero 机型加载失败:', err);
+      if (token === hero.token && !hero.cur) heroName.textContent = '机型数据加载失败,请刷新重试';
+    } finally {
+      if (token === hero.token && !disposed) { hero.loadingId = null; heroLoading.hidden = true; }
+    }
+  }
+  const onPick = (e) => {
+    const btn = e.target.closest('button[data-id]');
+    if (btn && btn.dataset.id !== hero.id && btn.dataset.id !== hero.loadingId) showHero(btn.dataset.id);
+  };
+  heroPick.addEventListener('click', onPick);
+  showHero(HERO_PICKS[0].id);
 
   // 无人操作时缓慢自转展示,用户接管即停
   base.controls.autoRotate = true;
   base.controls.autoRotateSpeed = 0.55;
   base.controls.addEventListener('start', () => { base.controls.autoRotate = false; });
+
+  /* hero 滚出视口或标签页隐藏时暂停渲染(真机比占位机重得多,空闲时不占 GPU) */
+  let inView = true;
+  const syncActive = () => base.setActive(inView && !document.hidden);
+  const io = new IntersectionObserver((entries) => { inView = entries[entries.length - 1].isIntersecting; syncActive(); });
+  io.observe(stageEl);
+  document.addEventListener('visibilitychange', syncActive);
 
   // "浏览机队"平滑滚动
   const btn = container.querySelector('#btn-goto-fleet');
@@ -306,10 +306,14 @@ export function render(container) {
   const onGoFleet = () => fleet.scrollIntoView({ behavior: 'smooth' });
   btn.addEventListener('click', onGoFleet);
 
-  // 清理:移除 DOM 监听 + 完整释放 3D 场景(防内存泄漏)
+  // 清理:移除 DOM 监听 + 完整释放 3D 场景(防内存泄漏);在途的换机请求返回后自行释放
   return () => {
     disposed = true;
+    hero.token++;
     btn.removeEventListener('click', onGoFleet);
+    heroPick.removeEventListener('click', onPick);
+    io.disconnect();
+    document.removeEventListener('visibilitychange', syncActive);
     base.dispose();
   };
 }

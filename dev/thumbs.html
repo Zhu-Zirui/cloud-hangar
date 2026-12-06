@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>AeroAtlas · 机型缩略图渲染台(开发工具)</title>
+  <!--
+    dev/thumbs.html — 批量渲染机队卡片缩略图(assets/thumbs/<变体>.webp)。
+    复用站点自己的加载管线(engine/aircraft.js + engine/gltfModel.js),姿态归一化与查看页一致。
+    用法:dev-server 起服务 → 打开 /dev/thumbs.html → window.__THUMBS.start(id) 逐个渲染,
+         轮询 __THUMBS.state(),done 后 __THUMBS.take() 取 dataURL 落盘。
+    新增/重转机型后重跑对应 id 即可;不进站点路由,仅开发期使用。
+  -->
+  <base href="../">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <style>
+    html, body { margin: 0; background: #0b1526; color: #eaf3fc; font: 13px/1.6 "PingFang SC", "Microsoft YaHei", sans-serif; }
+    #out { position: fixed; left: -2400px; top: 0; } /* 画布离屏摆放:只做渲染与 toDataURL 读回,不参与页面布局 */
+    pre { padding: 16px; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <div id="out"></div>
+  <pre id="log">机型缩略图渲染台 · window.__THUMBS = { ids, start(id), state(), take() }</pre>
+  <script type="module">
+    import * as THREE from 'three';
+    import { buildGltfAircraft } from '../js/engine/gltfModel.js';
+    import { loadVariant, VARIANT_ORDER } from '../js/engine/aircraft.js';
+
+    const W = 640, H = 400;        // 输出分辨率(卡片显示宽约 300 CSS px,高 DPR 屏仍清晰)
+    const MARGIN = 0.92;           // 角点最远落到视口半宽/半高的 92%
+    const QUALITY = 0.9;           // WebP 有损质量
+    /* 相机方位:机型归一化后机鼻 +Z。方位角自机鼻向左舷(+X)偏 38°、仰角 20° → 前左上方 3/4 展示视角 */
+    const AZ = THREE.MathUtils.degToRad(38), EL = THREE.MathUtils.degToRad(20);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+    renderer.setPixelRatio(1);
+    renderer.setSize(W, H);
+    renderer.setClearColor(0x000000, 0);          // 透明底:飞机抠像叠在深色卡片上
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.05;          // 与 scene.js 昼间一致
+
+    /* 灯光参数照搬 scene.js 昼间(主光 + 半球 + 环境),保证缩略图与站内观感同源 */
+    const scene = new THREE.Scene();
+    const sun = new THREE.DirectionalLight(0xfff2e0, 1.75);
+    sun.position.set(60, 80, 40);
+    scene.add(sun, new THREE.HemisphereLight(0xbfd9ff, 0x565b61, 0.75), new THREE.AmbientLight(0xdfe8f5, 0.12));
+    const camera = new THREE.PerspectiveCamera(30, W / H, 0.1, 2000);
+
+    /* 视线方向(目标 → 相机)及其相机右/上轴,用于包围盒角点的透视投影反解 */
+    const DIR = new THREE.Vector3(Math.sin(AZ) * Math.cos(EL), Math.sin(EL), Math.cos(AZ) * Math.cos(EL));
+    const RIGHT = new THREE.Vector3().crossVectors(DIR, new THREE.Vector3(0, 1, 0)).normalize();
+    const UP = new THREE.Vector3().crossVectors(RIGHT, DIR).normalize();
+
+    const TAN_V = Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2);
+    const TAN_H = TAN_V * camera.aspect;
+
+    /**
+     * 逐顶点收集(相机坐标:x=右,y=上,z=朝相机),以各网格中心的中位数为原点。
+     * 包围盒取景都偏小:整机盒的角点落在空处,合并式大网格(如 64×18×74m 的整机盒)同样如此;
+     * 只有真实顶点能给准边界。原点用中位数而非体积加权——大而空的网格会把加权中心拽偏,
+     * 再按权威尺寸的对角线设门限,剔除离体顶点(灯贴/天线/换算残留)。
+     */
+    function collectVerts(root, dims) {
+      root.updateMatrixWorld(true); // 深层级 GLB 逐网格取包围盒前必须先合成世界矩阵
+      const box = new THREE.Box3(), centers = [];
+      const meshes = [];
+      root.traverse((m) => {
+        if (!m.isMesh || !m.geometry || !m.geometry.attributes.position) return;
+        box.setFromObject(m);
+        if (box.isEmpty()) return;
+        centers.push(box.getCenter(new THREE.Vector3()));
+        meshes.push(m);
+      });
+      if (!meshes.length) return null;
+      const median = (axis) => centers.map((c) => c[axis]).sort((p, q) => p - q)[centers.length >> 1];
+      const center = new THREE.Vector3(median('x'), median('y'), median('z'));
+      const gate = 0.6 * Math.hypot(dims.span, dims.height, dims.length);
+      const gate2 = gate * gate;
+      const rx = [], uy = [], az = [];
+      const v = new THREE.Vector3();
+      for (const m of meshes) {
+        const pos = m.geometry.attributes.position;
+        for (let i = 0; i < pos.count; i++) {
+          v.fromBufferAttribute(pos, i).applyMatrix4(m.matrixWorld).sub(center);
+          if (v.lengthSq() > gate2) continue;
+          rx.push(v.dot(RIGHT)); uy.push(v.dot(UP)); az.push(v.dot(DIR));
+        }
+      }
+      return { center, rx, uy, az };
+    }
+
+    /**
+     * 相机位姿:目标点取顶点在画面内的中点;距离为各顶点约束 |x|/z ≤ MARGIN·tan(FOV/2)
+     * (对距离是线性的)的最大值——保证任何顶点都不出画。
+     */
+    function fitCamera(root, dims) {
+      const col = collectVerts(root, dims);
+      const { rx, uy, az } = col;
+      let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+      for (let i = 0; i < rx.length; i++) {
+        if (rx[i] < x0) x0 = rx[i]; if (rx[i] > x1) x1 = rx[i];
+        if (uy[i] < y0) y0 = uy[i]; if (uy[i] > y1) y1 = uy[i];
+      }
+      const mx = (x0 + x1) / 2, my = (y0 + y1) / 2;
+      let d = 0;
+      for (let i = 0; i < rx.length; i++) {
+        d = Math.max(d,
+          Math.abs(rx[i] - mx) / (MARGIN * TAN_H) + az[i],
+          Math.abs(uy[i] - my) / (MARGIN * TAN_V) + az[i]);
+      }
+      return { target: col.center.addScaledVector(RIGHT, mx).addScaledVector(UP, my), d, n: rx.length };
+    }
+
+    const state = { id: null, phase: 'idle', ms: 0, fit: null, error: null, url: null };
+
+    async function renderOne(id) {
+      Object.assign(state, { id, phase: 'loading', ms: 0, fit: null, error: null, url: null });
+      const t0 = performance.now();
+      let ac = null;
+      try {
+        const { variant: v } = await loadVariant(id);
+        ac = await buildGltfAircraft(id, renderer, { length: v.length, span: v.span, height: v.height });
+        scene.add(ac.root);
+        const size = new THREE.Box3().setFromObject(ac.root).getSize(new THREE.Vector3());
+        const { target, d, n } = fitCamera(ac.root, v);
+        camera.position.copy(target).addScaledVector(DIR, d);
+        camera.lookAt(target);
+        camera.updateMatrixWorld(true);
+        camera.updateProjectionMatrix();
+        renderer.render(scene, camera);
+        state.url = renderer.domElement.toDataURL('image/webp', QUALITY);
+        state.fit = { bbox: size.toArray().map((n) => +n.toFixed(1)), expected: [v.span, v.height, v.length], d: +d.toFixed(1), verts: n };
+        state.phase = 'done';
+      } catch (err) {
+        state.phase = 'error';
+        state.error = String((err && err.message) || err);
+      } finally {
+        if (ac) { scene.remove(ac.root); ac.dispose(); }
+        state.ms = Math.round(performance.now() - t0);
+        document.getElementById('log').textContent = `${state.id} · ${state.phase} · ${state.ms}ms${state.error ? ' · ' + state.error : ''}`;
+      }
+    }
+
+    document.getElementById('out').appendChild(renderer.domElement);
+    window.__THUMBS = {
+      ids: [...VARIANT_ORDER],
+      start: (id) => { renderOne(id); return true; },
+      state: () => ({ ...state, url: undefined }),
+      take: () => state.url,
+      takePng: () => renderer.domElement.toDataURL('image/png'), // 仅供人工目检(preserveDrawingBuffer 保住末帧)
+      /** 逐网格诊断(取景异常时排查用):世界包围盒中心/尺寸、三角形数、材质色 */
+      inspect: async (id) => {
+        const { variant: v } = await loadVariant(id);
+        const ac = await buildGltfAircraft(id, renderer, { length: v.length, span: v.span, height: v.height });
+        ac.root.updateMatrixWorld(true);
+        const box = new THREE.Box3(), out = [];
+        ac.root.traverse((m) => {
+          if (!m.isMesh || !m.geometry) return;
+          box.setFromObject(m);
+          const c = box.getCenter(new THREE.Vector3()).toArray().map((n) => +n.toFixed(1));
+          const s = box.getSize(new THREE.Vector3()).toArray().map((n) => +n.toFixed(1));
+          const g = m.geometry;
+          const mat = Array.isArray(m.material) ? m.material[0] : m.material;
+          out.push({ n: m.name.slice(0, 26), c, s, t: Math.round((g.index ? g.index.count : g.attributes.position.count) / 3), col: '#' + mat.color.getHexString(), map: !!(mat.map && mat.map.image),
+            mat: { transparent: mat.transparent, alphaTest: mat.alphaTest, opacity: mat.opacity, depthWrite: mat.depthWrite, side: mat.side, mapSize: mat.map && mat.map.image ? `${mat.map.image.width}x${mat.map.image.height}` : '-' } });
+        });
+        return out;
+      },
+    };
+  </script>
+</body>
+</html>

@@ -10,7 +10,7 @@ import { buildAircraft, loadVariant, VARIANT_ORDER } from '../engine/aircraft.js
 import { GLB_VARIANTS, buildGltfAircraft, buildGltfAircraftUrl } from '../engine/gltfModel.js';
 import { storeUpdate, storeSet } from '../core/store.js';
 import { checkAchievements } from './game.js';
-import { buildHangarEnv, registerHangarBrand } from '../engine/hangarEnv.js';
+import { buildHangarEnv, registerHangarBrand, HANGAR_BOUNDS } from '../engine/hangarEnv.js';
 import { buildHumanStandee, buildStairTruck, buildGroundRuler } from '../engine/details.js';
 import { getAllLiveries, liveriesForVariant } from '../engine/livery.js';
 import { createPartsLayer } from './parts.js';
@@ -198,6 +198,16 @@ export function render(container, params) {
     const hangar = buildHangarEnv(base.scene, base.renderer);
     hangar.setBrand(VARIANT_OEM[variantId] || 'boeing');
     run(() => hangar.dispose());
+
+    /* 相机离开机库壳体即隐藏钢架:侧视/俯视预设按约 2 倍机长取距,落在墙外或屋顶上方,
+       不剖切的话柱梁正好横在镜头与飞机之间(墙体屋面本就是单面,外部视角可穿透) */
+    const HB = HANGAR_BOUNDS;
+    let cutaway = false;
+    base.addTick(() => {
+      const p = base.camera.position;
+      const out = Math.abs(p.x) > HB.w / 2 || Math.abs(p.z) > HB.d / 2 || p.y > HB.h;
+      if (out !== cutaway) { cutaway = out; hangar.setCutaway(out); }
+    });
 
     /* P2 涂装库:航司品牌注册进机库环境(切换涂装时机库厂房品牌联动) */
     let LV_LIST = [], ALL_LV = { airlines: {} };

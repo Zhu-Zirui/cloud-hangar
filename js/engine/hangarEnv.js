@@ -9,12 +9,17 @@
  *   registerHangarBrand(def) 注册航司品牌(logoUrl 指向 assets/logos/<航司>.png);
  *   env.setBrand(key) 切换 —— 品牌面板/柱幅/门楣色带随之更换。
  *   切换涂装时由涂装层调用 setBrand(<航司>);未注册航司的涂装回退 boeing/airbus 厂房。
+ * 剖切 API(P15):env.setCutaway(on) 隐藏/恢复柱梁等实心盒体,查看页在相机离开壳体时调用;
+ *   壳体外形见导出的 HANGAR_BOUNDS。
  */
 import * as THREE from 'three';
 
 /* 内部尺寸(米):宽 120(X ±60)/ 深 156(Z ±78)/ 高 34。容纳 747-8(翼展 68.4)余量充足 */
 const W = 120, D = 156, H = 34;
 const DOOR_W = 72, DOOR_H = 24; // 后墙大门(x ±36)
+
+/** 壳体外形(米):查看页据此判断相机是否已离开机库,需要剖切 */
+export const HANGAR_BOUNDS = { w: W, d: D, h: H };
 
 /* 品牌注册表:P2 航司涂装上线后由 registerHangarBrand 追加 */
 export const HANGAR_BRANDS = {
@@ -380,6 +385,13 @@ export function buildHangarEnv(scene, renderer) {
   }
   group.add(lamps);
 
+  /* 剖切:相机在壳体之外(侧视/俯视等远距预设落在墙外或屋顶上方)时隐藏实心盒体。
+     墙体屋面本就是单面,外部视角自然穿透;柱/梁/檩/门板/灯具是实心的,不隐藏会横在镜头与飞机之间 */
+  const solids = [cols, beams, purlins, slats, lamps];
+  function setCutaway(on) {
+    for (const m of solids) m.visible = !on;
+  }
+
   /* 夜间点光(不投影,6 盏) */
   const pointLights = [];
   for (const z of [-45, 0, 45]) for (const x of [-20, 20]) {
@@ -471,6 +483,7 @@ export function buildHangarEnv(scene, renderer) {
     group,
     setNight,
     setBrand,
+    setCutaway,
     dispose() {
       disposed = true;
       scene.remove(group);

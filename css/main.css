@@ -1458,3 +1458,91 @@ button { font-family: inherit; }
 .hero-copy h1 {
   font-family: 'Saira', 'Bahnschrift', var(--font);
 }
+
+/* ============================================================
+   §P15 首页真机 hero / 机队卡片缩略图 / 查看页取景适配
+   只在文件末尾追加;与上文冲突时靠同等或更高优先级覆盖
+   ============================================================ */
+
+/* ---------- 首页 hero:机型切换标签 / 当前机型名 / 进场按钮 / 加载态 ---------- */
+.stage-pick {
+  position: absolute; left: 14px; top: 12px; z-index: 5;
+  display: flex; gap: 6px; flex-wrap: wrap;
+}
+.stage-pick button {
+  font-family: var(--mono); font-size: 11.5px; letter-spacing: 1px;
+  color: var(--ink-dim); padding: 5px 11px; border-radius: 999px;
+  background: rgba(4, 12, 24, 0.62); border: 1px solid var(--line-strong);
+  cursor: pointer; transition: color .2s, border-color .2s, background .2s;
+}
+.stage-pick button:hover { color: var(--ink); border-color: rgba(56, 189, 248, 0.5); }
+.stage-pick button.on {
+  color: #041018; background: linear-gradient(135deg, #4fc3f7, var(--accent));
+  border-color: transparent; font-weight: 600;
+}
+.stage-name {
+  position: absolute; right: 14px; top: 12px; z-index: 5;
+  font-size: 12px; letter-spacing: 1px; color: var(--ink);
+  padding: 5px 13px; border-radius: 999px;
+  background: rgba(4, 12, 24, 0.62); border: 1px solid var(--line);
+  pointer-events: none;
+}
+.stage-name:empty { display: none; }
+.stage-enter {
+  position: absolute; right: 14px; bottom: 12px; z-index: 5;
+  backdrop-filter: blur(8px);
+}
+#hero-loading { z-index: 6; background: rgba(11, 21, 38, 0.35); }
+#hero-loading[hidden] { display: none; } /* .v-loading 的 display:flex 会压过 UA 的 [hidden],须显式关闭 */
+
+/* ---------- 机队卡片:真实渲染缩略图 + 角标归位 ----------
+   三个角标来自三个不同阶段,原先都绝对定位:两个同占右上、一个盖住家族名 */
+.ac-card .ac-art {
+  position: relative; height: auto; display: block;
+  margin: -2px -4px 0;
+  border-radius: 10px;
+  background: radial-gradient(ellipse at 50% 55%, rgba(56, 189, 248, 0.10), transparent 68%);
+}
+.ac-card .ac-art img.ac-thumb {
+  display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: contain;
+  transition: transform .25s ease;
+}
+.ac-card:hover .ac-art img.ac-thumb { transform: scale(1.04); }
+.ac-card .ac-art.no-thumb { display: flex; align-items: center; justify-content: center; height: 96px; color: var(--accent); }
+.ac-card .ac-art.no-thumb svg { width: 96px; height: 72px; }
+.art-badges {
+  position: absolute; left: 8px; top: 8px;
+  display: flex; gap: 6px; flex-wrap: wrap;
+}
+.art-badges > span { position: static; } /* 叠在缩略图左上角的留白区(机头上方) */
+.ac-card .ac-meta {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  min-height: 22px;
+}
+.ac-card .ac-meta .collect-badge { position: static; flex: none; }
+
+/* ---------- 查看页:桌面端舞台吸顶常驻;窄屏网格不再被侧栏最小宽度撑开 ---------- */
+@media (min-width: 1081px) {
+  /* 原先舞台被右栏撑到 1000px 以上,底栏按钮落在首屏之外;改为随视口定高并吸顶 */
+  .viewer-main {
+    position: sticky; top: calc(var(--header-h) + 14px);
+    align-self: start;
+    height: calc(100vh - var(--header-h) - 36px);
+    min-height: 480px;
+  }
+}
+@media (max-width: 1080px) {
+  /* 1fr 的最小宽度是 auto,会被侧栏内容的 min-content 撑开导致整页横向溢出 */
+  .viewer-wrap { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 720px) {
+  .v-topbar { flex-wrap: wrap; }        /* 标题与角标分两行,不再被卡片裁掉 */
+  .v-chips { margin-left: 0; }
+  .stage-enter { bottom: 54px; }        /* 窄屏时让出底部的操作提示行 */
+}
+@media (max-width: 720px) {
+  .stage-name { top: 48px; }        /* 窄屏:机型名另起一行,不压住机型切换标签 */
+}
+@media (max-width: 1080px) {
+  .v-side .v-card { min-width: 0; } /* 涂装下拉框的固有宽度(最长选项的文字宽)会把卡片撑出屏幕 */
+}

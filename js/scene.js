@@ -248,15 +248,18 @@ export function createSceneBase(container, options = {}) {
   ro.observe(container);
   resize();
 
-  /* 动画循环:先跑页面注册的 tick,再更新控制器并渲染 */
+  /* 动画循环:先跑页面注册的 tick,再更新控制器并渲染。
+     setActive(false) 可暂停渲染(如 hero 滚出视口/标签页隐藏);时钟照常取样,恢复时 dt 不跳变 */
   const ticks = new Set();
   const clock = new THREE.Clock();
   let running = true;
+  let active = true;
   let rafId = 0;
   function frame() {
     if (!running) return;
     rafId = requestAnimationFrame(frame);
     const dt = clock.getDelta();
+    if (!active) return;
     for (const fn of ticks) fn(dt, clock.elapsedTime);
     controls.update();
     renderer.render(scene, camera);
@@ -290,6 +293,7 @@ export function createSceneBase(container, options = {}) {
     setNight, isNight: () => isNight,
     addTick: (fn) => ticks.add(fn),
     removeTick: (fn) => ticks.delete(fn),
+    setActive: (on) => { active = !!on; },
     dispose,
   };
 }
