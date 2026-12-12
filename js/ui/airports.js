@@ -40,7 +40,7 @@ function airlineLogo(liv, id) {
 /* ---------- 入口 ---------- */
 
 /* 分省视图的省级区域固定顺序(直辖市/省/自治区按习惯排序,港澳台殿后) */
-const PROV_ORDER = [
+export const PROV_ORDER = [
   '北京', '天津', '河北', '山西', '内蒙古', '辽宁', '吉林', '黑龙江',
   '上海', '江苏', '浙江', '安徽', '福建', '江西', '山东', '河南',
   '湖北', '湖南', '广东', '广西', '海南', '重庆', '四川', '贵州',
@@ -81,6 +81,8 @@ function renderIndex(container, list, liv) {
       <div class="ap-mode" role="tablist">
         <button class="v-chip btn-like ${mode === 'list' ? 'on' : ''}" data-m="list">列表模式</button>
         <button class="v-chip btn-like ${mode === 'map' ? 'on' : ''}" data-m="map">地图模式</button>
+        <a class="v-chip btn-like" href="#/footprint" title="在地图上打卡去过的机场">飞行足迹</a>
+        <a class="v-chip btn-like" href="#/range" title="某机型从某机场出发能飞多远">航程圈</a>
       </div>
     </header>
     ${mode === 'list' ? listHTML(list) : mapHTML(list)}  </div>`;
@@ -161,7 +163,7 @@ function provGroupsHTML(list) {
 }
 
 /** 详情路由键:优先 IATA;未获配三字码的机场(通航/在建)回退 ICAO 或中文名 */
-function apId(a) { return a.iata || a.icao || encodeURIComponent(a.cn); }
+export function apId(a) { return a.iata || a.icao || encodeURIComponent(a.cn); }
 
 function apCardHTML(a) {
   const isSeen = seenAirports().includes(apId(a));
@@ -442,11 +444,11 @@ function drawTerminalZone(ap) {
    视图三:地图模式(SVG 简化中国轮廓,含台湾岛与南海诸岛示意)
    ============================================================ */
 /** 简化投影:等经纬 + 中纬度横向压缩 */
-function toXY(lng, lat) { return [Math.round((lng - 73) * 8.7), Math.round((53.6 - lat) * 10.8)]; }
+export function toXY(lng, lat) { return [Math.round((lng - 73) * 8.7), Math.round((53.6 - lat) * 10.8)]; }
 function poly(pts) { return pts.map((p) => toXY(p[0], p[1]).join(',')).join(' '); }
 
 // 主大陆轮廓(粗折线,顺时针,自东北角起)
-const CHINA_MAIN = [
+export const CHINA_MAIN = [
   [134.3, 48.4], [131.0, 45.0], [130.6, 42.4], [124.4, 39.9], [121.2, 38.9], [120.9, 40.0],
   [121.5, 39.5], [122.0, 39.2], [121.2, 40.9], [119.5, 39.9], [117.8, 39.0], [118.9, 38.1],
   [119.2, 37.1], [120.7, 37.9], [122.5, 37.4], [120.5, 36.1], [119.3, 34.7], [120.9, 33.0],
@@ -459,17 +461,17 @@ const CHINA_MAIN = [
   [117.4, 46.6], [119.9, 46.7], [117.8, 49.5], [111.0, 50.0], [105.0, 51.8], [119.5, 53.5],
   [126.5, 53.3], [130.7, 48.9],
 ];
-const TAIWAN = [[121.8, 25.3], [122.0, 24.7], [121.3, 22.8], [120.7, 21.9], [120.2, 22.6], [120.1, 23.6], [121.0, 25.1]];
-const HAINAN = [[108.7, 19.9], [110.6, 20.0], [111.0, 19.6], [110.4, 18.6], [109.2, 18.3], [108.6, 19.3]];
+export const TAIWAN = [[121.8, 25.3], [122.0, 24.7], [121.3, 22.8], [120.7, 21.9], [120.2, 22.6], [120.1, 23.6], [121.0, 25.1]];
+export const HAINAN = [[108.7, 19.9], [110.6, 20.0], [111.0, 19.6], [110.4, 18.6], [109.2, 18.3], [108.6, 19.3]];
 // 南海诸岛示意(九段线简化弧 + 主要群岛点)
-const U_LINE = [
+export const U_LINE = [
   [108.0, 19.5], [107.5, 17.5], [107.8, 15.5], [108.2, 13.5], [109.0, 11.5], [110.0, 9.5],
   [110.8, 7.5], [112.3, 6.0], [114.0, 5.5], [115.8, 6.5], [117.5, 7.5], [118.0, 9.5],
   [118.8, 11.5], [119.2, 13.5], [119.8, 15.5], [120.3, 17.8], [121.0, 20.0], [121.5, 21.5],
 ];
-const SEA_POINTS = [[112.3, 16.8, '西沙群岛'], [117.7, 15.1, '黄岩岛'], [111.7, 12.3, '中沙群岛'], [114.3, 10.2, '南沙群岛'], [110.4, 8.5, '南沙群岛'], [115.5, 6.5, '曾母暗沙']];
+export const SEA_POINTS = [[112.3, 16.8, '西沙群岛'], [117.7, 15.1, '黄岩岛'], [111.7, 12.3, '中沙群岛'], [114.3, 10.2, '南沙群岛'], [110.4, 8.5, '南沙群岛'], [115.5, 6.5, '曾母暗沙']];
 
-function insetXY(lng, lat) { return [Math.round(398 + (lng - 106) * 8.4), Math.round(548 - (lat - 2) * 6.9)]; }
+export function insetXY(lng, lat) { return [Math.round(398 + (lng - 106) * 8.4), Math.round(548 - (lat - 2) * 6.9)]; }
 
 function mapHTML(list) {
   const [tx, ty] = [0, 0]; // viewBox 原点即投影原点

@@ -2,6 +2,9 @@
  * main.js — 启动 + hash 路由
  * 路由表:#/hangar(默认) #/aircraft/<variantId> #/airports #/wiki #/game
  *         #/login #/register #/account(本机账号) #/terms #/privacy #/cookies(法律文档) #/links(友情链接)
+ *         #/compare(机型对比) #/cabin(舱内漫游)
+ *         P16:#/spotter(辨机指南) #/timeline(客机时间线) #/engines(发动机图鉴) #/airlines(航司图鉴)
+ *             #/guess(看图猜机) #/footprint(飞行足迹) #/range(航程圈) —— 归"更多"菜单高亮
  * 页面模块约定:导出 render(container, params) → 返回清理函数或 null。
  * 切换路由时先调用上一页的清理函数(释放 3D 场景 RAF/监听器),再挂载新页。
  */
@@ -29,6 +32,14 @@ const ROUTES = {
   privacy:  { module: () => import('./ui/legal.js'),     nav: '' },
   cookies:  { module: () => import('./ui/legal.js'),     nav: '' },
   links:    { module: () => import('./ui/links.js'),     nav: '' },  // 友情链接
+  /* P16 新增页面:统一归"更多"菜单,导航高亮到菜单按钮 */
+  spotter:  { module: () => import('./ui/spotter.js'),   nav: 'more' },  // 辨机指南(双视口 3D)
+  timeline: { module: () => import('./ui/timeline.js'),  nav: 'more' },  // 客机进化时间线
+  engines:  { module: () => import('./ui/engines.js'),   nav: 'more' },  // 发动机图鉴
+  airlines: { module: () => import('./ui/airlines.js'),  nav: 'more' },  // 航司图鉴
+  guess:    { module: () => import('./ui/guess.js'),     nav: 'more' },  // 看图猜机
+  footprint:{ module: () => import('./ui/footprint.js'), nav: 'more' },  // 飞行足迹
+  range:    { module: () => import('./ui/range.js'),     nav: 'more' },  // 航程圈
 };
 
 let currentCleanup = null; // 当前页面的清理函数
@@ -42,9 +53,9 @@ function parseHash() {
   return segments.length ? segments : ['hangar'];
 }
 
-/** 根据路由名高亮顶部导航(aircraft 归属"机库"高亮) */
+/** 根据路由名高亮顶部导航(aircraft 归属"机库"高亮;P16 页面归属"更多"菜单按钮) */
 function setActiveNav(navName) {
-  document.querySelectorAll('#main-nav a[data-route]').forEach((a) => {
+  document.querySelectorAll('.site-header [data-route]').forEach((a) => {
     a.classList.toggle('active', a.dataset.route === navName);
   });
 }
@@ -80,7 +91,8 @@ async function navigate() {
   const note = contentNotice();
   const noteSlot = document.getElementById('i18n-note-slot');
   if (noteSlot) {
-    noteSlot.innerHTML = (note && ['wiki', 'game', 'airports', 'aircraft', 'terms', 'privacy', 'cookies'].includes(route)) ? note : '';
+    noteSlot.innerHTML = (note && ['wiki', 'game', 'airports', 'aircraft', 'terms', 'privacy', 'cookies',
+      'spotter', 'timeline', 'engines', 'airlines', 'guess'].includes(route)) ? note : '';
   }
   applyDOM(app);
 }
@@ -89,6 +101,24 @@ window.addEventListener('hashchange', navigate);
 
 /* 语言切换:语言包已在 i18n 内部就绪,重渲染当前路由即可 */
 window.addEventListener('cav3d:langchange', () => navigate());
+
+/* ---------- "更多"菜单(P16):事件委托挂在 document 上,语言切换重绘 header 后依然生效 ---------- */
+document.addEventListener('click', (e) => {
+  const btn = e.target.closest && e.target.closest('.nav-more-btn');
+  if (btn) {
+    const box = btn.closest('.nav-more');
+    if (box) box.classList.toggle('open');
+    btn.setAttribute('aria-expanded', String(!!box && box.classList.contains('open')));
+    return;
+  }
+  document.querySelectorAll('.nav-more.open').forEach((b) => {
+    if (!e.target.closest || !e.target.closest('.nav-more')) b.classList.remove('open');
+  });
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape') return;
+  document.querySelectorAll('.nav-more.open').forEach((b) => b.classList.remove('open'));
+});
 
 /* ---------- header 账号徽标(登录入口 / 已登录头像) ---------- */
 

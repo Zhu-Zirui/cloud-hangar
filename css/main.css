@@ -1546,3 +1546,202 @@ button { font-family: inherit; }
 @media (max-width: 1080px) {
   .v-side .v-card { min-width: 0; } /* 涂装下拉框的固有宽度(最长选项的文字宽)会把卡片撑出屏幕 */
 }
+
+/* ---------- 飞行足迹:统计卡副标题固定占位(打卡后不出"、不跳版) ---------- */
+.fp-stat-k i { min-height: 19px; }
+.fp-stat-k i span { border-bottom: 1px dotted var(--line-strong); }
+
+/* ---------- 飞行足迹:地图就近命中 + 密集区机场选择框 ---------- */
+#fp-map { position: relative; }
+.fp-picker { position: absolute; z-index: 8; min-width: 230px; padding: 10px; border-radius: 12px; }
+.fp-picker-tip { font-size: 12px; color: var(--ink-dim); margin-bottom: 6px; }
+.fp-picker button {
+  display: flex; align-items: center; gap: 8px; width: 100%; padding: 7px 10px;
+  border: none; border-radius: 8px; background: none; color: var(--ink);
+  font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer;
+}
+.fp-picker button:hover { background: var(--accent-soft); }
+.fp-picker button i { flex: none; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--ink-faint); }
+.fp-picker button i.on { background: var(--warn); border-color: var(--warn); }
+.fp-picker button span { color: var(--ink-dim); font-size: 12.5px; }
+
+/* ============================================================
+   §P16 内容扩充:导航"更多"菜单 / 飞行足迹 / 航程圈 / 每日一机
+   只在文件末尾追加;与上文冲突时靠同等或更高优先级覆盖
+   ============================================================ */
+
+/* ---------- 导航"更多"菜单:按钮与菜单同属 .nav-more,悬停或点击展开 ---------- */
+.header-inner { position: relative; }   /* 下拉菜单的定位上下文 */
+.main-nav { min-width: 0; }             /* 窄屏时导航条可收缩并横向滚动,不再把整页撑出屏幕 */
+.nav-more { position: relative; flex: none; margin-left: -12px; }
+.nav-more-btn {
+  position: relative; padding: 8px 18px; font-size: 15px; font-family: inherit;
+  color: var(--ink-dim); background: none; border: none; border-radius: 999px;
+  white-space: nowrap; cursor: pointer; transition: color .2s, background .2s;
+}
+.nav-more-btn:hover, .nav-more.open .nav-more-btn { color: var(--ink); background: rgba(56, 189, 248, 0.08); }
+.nav-more-btn.active {
+  color: #041018; background: linear-gradient(135deg, #4fc3f7, var(--accent));
+  font-weight: 600; box-shadow: 0 3px 14px rgba(56, 189, 248, 0.35);
+}
+.nav-more-menu {
+  position: absolute; top: calc(100% + 6px); inset-inline-start: 0; z-index: 60;
+  display: none; min-width: 172px; padding: 8px; border-radius: 12px;
+}
+.nav-more.open .nav-more-menu { display: grid; }
+@media (hover: hover) { .nav-more:hover .nav-more-menu { display: grid; } }
+.nav-more-menu a {
+  display: block; padding: 9px 14px; border-radius: 8px;
+  font-size: 14px; color: var(--ink-dim); transition: color .15s, background .15s;
+}
+.nav-more-menu a:hover { color: var(--ink); background: var(--accent-soft); }
+
+/* ---------- 飞行足迹 ---------- */
+.fp-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 18px 0 20px; }
+.fp-stat {
+  display: block; min-width: 0; padding: 16px 20px; text-align: left;
+  font-family: inherit; color: var(--ink); cursor: pointer;
+  transition: transform .18s ease, background .18s ease;
+}
+.fp-stat:hover { transform: translateY(-2px); background: var(--glass-bg-hover); }
+.fp-stat-v { display: block; font-family: var(--mono); font-size: 30px; font-weight: 700; color: var(--accent); line-height: 1.2; }
+.fp-stat-v small { font-size: 14px; color: var(--ink-faint); font-weight: 500; margin-left: 6px; }
+.fp-stat-k { display: block; margin-top: 6px; font-size: 12.5px; color: var(--ink-dim); }
+.fp-stat-k i { display: block; font-style: normal; font-family: var(--mono); font-size: 12px; color: var(--ink-faint); }
+.fp-layout { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 18px; align-items: start; }
+#fp-map .ap-map, #rg-map .ap-map { max-width: none; }
+.fp-side { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.fp-panel { padding: 16px 18px; }
+.fp-panel h3 {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; letter-spacing: 3px; color: var(--accent); font-family: var(--mono); margin-bottom: 10px;
+}
+.fp-level-name { font-size: 24px; font-weight: 700; letter-spacing: 2px; margin-bottom: 10px; }
+.fp-task { padding: 10px 0; border-bottom: 1px dashed var(--line); }
+.fp-task:last-of-type { border-bottom: none; }
+.fp-task > b { display: flex; align-items: center; gap: 8px; font-size: 13.5px; margin-bottom: 8px; }
+.fp-task-items { display: flex; flex-wrap: wrap; gap: 6px; }
+.fp-task-item {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  font-size: 12px; font-family: var(--mono); color: var(--ink-faint);
+  background: rgba(234, 243, 252, 0.05); border: 1px solid var(--line);
+}
+button.fp-task-item { cursor: pointer; transition: color .15s, border-color .15s, background .15s; }
+.fp-task-item i { font-style: normal; font-family: var(--font); }
+button.fp-task-item:hover { color: var(--ink); border-color: var(--line-strong); }
+.fp-task-item.on { color: var(--ok); border-color: rgba(52, 211, 153, 0.5); background: rgba(52, 211, 153, 0.1); }
+.fp-prov { display: flex; flex-wrap: wrap; gap: 6px; }
+.fp-prov-chip { padding: 2px 9px; border-radius: 6px; font-size: 12px; color: var(--ink-faint); border: 1px solid var(--line); }
+.fp-prov-chip i { font-style: normal; font-family: var(--mono); margin-left: 4px; opacity: 0.8; }
+.fp-prov-chip.on { color: var(--accent); border-color: rgba(56, 189, 248, 0.45); }
+.fp-prov-chip.full { color: #041018; background: var(--accent); border-color: transparent; }
+.fp-list { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.fp-chip {
+  display: inline-flex; align-items: center; gap: 4px; padding: 2px 4px 2px 10px; border-radius: 999px;
+  font-size: 12px; border: 1px solid var(--line-strong); background: rgba(56, 189, 248, 0.08);
+}
+.fp-chip a:hover { color: var(--accent); }
+.fp-chip button { background: none; border: none; color: var(--ink-faint); cursor: pointer; font-size: 12px; padding: 0 5px; }
+.fp-chip button:hover { color: var(--danger); }
+/* 地图打点:未打卡为实心蓝点,打卡后变琥珀色并亮出三字码 */
+.fp-dot { cursor: pointer; }
+.fp-dot .core { fill: #38bdf8; stroke: #0b1526; stroke-width: 1.2; transition: fill .15s ease; transform-box: fill-box; transform-origin: center; }
+.fp-dot .halo { fill: rgba(251, 191, 36, 0.24); opacity: 0; transition: opacity .15s ease; }
+.fp-dot:hover .core, .fp-dot:focus-visible .core { fill: #fff; transform: scale(1.5); }
+.fp-dot:focus-visible { outline: none; }
+.fp-dot.on .core { fill: var(--warn); }
+.fp-dot.on .halo { opacity: 1; }
+.fp-lbl {
+  font-family: var(--mono); font-size: 10.5px; fill: #fde68a; opacity: 0; pointer-events: none;
+  paint-order: stroke; stroke: #0b1526; stroke-width: 2.6; transition: opacity .15s;
+}
+.fp-dot.on .fp-lbl, .fp-dot:hover .fp-lbl { opacity: 1; }
+
+/* ---------- 航程圈 ---------- */
+.rg-controls { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; padding: 16px 18px; margin-bottom: 18px; }
+.rg-controls label { display: flex; flex-direction: column; gap: 6px; min-width: 0; font-size: 12px; color: var(--ink-dim); letter-spacing: 1px; }
+.rg-controls .lv-select { width: 100%; min-width: 0; }
+.rg-layout { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 18px; align-items: start; }
+.rg-side { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.rg-craft {
+  display: flex; gap: 14px; align-items: center; padding: 12px 16px; border-radius: var(--radius);
+  background: var(--glass-bg); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+}
+.rg-craft.b { border-left-color: var(--warn); }
+.rg-thumb { flex: none; width: 150px; }
+.rg-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: contain; }
+.rg-craft-main { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.rg-craft-main b { font-size: 15.5px; }
+.rg-craft-main span { font-size: 12.5px; color: var(--ink-dim); }
+.rg-craft-main em { font-style: normal; font-family: var(--mono); color: var(--ink); }
+.rg-panel { padding: 16px 18px; }
+.rg-panel h3 { font-size: 13px; letter-spacing: 3px; color: var(--accent); font-family: var(--mono); margin-bottom: 10px; }
+.rg-route { font-size: 14px; line-height: 1.7; }
+.rg-route i { color: var(--accent); font-style: normal; padding: 0 4px; }
+.rg-dist { font-size: 13px; color: var(--ink-dim); margin: 4px 0 12px; }
+.rg-dist b { font-family: var(--mono); font-size: 18px; color: var(--ink); }
+.rg-verdict {
+  display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 8px 12px; margin-bottom: 8px;
+  border-radius: var(--radius-sm); font-size: 13px; border: 1px solid;
+}
+.rg-verdict.ok { color: var(--ok); border-color: rgba(52, 211, 153, 0.45); background: rgba(52, 211, 153, 0.1); }
+.rg-verdict.no { color: var(--danger); border-color: rgba(248, 113, 113, 0.45); background: rgba(248, 113, 113, 0.1); }
+.rg-verdict span { color: var(--ink-dim); }
+.rg-capable summary { cursor: pointer; font-size: 13.5px; margin-top: 12px; }
+.rg-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.rg-chip {
+  padding: 2px 10px; border-radius: 999px; font-size: 12px;
+  border: 1px solid rgba(56, 189, 248, 0.45); color: var(--ink); background: rgba(56, 189, 248, 0.1);
+}
+a.rg-chip:hover { background: var(--accent-soft); color: var(--accent); }
+.rg-chip.dim { color: var(--ink-faint); border-color: var(--line); background: none; }
+.rg-cover { font-size: 14px; line-height: 1.7; margin-bottom: 10px; }
+.rg-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 12px 16px; font-size: 12.5px; color: var(--ink-dim); }
+.rg-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.rg-legend .ring { width: 22px; height: 12px; border: 2px solid var(--accent); border-radius: 50%; }
+.rg-legend .ring.b { border-color: var(--warn); }
+.rg-legend .dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(155, 183, 204, 0.45); }
+.rg-legend .dot.in { background: var(--accent); }
+.rg-note { margin: 0; }
+.rg-ring { fill: rgba(56, 189, 248, 0.07); stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
+.rg-ring.b { fill: rgba(251, 191, 36, 0.06); stroke: var(--warn); }
+.rg-ring.wrap { fill: none; }
+.rg-ap { fill: rgba(155, 183, 204, 0.35); cursor: pointer; transition: fill .15s ease; }
+.rg-ap.in { fill: rgba(56, 189, 248, 0.85); }
+.rg-ap:hover { fill: #fff; }
+.rg-path { fill: none; stroke: #fff; stroke-width: 1.6; stroke-dasharray: 6 5; opacity: 0.9; }
+.rg-node circle { fill: var(--warn); stroke: #0b1526; stroke-width: 1.5; }
+.rg-node.arr circle { fill: #fff; }
+.rg-node text {
+  font-family: var(--mono); font-size: 11.5px; fill: var(--ink); font-weight: 700;
+  paint-order: stroke; stroke: #0b1526; stroke-width: 2.8;
+}
+
+/* ---------- 每日一机 ---------- */
+.da-card { padding: 16px 20px 18px; }
+.da-main { display: flex; gap: 20px; align-items: center; }
+.da-thumb { flex: none; width: 230px; }
+.da-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: contain; transition: transform .25s ease; }
+.da-thumb:hover img { transform: scale(1.04); }
+.da-body { min-width: 0; }
+.da-body h3 { font-size: 21px; letter-spacing: 1px; }
+.da-sub { color: var(--ink-dim); font-size: 13px; margin: 2px 0 10px; }
+.da-specs { list-style: none; display: grid; grid-template-columns: repeat(4, auto); gap: 6px 22px; margin-bottom: 12px; }
+.da-specs span { color: var(--ink-dim); font-size: 12.5px; margin-right: 6px; }
+.da-specs b { font-family: var(--mono); font-weight: 600; }
+.da-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* ---------- P16 响应式 ---------- */
+@media (max-width: 1080px) {
+  .fp-layout, .rg-layout { grid-template-columns: minmax(0, 1fr); }
+  .rg-controls { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 720px) {
+  .fp-stats { grid-template-columns: repeat(2, 1fr); }
+  .fp-stat-v { font-size: 24px; }
+  .nav-more { margin-left: -8px; }
+  .nav-more-btn { padding: 7px 13px; font-size: 14px; }
+  .da-main { flex-direction: column; align-items: flex-start; }
+  .da-thumb { width: 200px; }
+  .da-specs { grid-template-columns: repeat(2, auto); }
+}

@@ -7,6 +7,9 @@
  * 本模块不 import three,保持纯 DOM 轻量。
  */
 import { storeGet, storeSet, storeUpdate } from '../core/store.js';
+import { apKey, airportExtremes, PROV_REGION, REGIONS } from './geo.js';
+import { GLB_IDS } from '../engine/glbVariants.js';
+import { renderDailyAircraft } from './daily.js';
 
 /* ---------- 常量 ---------- */
 
@@ -49,10 +52,16 @@ function getTotals() {
       loadJson('../../data/airports.json'),
       loadJson('../../data/wiki.json'),
       loadQuiz(),
-    ]).then(([lv, ap, wk, qz]) => ({
+      // P16 辨机指南组合数(徽章判定用;文件缺失不影响其余统计)
+      loadJson('../../data/spotter.json').catch(() => ({ pairs: [] })),
+    ]).then(([lv, ap, wk, qz, sp]) => ({
       variants: [...new Set(lv.liveries.map((l) => l.variant))].length,
+      glbVariants: GLB_IDS.length,     // P16:真实 3D 机型总数(机型鉴赏进度条)
       liveries: lv.liveries.length,
       airports: ap.airports.length,
+      airportList: ap.airports,        // P16:足迹覆盖与"四至"机场判定要用完整机场表
+      extKeys: airportExtremes(ap.airports).map((e) => apKey(e.ap)),
+      spotterPairs: (sp.pairs || []).length,
       wiki: wk.length,
       quiz: qz.length,
       parts: PARTS_TOTAL,
@@ -74,6 +83,20 @@ const BADGE_ICONS = {
   'five-star': '<path d="M12 3 L14.5 9 L21 9.5 L16 13.5 L17.8 20 L12 16.4 L6.2 20 L8 13.5 L3 9.5 L9.5 9 Z"/>',
   'night-owl': '<path d="M20 13 A8 8 0 1 1 11 4 A6.5 6.5 0 0 0 20 13 Z"/>',
   'em-demo': '<path d="M9 4 H15 V9 H20 V15 H15 V20 H9 V15 H4 V9 H9 Z"/>',
+  /* P16:足迹 / 猜机 / 每日一机 / 导览 / 辨机 */
+  'fp-first': '<path d="M12 21 C12 21 5 14.5 5 9.5 A7 7 0 0 1 19 9.5 C19 14.5 12 21 12 21 Z"/><circle cx="12" cy="9.5" r="2.4"/>',
+  'fp-50': '<path d="M12 21 C12 21 5 14.5 5 9.5 A7 7 0 0 1 19 9.5 C19 14.5 12 21 12 21 Z"/><path d="M9 9.5 L11.2 11.7 L15 7.5"/>',
+  'fp-prov10': '<circle cx="12" cy="12" r="9"/><path d="M3.6 9 H20.4 M3.6 15 H20.4 M12 3 V21"/>',
+  'fp-prov25': '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5 L13.5 13.5 L8.5 15.5 L10.5 10.5 Z"/>',
+  'fp-quad': '<path d="M12 3 V8 M12 16 V21 M3 12 H8 M16 12 H21"/><path d="M10 5 L12 3 L14 5 M10 19 L12 21 L14 19 M5 10 L3 12 L5 14 M19 10 L21 12 L19 14"/>',
+  'fp-region': '<circle cx="7" cy="7" r="1.7" class="f"/><circle cx="12" cy="6" r="1.7" class="f"/><circle cx="17" cy="8" r="1.7" class="f"/><circle cx="6" cy="12.5" r="1.7" class="f"/><circle cx="12" cy="11.5" r="1.7" class="f"/><circle cx="18" cy="13.5" r="1.7" class="f"/><circle cx="12" cy="17.5" r="1.7" class="f"/>',
+  'guess-first': '<path d="M2 12 C5 6.5 19 6.5 22 12 C19 17.5 5 17.5 2 12 Z"/><circle cx="12" cy="12" r="3"/>',
+  'guess-perfect': '<path d="M2 12 C5 6.5 19 6.5 22 12 C19 17.5 5 17.5 2 12 Z"/><path d="M12 9.4 L12.9 11.2 L14.9 11.4 L13.4 12.8 L13.8 14.8 L12 13.8 L10.2 14.8 L10.6 12.8 L9.1 11.4 L11.1 11.2 Z"/>',
+  'guess-100': '<circle cx="8" cy="12" r="4"/><circle cx="16" cy="12" r="4"/><path d="M12 10.5 V13.5"/>',
+  'daily-first': '<rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10 H20.5 M8 3 V7 M16 3 V7"/><path d="M8 15.8 L16 13.6 L13 16.8 Z"/>',
+  'daily-7': '<rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10 H20.5 M8 3 V7 M16 3 V7"/><path d="M10 13.6 H14.6 L11.6 18"/>',
+  'tour': '<circle cx="5.5" cy="18.5" r="2.2"/><circle cx="18.5" cy="5.5" r="2.2"/><path d="M7.5 17 C12 15 11 9 16.5 7" stroke-dasharray="2.5 2.5"/>',
+  'spotter': '<circle cx="8" cy="12" r="5.5"/><circle cx="16" cy="12" r="5.5"/>',
 };
 
 const BADGES = [
@@ -87,9 +110,34 @@ const BADGES = [
   { id: 'five-star',        name: '五星机长',     desc: '答题等级满级',         test: (t, s) => s.pilotRank >= RANK_MAX },
   { id: 'night-owl',        name: '夜航体验',     desc: '触发任一夜航模式',     test: (t, s) => !!s.nightUsed },
   { id: 'em-demo',          name: '云端乘客',     desc: '进入任一机型客舱漫游', test: (t, s) => !!s.emDemo },
+  /* P16:足迹 / 看图猜机 / 每日一机 / 自动导览 / 辨机指南 */
+  { id: 'fp-first',         name: '首次足迹',     desc: '打卡第 1 座到访机场',   test: (t, s) => s.visitedAirports.length >= 1 },
+  { id: 'fp-50',            name: '机场猎人',     desc: '', dyn: () => '打卡 50 座机场',               test: (t, s) => s.visitedAirports.length >= 50 },
+  { id: 'fp-prov10',        name: '跨省飞人',     desc: '', dyn: () => '足迹覆盖 10 个省级区域',      test: (t, s) => s.fpProvs >= 10 },
+  { id: 'fp-prov25',        name: '纵横华夏',     desc: '', dyn: () => '足迹覆盖 25 个省级区域',      test: (t, s) => s.fpProvs >= 25 },
+  { id: 'fp-quad',          name: '四至打卡',     desc: '', dyn: () => '最北 / 最南 / 最东 / 最西机场各打卡一次', test: (t, s) => t.extKeys.length === 4 && t.extKeys.every((k) => s.visitedAirports.includes(k)) },
+  { id: 'fp-region',        name: '七区走遍',     desc: '', dyn: () => '七大地理分区各有足迹',        test: (t, s) => s.fpRegions >= REGIONS.length },
+  { id: 'guess-first',      name: '初试身手',     desc: '完成 1 局看图猜机',     test: (t, s) => s.guess.rounds >= 1 },
+  { id: 'guess-perfect',    name: '火眼金睛',     desc: '看图猜机单局全对',     test: (t, s) => s.guess.perfect >= 1 },
+  { id: 'guess-100',        name: '猜机达人',     desc: '', dyn: () => '看图猜机累计答对 100 题',    test: (t, s) => s.guess.correct >= 100 },
+  { id: 'daily-first',      name: '今日一机',     desc: '每日一机首次打卡',     test: (t, s) => s.daily.days >= 1 },
+  { id: 'daily-7',          name: '七日不断',     desc: '', dyn: () => '每日一机连续打卡 7 天',      test: (t, s) => s.daily.best >= 7 },
+  { id: 'tour',             name: '随队讲解',     desc: '看完一次自动导览',     test: (t, s) => !!s.tourDone },
+  { id: 'spotter',          name: '辨机学徒',     desc: '', dyn: (t) => `看完 ${t.spotterPairs} 组辨机指南`, test: (t, s) => t.spotterPairs > 0 && s.seenSpotter.length >= t.spotterPairs },
 ];
 
-function collectState() {
+/** 进度快照;t 传入时附带机场数据,用于算足迹覆盖的省份 / 地区数 */
+function collectState(t) {
+  const visited = storeGet('visitedAirports', []) || [];
+  const guess = storeGet('guess', {}) || {};
+  const daily = storeGet('dailyAircraft', {}) || {};
+  let fpProvs = 0, fpRegions = 0;
+  if (t && t.airportList) {
+    const set = new Set(visited);
+    const seen = t.airportList.filter((a) => set.has(apKey(a)));
+    fpProvs = new Set(seen.map((a) => a.province).filter(Boolean)).size;
+    fpRegions = new Set(seen.map((a) => PROV_REGION[a.province]).filter(Boolean)).size;
+  }
   return {
     seenVariants: storeGet('seenVariants', []) || [],
     seenLiveries: storeGet('seenLiveries', []) || [],
@@ -99,6 +147,12 @@ function collectState() {
     pilotRank: storeGet('pilotRank', 0) || 0,
     nightUsed: !!storeGet('nightUsed', false),
     emDemo: !!storeGet('emDemo', false),
+    visitedAirports: visited,
+    fpProvs, fpRegions,
+    guess: { rounds: guess.rounds || 0, correct: guess.correct || 0, perfect: guess.perfect || 0 },
+    daily: { days: daily.days || 0, best: daily.best || 0 },
+    tourDone: !!storeGet('tourDone', false),
+    seenSpotter: storeGet('seenSpotter', []) || [],
   };
 }
 
@@ -124,7 +178,7 @@ function showToast(msg) {
  */
 export async function checkAchievements() {
   const totals = await getTotals();
-  const st = collectState();
+  const st = collectState(totals);
   const earned = new Set(storeGet('badges', []) || []);
   const fresh = [];
   for (const b of BADGES) {
@@ -308,16 +362,18 @@ export function render(container, params) {
 
   /* ---- 中心页(等级卡 / 仪表盘 / 每日一题 / 徽章墙 / 开局入口) ---- */
   function renderHub(hub, totals, quiz) {
-    const st = collectState();
+    const st = collectState(totals);
     const rank = st.pilotRank;
     const stars = rank === RANK_MAX ? 5 : rank;
     const wrongN = (storeGet('wrongBook', []) || []).length;
 
-    /* 四条收集进度(总数按真实数据文件计算) */
+    /* 收集进度(总数按真实数据文件计算;P16 增"机型鉴赏"与"飞行足迹"两条) */
     const bars = [
       { label: '涂装图鉴', v: st.seenLiveries.length, max: totals.liveries, href: '#/hangar' },
+      { label: '机型鉴赏', v: st.seenVariants.length, max: totals.glbVariants, href: '#/hangar' },
       { label: '部件探索', v: st.exploredParts.length, max: totals.parts, href: '#/hangar' },
       { label: '机场图鉴', v: st.seenAirports.length, max: totals.airports, href: '#/airports' },
+      { label: '飞行足迹', v: st.visitedAirports.length, max: totals.airports, href: '#/footprint' },
       { label: '词条阅读', v: st.readWiki.length, max: totals.wiki, href: '#/wiki' },
     ];
 
@@ -366,9 +422,27 @@ export function render(container, params) {
       </div>
     </section>
 
+    <section class="g-start glass-card anim-fade-up">
+      <h3>更多玩法 <span class="v-chip">辨机 · 足迹 · 航程 · 图鉴</span></h3>
+      <div class="g-cat-row">
+        <a class="btn btn-primary" href="#/guess">看图猜机</a>
+        <a class="btn btn-ghost" href="#/footprint">飞行足迹</a>
+        <a class="btn btn-ghost" href="#/range">航程圈</a>
+        <a class="btn btn-ghost" href="#/spotter">辨机指南</a>
+        <a class="btn btn-ghost" href="#/timeline">客机时间线</a>
+        <a class="btn btn-ghost" href="#/engines">发动机图鉴</a>
+        <a class="btn btn-ghost" href="#/airlines">航司图鉴</a>
+      </div>
+    </section>
+
     <section class="g-daily-sec anim-fade-up">
       <h2 class="section-title">每日一题 <span class="sub">DAILY · 每天一题,答完明天再来</span></h2>
       <div id="g-daily"></div>
+    </section>
+
+    <section class="g-daily-sec anim-fade-up">
+      <h2 class="section-title">每日一机 <span class="sub">DAILY AIRCRAFT · 每天认识一款机型</span></h2>
+      <div id="g-daily-ac"></div>
     </section>
 
     <section class="g-badges anim-fade-up">
@@ -382,6 +456,10 @@ export function render(container, params) {
 
     /* 每日一题(按本地日期出题,答过当天锁定) */
     if (quiz) renderDaily(hub.querySelector('#g-daily'), quiz);
+
+    /* P16 每日一机(与每日一题同日切换;打卡后补检成就) */
+    const dailyAc = hub.querySelector('#g-daily-ac');
+    if (dailyAc) renderDailyAircraft(dailyAc, { onCheckin: () => checkAchievements().catch(() => {}) });
   }
 
   /* ---- 每日一题 ---- */
