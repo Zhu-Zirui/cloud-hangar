@@ -2070,3 +2070,8 @@ a.en-app > span { font-size: 12.5px; color: var(--ink-dim); text-align: center; 
 .nl-opts-title { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; font-size: 12.5px; color: var(--ink-dim); letter-spacing: 1px; }
 .nl-opts-title em { font-style: normal; font-size: 11px; color: var(--ink-faint); letter-spacing: 0; }
 .nl-opts .switch { padding: 5px 2px; font-size: 13px; }
+
+/* ---------- "更多"下拉菜单底色 ---------- */
+/* 菜单挂在带 backdrop-filter 的顶栏内部:这种嵌套下菜单自己的毛玻璃采样不到身后的页面内容,
+   半透明的 .glass-card 底会让页面大标题透过菜单、和菜单项叠字(手机与桌面都会)——改用接近不透明的底色 */
+.nav-more-menu { background: rgba(9, 17, 31, 0.96); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5); }
