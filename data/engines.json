@@ -1,0 +1,363 @@
+{
+  "updated": "2026-12-13",
+  "note": "民航客机发动机图鉴数据。推力 / 功率 / 涵道比 / 风扇直径为公开资料整理的典型值(取各改型范围,approx 表示含未核实的约值);year 为该型号投入航线使用的近似年份。仅供学习参考,以厂商官方数据为准。keys 用于与 aircraft-catalog.json 的 engines 字段做子串匹配。",
+  "engines": [
+    {
+      "id": "cfm56-7b", "name": "CFM56-7B", "maker": "CFM 国际", "makerEn": "CFM International", "type": "turbofan",
+      "thrust": "87–120", "bpr": "5.1", "fan": "1.55", "year": 1997, "status": "量产收尾", "approx": true,
+      "keys": ["CFM56-7B"],
+      "desc": "波音 737NG 全系的动力,也是 CFM56 家族里产量最大的型号之一。单级风扇 24 片宽弦叶片,推力覆盖 737-600/700/800/900 各型号。",
+      "facts": ["CFM56 是有史以来产量最大的涡轮风扇发动机家族之一,累计产量超过 3 万台。"]
+    },
+    {
+      "id": "cfm56-5b", "name": "CFM56-5B", "maker": "CFM 国际", "makerEn": "CFM International", "type": "turbofan",
+      "thrust": "98–140", "bpr": "约 5.4–5.9", "fan": "1.73", "year": 1994, "status": "量产收尾", "approx": true,
+      "keys": ["CFM56-5B"],
+      "desc": "A320ceo 家族(含 A318)的主力发动机,与 V2500 二选一。同一核心机通过不同的低压部件,把推力从 A318 级别一直覆盖到 A321。",
+      "facts": ["名字里的 56 来自最初 50–60 千磅推力的目标区间。"]
+    },
+    {
+      "id": "cfm56-5c", "name": "CFM56-5C", "maker": "CFM 国际", "makerEn": "CFM International", "type": "turbofan",
+      "thrust": "139–151", "bpr": "6.4", "fan": "1.83", "year": 1993, "status": "已停产", "approx": true,
+      "keys": ["CFM56-5C"],
+      "desc": "四发 A340-200/300 的专属发动机,是 CFM56 家族中风扇最大、推力最高的一型,每架飞机装四台。",
+      "facts": []
+    },
+    {
+      "id": "v2500", "name": "IAE V2500", "maker": "IAE(国际航空发动机公司)", "makerEn": "International Aero Engines", "type": "turbofan",
+      "thrust": "98–147", "bpr": "约 4.4–4.7", "fan": "1.60", "year": 1989, "status": "量产收尾", "approx": true,
+      "keys": ["V2500", "V2525"],
+      "desc": "与 CFM56-5B 争夺 A320ceo 市场的另一款发动机,采用宽弦风扇叶片;MD-90 使用的 V2525 也属于这一家族。",
+      "facts": ["名字里的 V 代表五国合作,2500 指核心机排量约 2500 立方英寸。"]
+    },
+    {
+      "id": "pw6000", "name": "PW6000", "maker": "普惠", "makerEn": "Pratt & Whitney", "type": "turbofan",
+      "thrust": "约 96–111", "bpr": "约 4.9", "fan": "约 1.7", "year": 2005, "status": "已停产", "approx": true,
+      "keys": ["PW6000"],
+      "desc": "为空客 A318 研制的发动机,与 CFM56-5B 竞争,最终只有少数 A318 选用。",
+      "facts": []
+    },
+    {
+      "id": "leap-1a", "name": "LEAP-1A", "maker": "CFM 国际", "makerEn": "CFM International", "type": "turbofan",
+      "thrust": "111–156", "bpr": "约 11", "fan": "1.98", "year": 2016, "status": "量产中", "approx": true,
+      "keys": ["LEAP-1A"],
+      "desc": "A320neo 的两个动力选项之一。采用三维编织复合材料风扇叶片与陶瓷基复合材料涡轮部件,是 CFM56 的继任者。",
+      "facts": ["CFM 称 LEAP 的燃油消耗比 CFM56 低约 15%。"]
+    },
+    {
+      "id": "leap-1b", "name": "LEAP-1B", "maker": "CFM 国际", "makerEn": "CFM International", "type": "turbofan",
+      "thrust": "101–130", "bpr": "约 8.8", "fan": "1.76", "year": 2017, "status": "量产中", "approx": true,
+      "keys": ["LEAP-1B"],
+      "desc": "波音 737 MAX 的唯一动力。受 737 离地高度限制,风扇比 -1A 小,靠提高核心机转速与温度来补足推力。",
+      "facts": ["LEAP-1B 是 LEAP 三兄弟里唯一不带反推装置的,反推由波音自己集成。"]
+    },
+    {
+      "id": "leap-1c", "name": "LEAP-1C", "maker": "CFM 国际", "makerEn": "CFM International", "type": "turbofan",
+      "thrust": "约 124–140", "bpr": "约 11", "fan": "1.98", "year": 2022, "status": "量产中", "approx": true,
+      "keys": ["LEAP-1C"],
+      "desc": "中国商飞 C919 的发动机,技术同源 LEAP-1A,并集成了更紧凑的侵入式反推装置。",
+      "facts": ["LEAP-1C 随 C919 于 2022 年投入航线运营。"]
+    },
+    {
+      "id": "pw1100g", "name": "PW1100G-JM", "maker": "普惠", "makerEn": "Pratt & Whitney", "type": "turbofan",
+      "thrust": "111–160", "bpr": "约 12.5", "fan": "2.06", "year": 2016, "status": "量产中", "approx": true,
+      "keys": ["PW1100G"],
+      "desc": "A320neo 的另一个动力选项,属于普惠 GTF 齿轮传动风扇家族:用减速齿轮箱让风扇与低压涡轮各自在最佳转速运转。",
+      "facts": ["GTF 的风扇由低压涡轮经齿轮箱驱动,转速可比涡轮低得多,所以风扇可以做得更大。"]
+    },
+    {
+      "id": "pw1500g", "name": "PW1500G", "maker": "普惠", "makerEn": "Pratt & Whitney", "type": "turbofan",
+      "thrust": "约 76–104", "bpr": "约 12", "fan": "2.06", "year": 2016, "status": "量产中", "approx": true,
+      "keys": ["PW1500G"],
+      "desc": "空客 A220(原庞巴迪 C 系列)的专属发动机,同样采用齿轮传动风扇架构。",
+      "facts": []
+    },
+    {
+      "id": "pw1900g", "name": "PW1900G", "maker": "普惠", "makerEn": "Pratt & Whitney", "type": "turbofan",
+      "thrust": "约 82–106", "bpr": "约 12", "fan": "2.06", "year": 2018, "status": "量产中", "approx": true,
+      "keys": ["PW1900G"],
+      "desc": "巴航工业 E190-E2 与 E195-E2 的动力。",
+      "facts": []
+    },
+    {
+      "id": "pw1700g", "name": "PW1700G", "maker": "普惠", "makerEn": "Pratt & Whitney", "type": "turbofan",
+      "thrust": "约 67–89", "bpr": "约 12", "fan": "2.06", "year": null, "status": "研制中", "approx": true,
+      "keys": ["PW1700G"],
+      "desc": "为巴航工业 E175-E2 研制的 GTF 家族成员,推力等级比 -1900G 更低。",
+      "facts": []
+    },
+    {
+      "id": "genx-1b", "name": "GEnx-1B", "maker": "通用电气", "makerEn": "GE Aerospace", "type": "turbofan",
+      "thrust": "约 236–341", "bpr": "约 9.1", "fan": "约 2.8", "year": 2011, "status": "量产中", "approx": true,
+      "keys": ["GEnx-1B"],
+      "desc": "波音 787 的两个动力选项之一。复合材料风扇叶片 + 锯齿形尾缘短舱,噪音明显低于上一代发动机。",
+      "facts": ["GEnx 是最早在热端部件中使用陶瓷基复合材料的量产发动机之一。"]
+    },
+    {
+      "id": "genx-2b", "name": "GEnx-2B", "maker": "通用电气", "makerEn": "GE Aerospace", "type": "turbofan",
+      "thrust": "约 280–296", "bpr": "约 8", "fan": "2.66", "year": 2011, "status": "已停产", "approx": true,
+      "keys": ["GEnx-2B", "GEnx-2B67"],
+      "desc": "波音 747-8 的专属发动机,与 GEnx-1B 同核心,为了挂在机翼下方换用了直径稍小的风扇。",
+      "facts": []
+    },
+    {
+      "id": "trent-1000", "name": "遄达 1000", "maker": "罗·罗", "makerEn": "Rolls-Royce", "type": "turbofan",
+      "thrust": "约 267–347", "bpr": "约 10", "fan": "2.80", "year": 2011, "status": "量产中", "approx": true,
+      "keys": ["遄达 1000", "Trent 1000"],
+      "desc": "波音 787 的另一个动力选项,罗·罗三轴架构第一次用在波音客机上。",
+      "facts": []
+    },
+    {
+      "id": "trent-xwb", "name": "遄达 XWB", "maker": "罗·罗", "makerEn": "Rolls-Royce", "type": "turbofan",
+      "thrust": "约 332–387", "bpr": "约 9", "fan": "3.00", "year": 2015, "status": "量产中", "approx": true,
+      "keys": ["遄达 XWB", "Trent XWB"],
+      "desc": "空客 A350-900 的独家发动机,三轴架构,风扇直径 3 米。",
+      "facts": []
+    },
+    {
+      "id": "trent-xwb-97", "name": "遄达 XWB-97", "maker": "罗·罗", "makerEn": "Rolls-Royce", "type": "turbofan",
+      "thrust": "约 425", "bpr": "约 9", "fan": "3.00", "year": 2018, "status": "量产中", "approx": true,
+      "keys": ["遄达 XWB-97", "Trent XWB-97"],
+      "desc": "A350-1000 的高推力版,起飞推力约 97,000 磅。",
+      "facts": []
+    },
+    {
+      "id": "trent-900", "name": "遄达 900", "maker": "罗·罗", "makerEn": "Rolls-Royce", "type": "turbofan",
+      "thrust": "约 311–356", "bpr": "约 7.6–8.7", "fan": "2.95", "year": 2007, "status": "已停产", "approx": true,
+      "keys": ["遄达 900", "Trent 900"],
+      "desc": "空客 A380 的两个动力选项之一,采用反向旋转的三轴结构。",
+      "facts": ["遄达 900 的中压与低压涡轮转向相反,是罗·罗的特色设计。"]
+    },
+    {
+      "id": "gp7200", "name": "GP7200", "maker": "发动机联盟", "makerEn": "Engine Alliance", "type": "turbofan",
+      "thrust": "约 332–363", "bpr": "约 8.7", "fan": "2.96", "year": 2008, "status": "已停产", "approx": true,
+      "keys": ["GP7200"],
+      "desc": "空客 A380 的另一个动力选项,由通用电气与普惠合资的发动机联盟研制:核心机源自 GE90,低压部分来自普惠。",
+      "facts": []
+    },
+    {
+      "id": "trent-700", "name": "遄达 700", "maker": "罗·罗", "makerEn": "Rolls-Royce", "type": "turbofan",
+      "thrust": "约 300–338", "bpr": "约 5", "fan": "2.47", "year": 1995, "status": "量产收尾", "approx": true,
+      "keys": ["遄达 700", "Trent 700"],
+      "desc": "A330ceo 的三个动力选项之一,是罗·罗三轴遄达家族第一个投入使用的成员。",
+      "facts": []
+    },
+    {
+      "id": "trent-7000", "name": "遄达 7000", "maker": "罗·罗", "makerEn": "Rolls-Royce", "type": "turbofan",
+      "thrust": "约 296–321", "bpr": "约 13", "fan": "约 2.8", "year": 2018, "status": "量产中", "approx": true,
+      "keys": ["遄达 7000", "Trent 7000"],
+      "desc": "A330neo 的独家发动机,采用遄达 1000 TEN 的核心机配更大直径的风扇。",
+      "facts": []
+    },
+    {
+      "id": "trent-800", "name": "遄达 800", "maker": "罗·罗", "makerEn": "Rolls-Royce", "type": "turbofan",
+      "thrust": "约 384–413", "bpr": "约 5.9", "fan": "2.79", "year": 1996, "status": "已停产", "approx": true,
+      "keys": ["遄达 800", "Trent 800", "遄达 884", "Trent 884"],
+      "desc": "经典波音 777(777-200/200ER/300)的三款可选发动机之一,目录里的「遄达 884」属于这一家族。",
+      "facts": []
+    },
+    {
+      "id": "cf6-50", "name": "CF6-50", "maker": "通用电气", "makerEn": "GE Aerospace", "type": "turbofan",
+      "thrust": "约 186–240", "bpr": "约 4.4", "fan": "2.20", "year": 1971, "status": "已停产", "approx": true,
+      "keys": ["CF6-50"],
+      "desc": "DC-10、波音 747-200 等早期宽体客机的动力,是通用电气打入大型涡扇市场的开山之作(前身为 CF6-6)。",
+      "facts": []
+    },
+    {
+      "id": "cf6-80c2", "name": "CF6-80C2", "maker": "通用电气", "makerEn": "GE Aerospace", "type": "turbofan",
+      "thrust": "约 222–282", "bpr": "约 4.8–5.3", "fan": "2.36", "year": 1985, "status": "量产收尾", "approx": true,
+      "keys": ["CF6-80C2"],
+      "desc": "CF6 家族产量最大的型号,装备波音 747-400、767、空客 A300/A310 与麦道 MD-11 等大量机型。",
+      "facts": []
+    },
+    {
+      "id": "cf6-80e1", "name": "CF6-80E1", "maker": "通用电气", "makerEn": "GE Aerospace", "type": "turbofan",
+      "thrust": "约 276–321", "bpr": "约 5.3–7.8", "fan": "约 2.7", "year": 1993, "status": "已停产", "approx": true,
+      "keys": ["CF6-80E1"],
+      "desc": "A330ceo 的三个动力选项之一,是 CF6-80C2 的放大改型。",
+      "facts": []
+    },
+    {
+      "id": "pw4000", "name": "PW4000 系列", "maker": "普惠", "makerEn": "Pratt & Whitney", "type": "turbofan",
+      "thrust": "约 231–403", "bpr": "约 4.8–5.6", "fan": "2.4–2.8", "year": 1987, "status": "量产收尾", "approx": true,
+      "keys": ["PW4000", "PW4056", "PW4090", "PW4460"],
+      "desc": "覆盖波音 747-400、767、777 经典型号以及空客 A300/A310/A330、麦道 MD-11 的大家族,有 94、100、112 英寸三种风扇尺寸。",
+      "facts": []
+    },
+    {
+      "id": "pw2000", "name": "PW2000", "maker": "普惠", "makerEn": "Pratt & Whitney", "type": "turbofan",
+      "thrust": "约 178–193", "bpr": "约 4.9", "fan": "2.10", "year": 1983, "status": "已停产", "approx": true,
+      "keys": ["PW2000"],
+      "desc": "波音 757 的两个动力选项之一,同源的 F117-PW-100 装备美军 C-17 运输机。",
+      "facts": []
+    },
+    {
+      "id": "rb211-535", "name": "RB211-535", "maker": "罗·罗", "makerEn": "Rolls-Royce", "type": "turbofan",
+      "thrust": "约 178–192", "bpr": "约 4.4", "fan": "1.88", "year": 1983, "status": "已停产", "approx": true,
+      "keys": ["RB211-535"],
+      "desc": "波音 757 的另一个动力选项,是 RB211 三轴家族的小风扇版本。",
+      "facts": []
+    },
+    {
+      "id": "ge90", "name": "GE90", "maker": "通用电气", "makerEn": "GE Aerospace", "type": "turbofan",
+      "thrust": "约 407–414", "bpr": "约 8.4", "fan": "3.25", "year": 1995, "status": "量产收尾", "approx": true,
+      "keys": ["GE90-94B"],
+      "desc": "为波音 777 研制的高涵道比涡扇,目录中对应 777-200ER 使用的 GE90-94B 等早期型号。",
+      "facts": []
+    },
+    {
+      "id": "ge90-115b", "name": "GE90-115B", "maker": "通用电气", "makerEn": "GE Aerospace", "type": "turbofan",
+      "thrust": "约 513", "bpr": "约 9", "fan": "3.25", "year": 2004, "status": "量产中", "approx": true,
+      "keys": ["GE90-115B"],
+      "desc": "波音 777-300ER 的专属发动机,长期保持着世界上推力最大的航空发动机的纪录。",
+      "facts": ["GE90-115B 在台架测试中曾创下单台 127,900 磅推力的纪录。"]
+    },
+    {
+      "id": "ge9x", "name": "GE9X", "maker": "通用电气", "makerEn": "GE Aerospace", "type": "turbofan",
+      "thrust": "约 489–512", "bpr": "约 10", "fan": "3.40", "year": null, "status": "取证中", "approx": true,
+      "keys": ["GE9X"],
+      "desc": "波音 777X 的专属发动机,风扇直径约 3.4 米,为目前客机发动机中最大。",
+      "facts": ["GE9X 的燃烧室与涡轮大量使用陶瓷基复合材料,耐温更高、冷却空气需求更少。"]
+    },
+    {
+      "id": "br715", "name": "BR715", "maker": "罗·罗", "makerEn": "Rolls-Royce", "type": "turbofan",
+      "thrust": "约 82–93", "bpr": "约 4.6", "fan": "约 1.3", "year": 1999, "status": "已停产", "approx": true,
+      "keys": ["BR715"],
+      "desc": "波音 717 的专属发动机,由 BMW 罗·罗(现罗·罗德国)研制,源自公务机用的 BR710 家族。",
+      "facts": []
+    },
+    {
+      "id": "jt8d", "name": "JT8D", "maker": "普惠", "makerEn": "Pratt & Whitney", "type": "turbofan",
+      "thrust": "约 62–93", "bpr": "约 1–1.7", "fan": null, "year": 1964, "status": "已停产", "approx": true,
+      "keys": ["JT8D"],
+      "desc": "第二代窄体客机的标志性发动机,装备波音 727、737-200、DC-9 与 MD-80 系列。涵道比很低,油耗与噪音都很大。",
+      "facts": ["JT8D 系列累计产量超过 1.4 万台。"]
+    },
+    {
+      "id": "ae3007", "name": "AE3007", "maker": "罗·罗", "makerEn": "Rolls-Royce", "type": "turbofan",
+      "thrust": "约 31–37", "bpr": "约 5", "fan": "约 1.1", "year": 1996, "status": "量产收尾", "approx": true,
+      "keys": ["AE3007"],
+      "desc": "ERJ-145 与莱格赛公务机的动力(由原艾利森公司研制),也装备「全球鹰」高空无人侦察机。",
+      "facts": []
+    },
+    {
+      "id": "cf34-8e", "name": "CF34-8E", "maker": "通用电气", "makerEn": "GE Aerospace", "type": "turbofan",
+      "thrust": "约 56–62", "bpr": "约 5.5", "fan": "约 1.2", "year": 2002, "status": "量产收尾", "approx": true,
+      "keys": ["CF34-8E"],
+      "desc": "巴航工业 E170 / E175 的动力,源自支线与公务机通用的 CF34 家族。",
+      "facts": []
+    },
+    {
+      "id": "cf34-10", "name": "CF34-10", "maker": "通用电气", "makerEn": "GE Aerospace", "type": "turbofan",
+      "thrust": "约 80–82", "bpr": "约 5.5", "fan": "约 1.3", "year": 2004, "status": "量产中", "approx": true,
+      "keys": ["CF34-10E", "CF34-10A"],
+      "desc": "巴航工业 E190 / E195 与中国商飞 ARJ21(C909)的动力,是 CF34 家族中推力最大的一型。",
+      "facts": []
+    },
+    {
+      "id": "d30", "name": "D-30", "maker": "索洛维约夫", "makerEn": "Soloviev", "type": "turbofan",
+      "thrust": "约 67", "bpr": "约 1", "fan": null, "year": 1968, "status": "已停产", "approx": true,
+      "keys": ["D-30"],
+      "desc": "图-134 的发动机,苏联 1960 年代的双转子涡扇,后来衍生出米格-31 截击机使用的 D-30F6。",
+      "facts": []
+    },
+    {
+      "id": "d30ku", "name": "D-30KU", "maker": "索洛维约夫", "makerEn": "Soloviev", "type": "turbofan",
+      "thrust": "约 108", "bpr": "约 2.4", "fan": null, "year": 1974, "status": "已停产", "approx": true,
+      "keys": ["D-30KU"],
+      "desc": "图-154A/B/M 与伊尔-62M 的发动机,是 D-30 的加大涵道比改型。",
+      "facts": []
+    },
+    {
+      "id": "ps90a", "name": "PS-90A", "maker": "俄罗斯「航空发动机」公司", "makerEn": "Aviadvigatel", "type": "turbofan",
+      "thrust": "约 157–171", "bpr": "约 4.5", "fan": "约 1.9", "year": 1993, "status": "小批量", "approx": true,
+      "keys": ["PS-90A"],
+      "desc": "图-204 与伊尔-96 的动力,俄罗斯 1990 年代研制的现代高涵道比涡扇。",
+      "facts": []
+    },
+    {
+      "id": "d436", "name": "D-436-148", "maker": "伊夫琴科-进步", "makerEn": "Ivchenko-Progress", "type": "turbofan",
+      "thrust": "约 66", "bpr": "约 6", "fan": "约 1.4", "year": 2004, "status": "小批量", "approx": true,
+      "keys": ["D-436"],
+      "desc": "安-148 / 安-158 的发动机,由乌克兰伊夫琴科-进步设计局研制,别-200 水上飞机使用其涡桨改型。",
+      "facts": []
+    },
+    {
+      "id": "nk86", "name": "NK-86", "maker": "库兹涅佐夫", "makerEn": "Kuznetsov", "type": "turbofan",
+      "thrust": "约 128", "bpr": "约 1.3", "fan": null, "year": 1980, "status": "已停产", "approx": true,
+      "keys": ["NK-86"],
+      "desc": "伊尔-86 的发动机,是 NK-8 的加大推力改型。",
+      "facts": []
+    },
+    {
+      "id": "sam146", "name": "SaM146", "maker": "PowerJet", "makerEn": "PowerJet", "type": "turbofan",
+      "thrust": "约 72–78", "bpr": "约 4.5", "fan": "约 1.4", "year": 2011, "status": "量产收尾", "approx": true,
+      "keys": ["SaM146"],
+      "desc": "苏霍伊超级喷气机 100 的专属发动机,由俄罗斯「土星」与法国赛峰合资的 PowerJet 研制。",
+      "facts": []
+    },
+    {
+      "id": "tay", "name": "罗·罗 Tay", "maker": "罗·罗", "makerEn": "Rolls-Royce", "type": "turbofan",
+      "thrust": "约 62–69", "bpr": "约 3", "fan": "约 1.4", "year": 1988, "status": "已停产", "approx": true,
+      "keys": ["Tay"],
+      "desc": "福克 100 与福克 70 的动力,是斯贝(Spey)核心机的现代化改进型,目录中对应 Tay 620 / Tay 650。",
+      "facts": []
+    },
+    {
+      "id": "lf507", "name": "LF507", "maker": "霍尼韦尔", "makerEn": "Honeywell", "type": "turbofan",
+      "thrust": "约 31", "bpr": "约 5.6", "fan": "约 1.0", "year": 1993, "status": "已停产", "approx": true,
+      "keys": ["LF507"],
+      "desc": "BAe 146 / Avro RJ 四发支线喷气机的动力,涵道比高、噪音很低,这种飞机因而有「低噪音喷气机」之称。",
+      "facts": []
+    },
+    {
+      "id": "olympus-593", "name": "奥林帕斯 593", "maker": "罗·罗 / 斯奈克玛", "makerEn": "Rolls-Royce / Snecma", "type": "turbofan",
+      "thrust": "约 142(不开加力)/ 169(开加力)", "bpr": "约 0.3", "fan": null, "year": 1976, "status": "已停产", "approx": true,
+      "keys": ["奥林帕斯"],
+      "desc": "协和号超音速客机的发动机,四台带加力燃烧室的低涵道比发动机,是唯一投入航线运营的超音速客机动力。",
+      "facts": ["协和号在 2 倍音速巡航时,进气道的冲压作用贡献了绝大部分推力,发动机本身只提供约 8%。"]
+    },
+    {
+      "id": "cj-2000a", "name": "CJ-2000A", "maker": "中国航发", "makerEn": "AECC", "type": "turbofan",
+      "thrust": null, "bpr": null, "fan": null, "year": null, "status": "研制中", "approx": true,
+      "keys": ["CJ-2000A"],
+      "desc": "为中国商飞 C929 远程宽体客机配套研制的国产大涵道比涡扇,尚在研制阶段,暂无公开的最终性能数据。",
+      "facts": []
+    },
+    {
+      "id": "pw127", "name": "PW127", "maker": "普惠加拿大", "makerEn": "Pratt & Whitney Canada", "type": "turboprop",
+      "power": "约 1,600–2,050", "bpr": null, "fan": null, "prop": "6 叶螺旋桨", "year": 1990, "status": "量产中", "approx": true,
+      "keys": ["PW127E", "PW127M"],
+      "desc": "ATR 42-500/600 与 ATR 72-600 的动力,属于普惠加拿大 PW100 系列(ATR 72-500 及更早型号用 PW124)。",
+      "facts": []
+    },
+    {
+      "id": "pw120", "name": "PW120", "maker": "普惠加拿大", "makerEn": "Pratt & Whitney Canada", "type": "turboprop",
+      "power": "约 1,490", "bpr": null, "fan": null, "prop": "4 叶螺旋桨", "year": 1984, "status": "已停产", "approx": true,
+      "keys": ["PW120"],
+      "desc": "冲 8-100 的动力,自由涡轮式涡桨发动机。",
+      "facts": []
+    },
+    {
+      "id": "pw123", "name": "PW123", "maker": "普惠加拿大", "makerEn": "Pratt & Whitney Canada", "type": "turboprop",
+      "power": "约 1,865", "bpr": null, "fan": null, "prop": null, "year": 1987, "status": "已停产", "approx": true,
+      "keys": ["PW123"],
+      "desc": "冲 8-300 的动力,是 PW120 的加大功率型号。",
+      "facts": []
+    },
+    {
+      "id": "pw150a", "name": "PW150A", "maker": "普惠加拿大", "makerEn": "Pratt & Whitney Canada", "type": "turboprop",
+      "power": "约 3,780", "bpr": null, "fan": null, "prop": "6 叶复合材料螺旋桨", "year": 2000, "status": "已停产", "approx": true,
+      "keys": ["PW150A"],
+      "desc": "冲 8 Q400 的动力,大功率使 Q400 的巡航速度接近喷气式支线客机。",
+      "facts": []
+    },
+    {
+      "id": "ai-24t", "name": "AI-24T", "maker": "伊夫琴科-进步", "makerEn": "Ivchenko-Progress", "type": "turboprop",
+      "power": "约 1,400", "bpr": null, "fan": null, "prop": "4 叶螺旋桨", "year": 1962, "status": "已停产", "approx": true,
+      "keys": ["AI-24T"],
+      "desc": "安-24 的涡轮螺旋桨发动机;安-24RV 在右侧发动机短舱里另装一台小型喷气发动机(RU-19),用来辅助起飞。",
+      "facts": []
+    }
+  ]
+}

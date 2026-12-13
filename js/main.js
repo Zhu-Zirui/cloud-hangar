@@ -3,8 +3,8 @@
  * 路由表:#/hangar(默认) #/aircraft/<variantId> #/airports #/wiki #/game
  *         #/login #/register #/account(本机账号) #/terms #/privacy #/cookies(法律文档) #/links(友情链接)
  *         #/compare(机型对比) #/cabin(舱内漫游)
- *         P16:#/spotter(辨机指南) #/timeline(客机时间线) #/engines(发动机图鉴) #/airlines(航司图鉴)
- *             #/guess(看图猜机) #/footprint(飞行足迹) #/range(航程圈) —— 归"更多"菜单高亮
+ *         P16:#/footprint(飞行足迹) #/range(航程圈) #/timeline(客机时间线) #/engines(发动机图鉴)
+ *             #/airlines(航司图鉴) —— 归"更多"菜单高亮;#/spotter(辨机指南)#/guess(看图猜机)待实现
  * 页面模块约定:导出 render(container, params) → 返回清理函数或 null。
  * 切换路由时先调用上一页的清理函数(释放 3D 场景 RAF/监听器),再挂载新页。
  */
@@ -32,12 +32,11 @@ const ROUTES = {
   privacy:  { module: () => import('./ui/legal.js'),     nav: '' },
   cookies:  { module: () => import('./ui/legal.js'),     nav: '' },
   links:    { module: () => import('./ui/links.js'),     nav: '' },  // 友情链接
-  /* P16 新增页面:统一归"更多"菜单,导航高亮到菜单按钮 */
-  spotter:  { module: () => import('./ui/spotter.js'),   nav: 'more' },  // 辨机指南(双视口 3D)
+  /* P16 新增页面:统一归"更多"菜单,导航高亮到菜单按钮。
+     辨机指南(#/spotter)与看图猜机(#/guess)的模块尚未完成,暂不登记路由;完成后在此登记并恢复菜单项 */
   timeline: { module: () => import('./ui/timeline.js'),  nav: 'more' },  // 客机进化时间线
   engines:  { module: () => import('./ui/engines.js'),   nav: 'more' },  // 发动机图鉴
   airlines: { module: () => import('./ui/airlines.js'),  nav: 'more' },  // 航司图鉴
-  guess:    { module: () => import('./ui/guess.js'),     nav: 'more' },  // 看图猜机
   footprint:{ module: () => import('./ui/footprint.js'), nav: 'more' },  // 飞行足迹
   range:    { module: () => import('./ui/range.js'),     nav: 'more' },  // 航程圈
 };
@@ -92,7 +91,7 @@ async function navigate() {
   const noteSlot = document.getElementById('i18n-note-slot');
   if (noteSlot) {
     noteSlot.innerHTML = (note && ['wiki', 'game', 'airports', 'aircraft', 'terms', 'privacy', 'cookies',
-      'spotter', 'timeline', 'engines', 'airlines', 'guess'].includes(route)) ? note : '';
+      'timeline', 'engines', 'airlines', 'footprint', 'range'].includes(route)) ? note : '';
   }
   applyDOM(app);
 }
@@ -103,21 +102,30 @@ window.addEventListener('hashchange', navigate);
 window.addEventListener('cav3d:langchange', () => navigate());
 
 /* ---------- "更多"菜单(P16):事件委托挂在 document 上,语言切换重绘 header 后依然生效 ---------- */
+/* 收起菜单并同步 aria-expanded;点按钮本身时保留它自己的开合状态 */
+function closeMoreMenus(keep) {
+  document.querySelectorAll('.nav-more.open').forEach((box) => {
+    if (box === keep) return;
+    box.classList.remove('open');
+    const own = box.querySelector('.nav-more-btn');
+    if (own) own.setAttribute('aria-expanded', 'false');
+  });
+}
 document.addEventListener('click', (e) => {
   const btn = e.target.closest && e.target.closest('.nav-more-btn');
   if (btn) {
     const box = btn.closest('.nav-more');
     if (box) box.classList.toggle('open');
     btn.setAttribute('aria-expanded', String(!!box && box.classList.contains('open')));
+    closeMoreMenus(box);
     return;
   }
-  document.querySelectorAll('.nav-more.open').forEach((b) => {
-    if (!e.target.closest || !e.target.closest('.nav-more')) b.classList.remove('open');
-  });
+  /* 其余任何点击(含选中菜单项)都收起:触屏没有 hover,不收起会一直盖住页面 */
+  closeMoreMenus();
 });
 document.addEventListener('keydown', (e) => {
   if (e.key !== 'Escape') return;
-  document.querySelectorAll('.nav-more.open').forEach((b) => b.classList.remove('open'));
+  closeMoreMenus();
 });
 
 /* ---------- header 账号徽标(登录入口 / 已登录头像) ---------- */

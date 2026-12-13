@@ -42,6 +42,15 @@ export default {
     '为本站提供免费静态托管服务。': 'Free static hosting that keeps this site online.',
     /* ---------- 通用/导航 ---------- */
     '中国民航 3D 图鉴': 'China Civil Aviation 3D Encyclopedia',
+    /* ---------- P16 "更多"菜单与玩法入口 ---------- */
+    '更多 ▾': 'More ▾',
+    '客机时间线': 'Airliner Timeline',
+    '发动机图鉴': 'Engine Guide',
+    '航司图鉴': 'Airline Guide',
+    '飞行足迹': 'Flight Footprint',
+    '航程圈': 'Range Rings',
+    '更多玩法': 'More to explore',
+    '足迹 · 航程 · 图鉴': 'Footprint · Range · Guides',
     '机库': 'Hangar',
     '机场': 'Airports',
     '百科': 'Wiki',

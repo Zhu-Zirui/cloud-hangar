@@ -1745,3 +1745,328 @@ a.rg-chip:hover { background: var(--accent-soft); color: var(--accent); }
   .da-thumb { width: 200px; }
   .da-specs { grid-template-columns: repeat(2, auto); }
 }
+/* ============================================================
+   §P16 图鉴三页:发动机图鉴 / 客机进化时间线 / 航司图鉴
+   只在文件末尾追加;与上文冲突时靠同等或更高优先级覆盖
+   ============================================================ */
+
+/* ---------- 共用:筛选工具条 / 搜索框 / 可跳转的机型小卡 ---------- */
+.en-toolbar, .al-toolbar, .tl-toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px;
+  padding: 12px 16px; margin: 14px 0 10px;
+}
+.en-search {
+  display: flex; align-items: center; gap: 8px; flex: 1 1 260px; min-width: 220px;
+  padding: 0 14px; border-radius: 999px;
+  background: rgba(234, 243, 252, 0.06); border: 1px solid var(--line);
+  transition: border-color .2s;
+}
+.en-search:focus-within { border-color: rgba(56, 189, 248, 0.55); }
+.en-search svg { flex: none; color: var(--ink-faint); }
+.en-search input {
+  flex: 1; min-width: 0; height: 38px; background: none; border: none; outline: none;
+  color: var(--ink); font-family: inherit; font-size: 14px;
+}
+.en-search input::placeholder { color: var(--ink-faint); }
+.en-filters { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
+.en-filters .v-chip i {
+  display: inline-block; width: 8px; height: 8px; margin-right: 6px; vertical-align: 1px; border-radius: 50%;
+}
+.en-count { margin: 0 0 12px; font-family: var(--mono); }
+.en-panel { padding: 18px 20px; }
+.en-panel .section-title { margin: 0 0 12px; }
+a.en-app {
+  display: flex; flex-direction: column; gap: 6px; min-width: 0; padding: 8px;
+  transition: transform .18s ease, border-color .18s ease;
+}
+a.en-app:hover { transform: translateY(-2px); border-color: rgba(56, 189, 248, 0.5); }
+a.en-app img {
+  display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: contain;
+  border-radius: 8px; background: rgba(6, 14, 26, 0.45);
+}
+a.en-app > span { font-size: 12.5px; color: var(--ink-dim); text-align: center; }
+.en-app.dim {
+  display: inline-flex; align-items: center; padding: 3px 12px; border-radius: 999px;
+  border: 1px dashed var(--line-strong); color: var(--ink-faint); font-size: 12.5px; white-space: nowrap;
+}
+/* 装备机型里暂无 3D 模型的:另起一行用文字标签,不与缩略图卡混排 */
+.en-apps-dim { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; font-size: 12.5px; color: var(--ink-dim); }
+.en-apps-dim > span:first-child { color: var(--ink-faint); letter-spacing: 1px; }
+.en-more { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.en-more .pc-pill { display: inline-flex; white-space: nowrap; text-decoration: none; }
+
+/* ---------- 发动机图鉴:列表 ---------- */
+.en-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.en-card {
+  display: flex; flex-direction: column; gap: 10px; padding: 16px 18px;
+  transition: transform .18s ease, background .18s ease, border-color .18s ease;
+}
+.en-card:hover { transform: translateY(-3px); background: var(--glass-bg-hover); border-color: rgba(56, 189, 248, 0.45); }
+.en-card-top { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.en-icon {
+  flex: none; display: grid; place-items: center; width: 60px; height: 38px; border-radius: 10px;
+  color: var(--accent); background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25);
+}
+.en-icon svg { width: 48px; height: 27px; }
+.en-card h3 { font-size: 17px; line-height: 1.3; }
+.en-card-top p { font-size: 12px; color: var(--ink-dim); }
+.en-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 12px; }
+.en-stats div {
+  display: flex; justify-content: space-between; gap: 8px; padding: 4px 0;
+  border-bottom: 1px dashed var(--line); font-size: 12.5px;
+}
+.en-stats dt { color: var(--ink-dim); }
+.en-stats dd { font-family: var(--mono); color: var(--ink); }
+.en-apps { display: flex; align-items: center; gap: 6px; margin-top: auto; font-size: 12.5px; color: var(--ink-dim); }
+.en-apps b { font-family: var(--mono); font-size: 16px; color: var(--accent); }
+.en-status {
+  margin-left: auto; padding: 1px 9px; border-radius: 999px; font-size: 11.5px;
+  color: var(--ink-faint); border: 1px solid var(--line); white-space: nowrap;
+}
+
+/* ---------- 发动机图鉴:详情 ---------- */
+.en-hero { display: flex; align-items: center; gap: 18px; padding: 20px 24px; margin-top: 12px; }
+.en-hero-icon {
+  flex: none; display: grid; place-items: center; width: 92px; height: 64px; border-radius: 14px;
+  color: var(--accent); background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25);
+}
+.en-hero-icon svg { width: 72px; height: 40px; }
+.en-hero-main { min-width: 0; }
+.en-hero-en { font-family: var(--mono); font-size: 12px; letter-spacing: 3px; color: var(--accent); margin-bottom: 2px; }
+.en-hero h2 { font-size: 28px; letter-spacing: 2px; line-height: 1.25; }
+.en-hero .hero-chips { margin: 10px 0 0; }
+.en-detail, .al-detail {
+  display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 16px; align-items: start; margin-top: 16px;
+}
+.en-detail-main, .al-detail-main { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.en-detail-side, .al-detail-side { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.en-desc { font-size: 15px; line-height: 1.85; }
+.en-facts { margin-top: 12px; padding-top: 8px; border-top: 1px dashed var(--line); }
+.en-table td { padding: 8px 2px; }
+.en-apps-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+
+/* ---------- 客机进化时间线 ---------- */
+.tl-toolbar .switch { margin-left: auto; }
+.tl-metric-pick {
+  display: flex; align-items: center; gap: 8px; white-space: nowrap;
+  font-size: 12px; color: var(--ink-dim); letter-spacing: 1px;
+}
+.tl-scroll { overflow: auto; padding-bottom: 8px; scrollbar-width: thin; }
+.tl-grid { display: grid; grid-template-columns: 132px var(--tw); }
+.tl-corner {
+  position: sticky; left: 0; z-index: 4; display: flex; flex-direction: column; justify-content: center;
+  padding: 12px 14px 6px; background: rgba(15, 30, 53, 0.97); border-bottom: 1px solid var(--line);
+}
+.tl-corner span { font-size: 12.5px; color: var(--ink-dim); letter-spacing: 2px; }
+.tl-corner i { font-style: normal; font-size: 11.5px; color: var(--ink-faint); }
+/* 泳道与年份轴共用同一套十年刻度底纹(自 --dx 起每 --dw 一条线) */
+.tl-axis, .tl-lane {
+  background:
+    repeating-linear-gradient(90deg, transparent 0, transparent calc(var(--dw) - 1px), var(--line) calc(var(--dw) - 1px), var(--line) var(--dw));
+  background-position: var(--dx) 0;
+  border-bottom: 1px solid var(--line);
+}
+.tl-axis { position: relative; height: 34px; }
+.tl-tick {
+  position: absolute; top: 6px; transform: translateX(-50%);
+  font-family: var(--mono); font-size: 11.5px; color: var(--ink-dim); white-space: nowrap;
+}
+.tl-tick i { display: block; width: 1px; height: 7px; margin: 0 auto 3px; background: var(--line-strong); }
+.tl-lane-name {
+  position: sticky; left: 0; z-index: 3; display: flex; align-items: center; gap: 8px;
+  height: 56px; padding: 0 14px; background: rgba(15, 30, 53, 0.97);
+  border-bottom: 1px solid var(--line); font-size: 13.5px; white-space: nowrap;
+}
+.tl-lane-name i { flex: none; width: 8px; height: 8px; border-radius: 50%; }
+.tl-lane-name span { overflow: hidden; text-overflow: ellipsis; }
+.tl-lane-name b { margin-left: auto; font-family: var(--mono); font-size: 12px; font-weight: 500; color: var(--ink-faint); }
+.tl-lane { position: relative; height: 56px; }
+/* 机型点:圆点落在首飞年份上、独占泳道中带;标签在上 / 下两条带里交错,右移的标签用横线 + 竖线连回圆点。
+   圆点 / 引线是不可点的装饰,按钮只包住标签,所以标签既盖不到圆点,也不会被邻项的盒子挡住 */
+.tl-lane > .tl-mark {
+  position: absolute; width: 8px; height: 8px; border-radius: 50%;
+  box-shadow: 0 0 0 2px #0f1e35; pointer-events: none;
+}
+.tl-lane > .tl-mark.real { outline: 1px solid rgba(255, 255, 255, 0.6); outline-offset: 1.5px; }
+.tl-lane > .lead { position: absolute; height: 1px; background: var(--line-strong); pointer-events: none; }
+.tl-lane > .lead.v { width: 1px; }
+.tl-item {
+  position: absolute; height: 18px; margin: 0; padding: 0 5px;
+  background: none; border: none; border-radius: 6px; color: var(--ink-dim); font-family: inherit;
+  white-space: nowrap; cursor: pointer; transition: color .15s, background .15s;
+}
+.tl-item .lbl { display: block; font-size: 12px; line-height: 18px; }
+.tl-item .lbl sup { font-size: 9px; color: var(--warn); margin-left: 1px; }
+.tl-item:hover, .tl-item:focus-visible { color: var(--ink); background: rgba(234, 243, 252, 0.07); }
+.tl-item.real { color: var(--ink); }
+.tl-item.real:hover { color: var(--accent); background: var(--accent-soft); }
+.tl-grid.only-real .tl-item:not(.real) { opacity: 0.2; filter: grayscale(1); }
+.tl-grid.only-real .tl-lane > .tl-mark:not(.real) { opacity: 0.2; }
+.tl-grid.only-real .tl-dot:not(.real) { opacity: 0.12; }
+.tl-grid [data-oem].off { opacity: 0.14; filter: grayscale(1); }
+/* 参数演化:散点 = 各机型当年的指标,虚线 = 历史上限包络 */
+.tl-lane-name.tl-lane-chart { height: auto; min-height: 180px; flex-wrap: wrap; align-content: center; }
+.tl-lane-chart b { margin-left: 0; white-space: normal; }
+.tl-metric { border-bottom: 1px solid var(--line); }
+.tl-env { fill: none; stroke: rgba(251, 191, 36, 0.8); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.tl-dot { opacity: 0.55; cursor: pointer; stroke: #0f1e35; stroke-width: 1; transition: opacity .15s; }
+.tl-dot.real { opacity: 1; stroke: rgba(255, 255, 255, 0.7); }
+.tl-dot:hover { opacity: 1; }
+/* 详情卡:左侧缩略图(无 3D 模型时为剪影),右侧参数与跳转 */
+.tl-detail { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 20px; padding: 16px; margin-top: 16px; }
+.tl-detail-art {
+  display: grid; place-items: center; min-height: 190px; overflow: hidden; border-radius: var(--radius-sm);
+  background: radial-gradient(ellipse at 50% 60%, rgba(56, 189, 248, 0.12), transparent 70%);
+}
+.tl-detail-art img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: contain; }
+.tl-detail-art.no-model { color: var(--ink-faint); }
+.tl-detail-art.no-model svg { width: 120px; height: 90px; opacity: 0.8; }
+.tl-detail-main { min-width: 0; padding: 4px 4px 4px 0; }
+.tl-detail-en { font-family: var(--mono); font-size: 12px; letter-spacing: 3px; color: var(--accent); margin-bottom: 2px; }
+.tl-detail-main h3 { font-size: 26px; letter-spacing: 2px; line-height: 1.25; }
+.tl-detail-main h3 .sub { font-family: var(--mono); font-size: 14px; color: var(--ink-faint); margin-left: 8px; }
+.tl-detail-year { color: var(--ink-dim); font-size: 14px; margin: 6px 0 12px; }
+.tl-detail-year b { font-family: var(--mono); color: var(--warn); font-size: 18px; }
+.tl-detail-eng { font-size: 13.5px; color: var(--ink-dim); margin-bottom: 14px; }
+.tl-detail-eng .pc-pill { margin: 0 4px 4px 0; }
+
+/* ---------- 航司图鉴:列表 ---------- */
+.al-section { margin-bottom: 22px; }
+.al-section-title { font-size: 15px; letter-spacing: 3px; margin: 14px 0 10px; }
+.al-section-title .sub { font-family: var(--mono); font-size: 11.5px; color: var(--ink-faint); letter-spacing: 2px; margin-left: 8px; }
+.al-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.al-card {
+  display: flex; flex-direction: column; gap: 8px; padding: 14px 16px 12px;
+  border-top: 2px solid var(--al-c);
+  transition: transform .18s ease, background .18s ease;
+}
+.al-card:hover { transform: translateY(-3px); background: var(--glass-bg-hover); }
+/* LOGO 为透明底的横向字标,统一放在白底长条里;加载失败时露出品牌色首字 */
+.al-logo {
+  position: relative; flex: none; display: grid; place-items: center;
+  width: 112px; height: 34px; overflow: hidden; border-radius: 8px; background: #fff;
+}
+.al-logo img { position: absolute; inset: 0; width: 100%; height: 100%; padding: 5px 8px; object-fit: contain; }
+.al-logo i { font-style: normal; font-size: 15px; font-weight: 700; color: var(--al-c); }
+.al-logo-lg { width: 220px; height: 64px; border-radius: 12px; }
+.al-logo-lg img { padding: 10px 14px; }
+.al-logo-lg i { font-size: 26px; }
+.al-card-top { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.al-name { min-width: 0; }
+.al-name h3 { font-size: 16.5px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.al-name p {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.5px; color: var(--ink-faint);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.al-codes { display: flex; flex-wrap: wrap; gap: 4px 8px; font-family: var(--mono); font-size: 12.5px; }
+.al-codes span { display: inline-flex; align-items: center; gap: 5px; min-width: 0; }
+.al-codes i {
+  font-style: normal; font-size: 9.5px; color: var(--ink-faint);
+  border: 1px solid var(--line); border-radius: 4px; padding: 0 4px;
+}
+.al-codes .al-cs { font-family: var(--font); font-size: 12px; color: var(--ink-dim); }
+.al-meta {
+  list-style: none; display: flex; flex-wrap: wrap; gap: 2px 14px; padding: 8px 0 0;
+  border-top: 1px dashed var(--line); font-size: 12.5px;
+}
+.al-meta span { color: var(--ink-dim); margin-right: 4px; }
+.al-meta b { font-family: var(--mono); font-weight: 500; }
+.al-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+.al-tags .chip {
+  font-size: 11.5px; color: var(--ink); padding: 2px 10px; border-radius: 999px;
+  border: 1px solid var(--line-strong); background: rgba(56, 189, 248, 0.06);
+}
+.al-tags .chip-paint { color: var(--warn); border-color: rgba(251, 191, 36, 0.5); background: rgba(251, 191, 36, 0.1); }
+
+/* ---------- 航司图鉴:详情 ---------- */
+.al-hero { display: flex; align-items: center; gap: 18px; padding: 20px 24px; margin-top: 12px; border-left: 4px solid var(--al-c); }
+.al-hero-main { min-width: 0; }
+.al-hero-en { font-family: var(--mono); font-size: 12px; letter-spacing: 3px; color: var(--accent); margin-bottom: 2px; }
+.al-hero h2 { font-size: 28px; letter-spacing: 2px; line-height: 1.25; }
+.al-hero h2 .sub { font-family: var(--mono); font-size: 15px; color: var(--warn); margin-left: 8px; }
+.al-hero .hero-chips { margin: 10px 0 0; }
+/* 代码条:IATA / ICAO / 呼号;approx = 该值未经可靠来源核实(琥珀色 + 待核实标记) */
+.al-codes-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 16px 18px; margin-top: 14px; }
+.al-code {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-width: 0;
+  padding: 8px 14px; border-radius: var(--radius-sm);
+  background: rgba(234, 243, 252, 0.04); border: 1px solid var(--line);
+}
+.al-code span { font-size: 11.5px; letter-spacing: 2px; color: var(--ink-faint); }
+.al-code b { font-family: var(--mono); font-size: 22px; font-weight: 700; letter-spacing: 2px; line-height: 1.3; }
+.al-code.approx b { color: var(--warn); }
+.al-hubs { display: flex; flex-wrap: wrap; gap: 6px; }
+.al-fleet { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+/* 涂装入口:横向条目 + 航司品牌色左边线(缩略图是该机型的原厂涂装示意图,并非航司涂装) */
+.al-paints { display: flex; flex-direction: column; gap: 10px; margin-bottom: 10px; }
+.al-paint {
+  display: flex; align-items: center; gap: 12px; padding: 8px 12px 8px 8px;
+  border: 1px solid var(--line); border-left: 3px solid var(--al-c); border-radius: 10px;
+  background: rgba(234, 243, 252, 0.03); transition: transform .18s ease, border-color .18s ease;
+}
+.al-paint:hover { transform: translateY(-2px); border-color: rgba(56, 189, 248, 0.5); border-left-color: var(--al-c); }
+.al-paint-thumb { flex: none; width: 96px; }
+.al-paint-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: contain; border-radius: 6px; background: rgba(6, 14, 26, 0.45); }
+.al-paint-main { display: flex; flex-direction: column; min-width: 0; }
+.al-paint-main b { font-size: 15px; }
+.al-paint-main span { font-size: 12.5px; color: var(--ink-dim); }
+.al-paint-go { margin-left: auto; font-family: var(--mono); font-size: 12px; color: var(--accent); white-space: nowrap; }
+.al-swatch { display: flex; align-items: center; gap: 10px; margin-top: 12px; font-size: 12.5px; color: var(--ink-dim); }
+.al-swatch i { flex: none; width: 34px; height: 20px; border-radius: 6px; border: 1px solid var(--line-strong); }
+.al-swatch code { font-family: var(--mono); color: var(--ink); }
+.al-related { display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* ---------- 图鉴三页响应式 ---------- */
+@media (max-width: 1080px) {
+  .en-grid { grid-template-columns: repeat(2, 1fr); }
+  .al-grid { grid-template-columns: repeat(3, 1fr); }
+  .en-detail, .al-detail { grid-template-columns: minmax(0, 1fr); }
+  .tl-detail { grid-template-columns: minmax(0, 1fr); }
+  .tl-detail-art { min-height: 150px; max-width: 360px; }
+  .tl-toolbar .switch { margin-left: 0; }
+}
+@media (max-width: 720px) {
+  .en-grid, .al-grid { grid-template-columns: minmax(0, 1fr); }
+  .en-hero, .al-hero { flex-direction: column; align-items: flex-start; gap: 12px; }
+  /* 代码条:窄屏改单列,标签在左、值在右,不再三列挤成竖排 */
+  .al-codes-strip { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .al-code { flex-direction: row; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .en-hero h2, .al-hero h2 { font-size: 22px; }
+  .al-fleet { grid-template-columns: repeat(2, 1fr); }
+  .tl-grid { grid-template-columns: 96px var(--tw); }
+  .tl-lane-name { padding: 0 8px; gap: 6px; font-size: 12.5px; }
+  .tl-lane-name b { display: none; }
+  .tl-detail { padding: 12px; gap: 14px; }
+  .tl-detail-main h3 { font-size: 21px; }
+}
+/* ============================================================
+   §P16 窄屏顶栏:两行布局(品牌 / 搜索 / 语言 + 导航链接 / 「更多」/ 账号入口)
+   原先单行定高,390px 宽时超出视口,整页可横向拖动。
+   只在文件末尾追加;与上文冲突时靠同等或更高优先级覆盖
+   ============================================================ */
+@media (max-width: 720px) {
+  :root { --header-h: 100px; }                       /* 两行后的高度;吸顶偏移等都引用此变量 */
+  .header-inner { flex-wrap: wrap; align-content: center; gap: 6px 8px; padding-top: 8px; padding-bottom: 8px; }
+  .header-search { margin-left: auto; }              /* 第一行:品牌 … 搜索 / 语言 */
+  .header-inner::before { content: ""; order: 10; width: 100%; height: 0; }   /* 占满一行的换行点:其后的元素一律折到第二行 */
+  .main-nav { order: 11; flex: 1 1 0; }             /* 第二行:导航链接(基准宽度 0,伸展占满余下宽度,可横向滚动)… */
+  .nav-more { order: 12; margin-left: 0; }          /* …「更多」… */
+  .nav-more-menu { inset-inline-start: auto; inset-inline-end: 0; }   /* 下拉菜单贴「更多」右缘,不出屏 */
+  .header-auth { order: 13; margin-left: 0; }       /* …账号入口 */
+  /* 页面标题:窄屏时副标题整体折到标题下方,不再把主标题挤成两行 */
+  .page-head .section-title { flex-wrap: wrap; row-gap: 2px; }
+}
+/* ============================================================
+   §P16 查看页:夜间灯光分组 / 自动导览
+   只在文件末尾追加;与上文冲突时靠同等或更高优先级覆盖
+   ============================================================ */
+
+/* ---------- 夜间灯光分组开关(「展示开关」卡内) ---------- */
+.nl-opts {
+  margin: 10px 0 2px; padding: 8px 12px 4px;
+  border: 1px solid var(--line); border-radius: var(--radius-sm);
+  background: rgba(234, 243, 252, 0.03);
+}
+.nl-opts-title { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; font-size: 12.5px; color: var(--ink-dim); letter-spacing: 1px; }
+.nl-opts-title em { font-style: normal; font-size: 11px; color: var(--ink-faint); letter-spacing: 0; }
+.nl-opts .switch { padding: 5px 2px; font-size: 13px; }

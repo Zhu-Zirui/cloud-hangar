@@ -1,0 +1,400 @@
+{
+  "updated": "2026-12-13",
+  "note": "成立年份、代码与基地为公开资料整理的参考值;approx 列出的字段未在可靠来源中核实,页面上标注「约 / 待核实」,以民航主管部门与航司官方信息为准。机队(fleet)只列与本图鉴 3D 机型重叠的主要机型,实际机队随时间变化。",
+  "airlines": [
+    {
+      "id": "ca", "region": "中国大陆", "iata": "CA", "icao": "CCA", "callsign": "Air China",
+      "founded": 1988, "base": "北京", "alliance": "星空联盟",
+      "hubs": [["PEK", "北京首都"], ["PKX", "北京大兴"], ["CTU", "成都双流"], ["TFU", "成都天府"]],
+      "fleet": ["b748", "b77w", "b789", "a359", "a332", "a333", "b738", "a319", "a320", "a321", "a20n", "a21n"],
+      "intro": "中国国际航空简称国航,1988 年成立,总部在北京,是中国载国旗飞行的航空公司,机队规模与航线网络长期位居国内前列。",
+      "facts": ["2007 年 12 月加入星空联盟,是星空联盟在中国大陆的首批成员之一。", "以北京首都、北京大兴为枢纽,并在成都等地设有基地。"]
+    },
+    {
+      "id": "mu", "region": "中国大陆", "iata": "MU", "icao": "CES", "callsign": "China Eastern",
+      "founded": 1988, "base": "上海", "alliance": "天合联盟",
+      "hubs": [["PVG", "上海浦东"], ["SHA", "上海虹桥"], ["KMG", "昆明长水"], ["XIY", "西安咸阳"]],
+      "fleet": ["b789", "b77w", "a359", "a332", "a333", "a320", "a321", "a319", "a20n", "a21n", "b738"],
+      "intro": "中国东方航空总部在上海,以浦东、虹桥两大机场为主基地,2011 年加入天合联盟,在昆明、西安等地设有分支基地。",
+      "facts": ["旗下有东航云南、东航江苏、东航武汉、中国联合航空、上海航空等子公司。", "是国内 C919 国产客机的首家全球用户。"]
+    },
+    {
+      "id": "cz", "region": "中国大陆", "iata": "CZ", "icao": "CSN", "callsign": "China Southern",
+      "founded": 1991, "base": "广州", "alliance": "",
+      "hubs": [["CAN", "广州白云"], ["PKX", "北京大兴"], ["SZX", "深圳宝安"]],
+      "fleet": ["b788", "b789", "b77w", "a359", "a332", "a333", "a320", "a321", "a319", "a20n", "a21n", "b738"],
+      "intro": "中国南方航空总部在广州,机队规模长期居中国各航空公司之首,以广州白云、北京大兴机场为主要基地。",
+      "facts": ["2007 年加入天合联盟,2019 年 1 月起退出。", "曾是空客 A380 在中国大陆的唯一用户,该机于 2022 年前后退役。"]
+    },
+    {
+      "id": "hu", "region": "中国大陆", "iata": "HU", "icao": "CHH", "callsign": "Hainan",
+      "founded": 1993, "base": "海口", "alliance": "",
+      "hubs": [["HAK", "海口美兰"], ["PEK", "北京首都"]],
+      "fleet": ["b788", "b789", "a359", "a332", "a333", "b738", "a320", "a321", "a20n", "a21n"],
+      "intro": "海南航空成立于 1993 年,总部在海口,以海口、北京为主基地,是海航集团的核心航空企业。",
+      "facts": ["自 2011 年起连续多年获 SKYTRAX 五星航空公司评级。", "本图鉴 3D 机库的波音 787-8 提供海南航空涂装。"]
+    },
+    {
+      "id": "3u", "region": "中国大陆", "iata": "3U", "icao": "CSC", "callsign": "Sichuan",
+      "founded": 1986, "base": "成都", "alliance": "",
+      "hubs": [["CTU", "成都双流"], ["TFU", "成都天府"]],
+      "fleet": ["a319", "a320", "a321", "a20n", "a21n", "a332", "a333", "a359"],
+      "intro": "四川航空 1986 年成立,总部在成都,是国内知名的「熊猫航」,以「中国元素」主题彩绘飞机闻名。",
+      "facts": ["2018 年接收空客 A350,是中国内地首家运营该机型的航空公司。", "机队全部为空客机型,包括 A320 系列、A330 与 A350。"]
+    },
+    {
+      "id": "mf", "region": "中国大陆", "iata": "MF", "icao": "CXA", "callsign": "Xiamen Air",
+      "founded": 1984, "base": "厦门", "alliance": "天合联盟",
+      "hubs": [["XMN", "厦门高崎"], ["FOC", "福州长乐"], ["HGH", "杭州萧山"]],
+      "fleet": ["b738", "b788", "b789", "a20n", "a21n"],
+      "intro": "厦门航空 1984 年成立,总部在厦门,2012 年加入天合联盟,长期以波音机型为主,近年开始引进空客 A320neo 系列。",
+      "facts": ["是中国首家按现代企业制度组建的航空公司。", "本图鉴 3D 机库的波音 787-8 提供厦门航空涂装。"]
+    },
+    {
+      "id": "zh", "region": "中国大陆", "iata": "ZH", "icao": "CSZ", "callsign": "Shenzhen Air",
+      "founded": 1992, "base": "深圳", "alliance": "星空联盟",
+      "hubs": [["SZX", "深圳宝安"]],
+      "fleet": ["a319", "a320", "a321", "a20n", "a21n", "b738", "a333"],
+      "intro": "深圳航空 1992 年成立,总部在深圳,2012 年加入星空联盟,以深圳宝安机场为主基地,是国航控股的航空公司。",
+      "facts": ["与国航同属星空联盟成员,机队由空客 A320 系列、A330 与波音 737 组成。"]
+    },
+    {
+      "id": "sc", "region": "中国大陆", "iata": "SC", "icao": "CDG", "callsign": "Shandong",
+      "founded": 1994, "base": "济南", "alliance": "", "approx": ["founded"],
+      "hubs": [["TNA", "济南遥墙"], ["TAO", "青岛胶东"]],
+      "fleet": ["b738"],
+      "intro": "山东航空 1994 年前后成立,总部在济南,以济南、青岛为主要基地,是国航控股的航空公司,机队以波音 737 为主。",
+      "facts": ["本图鉴收录的 737-800 与其主力机型一致。"]
+    },
+    {
+      "id": "fu", "region": "中国大陆", "iata": "FU", "icao": "FZA", "callsign": "Fuzhou",
+      "founded": 2014, "base": "福州", "alliance": "", "approx": ["founded"],
+      "hubs": [["FOC", "福州长乐"]],
+      "fleet": ["b738"],
+      "intro": "福州航空 2014 年前后成立,总部在福州,由海航集团与福州市国有企业合作组建,以福州长乐机场为主基地。",
+      "facts": ["机队以波音 737-800 为主。"]
+    },
+    {
+      "id": "ho", "region": "中国大陆", "iata": "HO", "icao": "DKH", "callsign": "Juneyao",
+      "founded": 2005, "base": "上海", "alliance": "星空联盟优连伙伴",
+      "hubs": [["PVG", "上海浦东"], ["SHA", "上海虹桥"]],
+      "fleet": ["a320", "a321", "a20n", "a21n", "b789"],
+      "intro": "吉祥航空 2005 年成立、2006 年首航,总部在上海,以浦东、虹桥机场为基地,2018 年成为星空联盟「优连伙伴」。",
+      "facts": ["控股九元航空,形成全服务与低成本双品牌运营。"]
+    },
+    {
+      "id": "9c", "region": "中国大陆", "iata": "9C", "icao": "CQH", "callsign": "Air Spring",
+      "founded": 2004, "base": "上海", "alliance": "",
+      "hubs": [["PVG", "上海浦东"], ["SHA", "上海虹桥"]],
+      "fleet": ["a320", "a321", "a20n", "a21n"],
+      "intro": "春秋航空 2004 年成立、2005 年首航,总部在上海,是中国首家低成本航空公司,由春秋国旅发起组建,以单一机型、高客座率运营著称。",
+      "facts": ["机队以空客 A320 系列为主。"]
+    },
+    {
+      "id": "kn", "region": "中国大陆", "iata": "KN", "icao": "CUA", "callsign": "China United",
+      "founded": 1986, "base": "北京", "alliance": "",
+      "hubs": [["PKX", "北京大兴"]],
+      "fleet": ["b738"],
+      "intro": "中国联合航空 1986 年成立,总部在北京,是东航旗下的低成本航空公司,2019 年随机场转场以北京大兴机场为主基地。",
+      "facts": ["常简称「中联航」。"]
+    },
+    {
+      "id": "fm", "region": "中国大陆", "iata": "FM", "icao": "CSH", "callsign": "Shanghai Air",
+      "founded": 1985, "base": "上海", "alliance": "星空联盟",
+      "hubs": [["PVG", "上海浦东"], ["SHA", "上海虹桥"]],
+      "fleet": ["b738", "b789"],
+      "intro": "上海航空 1985 年成立,总部在上海,2010 年与中国东方航空联合重组后加入星空联盟,以浦东、虹桥机场为基地。",
+      "facts": ["与东方航空同属一家,但保留了独立的品牌与呼号。"]
+    },
+    {
+      "id": "g5", "region": "中国大陆", "iata": "G5", "icao": "HXA", "callsign": "China Express",
+      "founded": 2006, "base": "重庆", "alliance": "",
+      "hubs": [["CKG", "重庆江北"]],
+      "fleet": ["a320"],
+      "intro": "华夏航空 2006 年成立,总部在重庆,是中国首家专注支线航空的航空公司,以重庆江北机场为主基地,运营 CRJ900、ARJ21 等支线机型,并已引进空客 A320。",
+      "facts": ["主要航线为连接中小城市与区域枢纽的支线航班。"]
+    },
+    {
+      "id": "8l", "region": "中国大陆", "iata": "8L", "icao": "LKE", "callsign": "Lucky Air",
+      "founded": 2004, "base": "昆明", "alliance": "", "approx": ["founded"],
+      "hubs": [["KMG", "昆明长水"]],
+      "fleet": ["b738", "a320", "a321", "a20n", "a21n"],
+      "intro": "祥鹏航空 2004 年前后成立,总部在昆明,以昆明长水机场为主基地,2016 年股权调整后转向低成本模式运营。",
+      "facts": ["机队由空客 A320 系列与波音 737 组成。"]
+    },
+    {
+      "id": "gj", "region": "中国大陆", "iata": "GJ", "icao": "CWH", "callsign": "Loong Air",
+      "founded": 2011, "base": "杭州", "alliance": "",
+      "hubs": [["HGH", "杭州萧山"]],
+      "fleet": ["a320", "a321", "a20n", "a21n"],
+      "intro": "浙江长龙航空 2011 年成立,总部在杭州,2013 年开始客运运营,以杭州萧山机场为主基地,由货运起步转为客货兼营。",
+      "facts": ["机队以空客 A320 系列为主。"]
+    },
+    {
+      "id": "qd", "region": "中国大陆", "iata": "QD", "icao": "QDA", "callsign": null,
+      "founded": 2013, "base": "青岛", "alliance": "", "approx": ["icao", "callsign"],
+      "hubs": [["TAO", "青岛胶东"]],
+      "fleet": ["a320", "a321", "a20n", "a21n"],
+      "intro": "青岛航空 2013 年成立,总部在青岛,以青岛胶东机场为主基地,机队以空客 A320 系列为主。",
+      "facts": ["呼号等代码信息暂未核实。"]
+    },
+    {
+      "id": "gs", "region": "中国大陆", "iata": "GS", "icao": "GCR", "callsign": null,
+      "founded": 2009, "base": "天津", "alliance": "", "approx": ["founded", "icao", "callsign"],
+      "hubs": [["TSN", "天津滨海"]],
+      "fleet": ["a320", "a321", "a20n", "a21n", "e190"],
+      "intro": "天津航空前身为大新华快运,2009 年更名为现名,总部在天津,是海航集团旗下以天津滨海机场为主基地的航空公司,曾大量运营巴航工业 E 系列支线客机。",
+      "facts": ["呼号等代码信息暂未核实。"]
+    },
+    {
+      "id": "bk", "region": "中国大陆", "iata": "BK", "icao": "OKA", "callsign": "Okay",
+      "founded": 2004, "base": "天津", "alliance": "", "approx": ["founded"],
+      "hubs": [["TSN", "天津滨海"], ["CSX", "长沙黄花"]],
+      "fleet": ["b738"],
+      "intro": "奥凯航空 2004 年前后成立、2005 年首航,总部在天津,是中国大陆首家投入运营的民营航空公司,曾以新舟 60 运营支线航线。",
+      "facts": ["现以波音 737-800 为主要机型。"]
+    },
+    {
+      "id": "ns", "region": "中国大陆", "iata": "NS", "icao": "HBH", "callsign": "Hebei",
+      "founded": 2010, "base": "石家庄", "alliance": "",
+      "hubs": [["SJW", "石家庄正定"]],
+      "fleet": ["b738"],
+      "intro": "河北航空 2010 年成立,总部在石家庄,由河北航空投资集团整合资源组建,现由厦门航空控股经营,以石家庄正定机场为主基地。",
+      "facts": ["机队以波音 737-800 为主。"]
+    },
+    {
+      "id": "ry", "region": "中国大陆", "iata": "RY", "icao": "CJX", "callsign": null,
+      "founded": 2015, "base": "南昌", "alliance": "", "approx": ["founded", "icao", "callsign"],
+      "hubs": [["KHN", "南昌昌北"]],
+      "fleet": ["b738"],
+      "intro": "江西航空 2015 年前后成立、2016 年首航,总部在南昌,由江西省国有企业与厦门航空合资组建,以南昌昌北机场为主基地。",
+      "facts": ["除波音 737-800 外还运营国产 ARJ21 支线客机。", "呼号等代码信息暂未核实。"]
+    },
+    {
+      "id": "jd", "region": "中国大陆", "iata": "JD", "icao": "CBJ", "callsign": "Capital",
+      "founded": 2010, "base": "北京", "alliance": "",
+      "hubs": [["PEK", "北京首都"], ["XIY", "西安咸阳"], ["HGH", "杭州萧山"]],
+      "fleet": ["a320", "a321", "a20n", "a21n", "b738", "a332"],
+      "intro": "首都航空 2010 年成立,总部在北京,前身可追溯到金鹿公务机与金鹿航空,是海航集团旗下以北京首都机场为主基地的航空公司。",
+      "facts": ["机队由空客 A320 系列、A330 与波音 737 组成。"]
+    },
+    {
+      "id": "gx", "region": "中国大陆", "iata": "GX", "icao": "CBG", "callsign": null,
+      "founded": 2015, "base": "南宁", "alliance": "", "approx": ["founded", "icao", "callsign"],
+      "hubs": [["NNG", "南宁吴圩"]],
+      "fleet": ["a320", "a20n", "e190"],
+      "intro": "北部湾航空 2015 年前后首航,总部在南宁,是天津航空与广西国有企业合作组建的航空公司,以南宁吴圩机场为主基地。",
+      "facts": ["呼号等代码信息暂未核实。"]
+    },
+    {
+      "id": "dr", "region": "中国大陆", "iata": null, "icao": "CGZ", "callsign": "Colorful",
+      "founded": 2015, "base": "贵阳", "alliance": "", "approx": ["iata", "icao", "callsign"],
+      "hubs": [["KWE", "贵阳龙洞堡"]],
+      "fleet": ["a320", "a20n", "e190"],
+      "intro": "多彩贵州航空 2015 年成立,总部在贵阳,是贵州省本土航空公司,以贵阳龙洞堡机场为主基地,运营支线与干线机型。",
+      "facts": ["呼号等代码信息暂未核实。"]
+    },
+    {
+      "id": "tv", "region": "中国大陆", "iata": "TV", "icao": "TBA", "callsign": "Tibet",
+      "founded": 2010, "base": "拉萨", "alliance": "",
+      "hubs": [["LXA", "拉萨贡嘎"], ["CTU", "成都双流"], ["TFU", "成都天府"]],
+      "fleet": ["a319", "a320", "a321", "a20n", "a21n", "a332"],
+      "intro": "西藏航空 2010 年成立、2011 年首航,总部在拉萨,是世界首家以高高原机场为主基地的航空公司,运营大量西藏区内航线。",
+      "facts": ["A319 因高原性能出色,是其高高原航线的主力机型之一。"]
+    },
+    {
+      "id": "9d", "region": "中国大陆", "iata": null, "icao": null, "callsign": null,
+      "founded": 2017, "base": "呼和浩特", "alliance": "", "approx": ["iata", "icao", "callsign", "founded"],
+      "hubs": [["HET", "呼和浩特白塔"]],
+      "fleet": [],
+      "fleetNote": "机队全部为国产 ARJ21 支线客机,本图鉴暂无该机型的 3D 模型。",
+      "intro": "天骄航空 2019 年首航,总部在呼和浩特,是内蒙古本土航空公司,机队全部为国产 ARJ21 支线客机,以呼和浩特白塔机场为主基地。",
+      "facts": ["代码与呼号暂未核实。"]
+    },
+    {
+      "id": "aq", "region": "中国大陆", "iata": "AQ", "icao": "JYH", "callsign": null,
+      "founded": 2014, "base": "广州", "alliance": "", "approx": ["icao", "callsign"],
+      "hubs": [["CAN", "广州白云"]],
+      "fleet": ["b738", "b789"],
+      "intro": "九元航空 2014 年成立,总部在广州,是吉祥航空旗下的低成本航空公司,以广州白云机场为主基地,以波音 737 系列起家。",
+      "facts": ["呼号等代码信息暂未核实。"]
+    },
+    {
+      "id": "ky", "region": "中国大陆", "iata": "KY", "icao": "KNA", "callsign": "Kunming",
+      "founded": 2009, "base": "昆明", "alliance": "", "approx": ["founded"],
+      "hubs": [["KMG", "昆明长水"]],
+      "fleet": ["b738"],
+      "intro": "昆明航空 2009 年首航,总部在昆明,由深圳航空与云南省国有企业合资组建,是国航系成员,以昆明长水机场为主基地。",
+      "facts": ["机队以波音 737-800 为主。"]
+    },
+    {
+      "id": "a6", "region": "中国大陆", "iata": "A6", "icao": null, "callsign": null,
+      "founded": 2014, "base": "长沙", "alliance": "", "approx": ["iata", "icao", "callsign"],
+      "hubs": [["CSX", "长沙黄花"], ["KMG", "昆明长水"]],
+      "fleet": ["a320", "a321", "a20n", "a21n"],
+      "intro": "湖南航空前身为 2014 年 4 月成立的云南红土航空,2020 年更名为现名,注册地在长沙,在长沙、昆明两地运营。",
+      "facts": ["代码与呼号暂未核实。"]
+    },
+    {
+      "id": "sf", "region": "中国大陆", "iata": "SF", "icao": "CSS", "callsign": "Shunfeng",
+      "founded": 2009, "base": "深圳", "alliance": "",
+      "hubs": [["SZX", "深圳宝安"], ["EHU", "鄂州花湖"]],
+      "fleet": ["b752", "b763", "b744", "b748"],
+      "intro": "顺丰航空 2009 年首航,总部在深圳,是顺丰旗下的货运航空公司,2022 年起以鄂州花湖机场为货运枢纽,机队以波音货机为主。",
+      "facts": ["本图鉴收录的 757、767、747 均有其货机型号。"]
+    },
+    {
+      "id": "jg", "region": "中国大陆", "iata": null, "icao": null, "callsign": null,
+      "founded": 2019, "base": "南通", "alliance": "", "approx": ["iata", "icao", "callsign"],
+      "hubs": [["NTG", "南通兴东"]],
+      "fleet": ["b738"],
+      "intro": "京东航空 2019 年成立,总部在南通,是京东物流旗下的货运航空公司,以南通兴东机场为主基地,运营波音 737 货机。",
+      "facts": ["代码与呼号暂未核实。"]
+    },
+    {
+      "id": "pn", "region": "中国大陆", "iata": "PN", "icao": "CHB", "callsign": null,
+      "founded": 2007, "base": "重庆", "alliance": "", "approx": ["founded", "icao", "callsign"],
+      "hubs": [["CKG", "重庆江北"], ["HAK", "海口美兰"]],
+      "fleet": ["a320", "a321", "a20n", "a21n"],
+      "intro": "西部航空 2007 年前后首航,总部在重庆,是海航集团旗下的低成本航空公司,以重庆、海口为基地。",
+      "facts": ["呼号等代码信息暂未核实。"]
+    },
+    {
+      "id": "eu", "region": "中国大陆", "iata": "EU", "icao": "UEA", "callsign": null,
+      "founded": 2004, "base": "成都", "alliance": "", "approx": ["founded", "callsign"],
+      "hubs": [["CTU", "成都双流"], ["TFU", "成都天府"]],
+      "fleet": ["a320", "a321"],
+      "intro": "成都航空前身为 2004 年前后成立的鹰联航空,2010 年重组后更名,总部在成都,是国产支线客机 ARJ21 的全球首家运营商。",
+      "facts": ["机队由空客 A320 系列与 ARJ21 组成。", "呼号等代码信息暂未核实。"]
+    },
+    {
+      "id": "cao", "region": "中国大陆", "iata": null, "icao": "CAO", "callsign": null,
+      "founded": 2003, "base": "北京", "alliance": "", "approx": ["iata", "icao", "callsign", "founded"],
+      "fleet": ["b744", "b748"],
+      "intro": "中国国际货运航空简称国货航,2003 年前后成立,总部在北京,是国航旗下的货运航空公司,以北京首都机场为主基地,运营波音宽体货机。",
+      "facts": ["代码与呼号暂未核实。"],
+      "hubs": [["PEK", "北京首都"]]
+    },
+    {
+      "id": "ck", "region": "中国大陆", "iata": "CK", "icao": "CKK", "callsign": "China Cargo",
+      "founded": 1998, "base": "上海", "alliance": "",
+      "hubs": [["PVG", "上海浦东"]],
+      "fleet": ["b77w"],
+      "intro": "中国货运航空 1998 年成立,总部在上海,是东航旗下的货运航空公司,也是中国内地首家全货运航空公司,以浦东机场为主基地。",
+      "facts": ["现役货机以波音 777 货机为主,早期曾运营 MD-11 货机。"]
+    },
+    {
+      "id": "cx", "region": "港澳台", "iata": "CX", "icao": "CPA", "callsign": "Cathay",
+      "founded": 1946, "base": "香港", "alliance": "寰宇一家",
+      "hubs": [["HKG", "香港国际"]],
+      "fleet": ["a20n", "a21n", "a333", "a359", "b77w", "b748"],
+      "intro": "国泰航空 1946 年在香港成立,以香港国际机场为枢纽,是寰宇一家的创会成员,机队以宽体客机为主,航线遍布全球。",
+      "facts": ["2019 年完成对香港快运航空的收购。"]
+    },
+    {
+      "id": "hx", "region": "港澳台", "iata": "HX", "icao": "CRK", "callsign": "Bauhinia",
+      "founded": 2006, "base": "香港", "alliance": "",
+      "hubs": [["HKG", "香港国际"]],
+      "fleet": ["a320", "a321", "a332", "a333"],
+      "intro": "香港航空前身为 2001 年成立的中富航空,2006 年更名为现名,总部在香港,以香港国际机场为枢纽。",
+      "facts": ["机队由空客 A320 系列与 A330 组成。"]
+    },
+    {
+      "id": "uo", "region": "港澳台", "iata": "UO", "icao": "HKE", "callsign": "Hong Kong Shuttle",
+      "founded": 2004, "base": "香港", "alliance": "", "approx": ["founded"],
+      "hubs": [["HKG", "香港国际"]],
+      "fleet": ["a320", "a321", "a20n", "a21n"],
+      "intro": "香港快运前身为 2004 年前后成立的港联航空,2013 年转型为低成本航空,总部在香港,现为国泰航空旗下,以香港国际机场为枢纽。",
+      "facts": ["机队以空客 A320 系列为主。"]
+    },
+    {
+      "id": "nx", "region": "港澳台", "iata": "NX", "icao": "AMU", "callsign": "Macau",
+      "founded": 1994, "base": "澳门", "alliance": "",
+      "hubs": [["MFM", "澳门国际"]],
+      "fleet": ["a320", "a321", "a20n", "a21n", "a332", "a333"],
+      "intro": "澳门航空 1994 年成立,总部在澳门,以澳门国际机场为枢纽,是澳门的基地航空公司,由中国国际航空等股东持股。",
+      "facts": ["机队由空客 A320 系列与 A330 组成。"]
+    },
+    {
+      "id": "ci", "region": "港澳台", "iata": "CI", "icao": "CAL", "callsign": "Dynasty",
+      "founded": 1959, "base": "台湾桃园", "alliance": "天合联盟",
+      "hubs": [["TPE", "台湾桃园"]],
+      "fleet": ["a20n", "a21n", "a333", "b738", "b77w", "b744"],
+      "intro": "中华航空 1959 年成立,总部位于台湾桃园,以桃园国际机场为枢纽,2011 年加入天合联盟,机队规模在台湾居前。",
+      "facts": ["除客机外还运营波音 747 货机。"]
+    },
+    {
+      "id": "br", "region": "港澳台", "iata": "BR", "icao": "EVA", "callsign": "Eva",
+      "founded": 1989, "base": "台湾桃园", "alliance": "星空联盟",
+      "hubs": [["TPE", "台湾桃园"]],
+      "fleet": ["a20n", "a21n", "a320", "a321", "a332", "a333", "b77w", "b789"],
+      "intro": "长荣航空 1989 年成立、1991 年首航,总部位于台湾桃园,2013 年加入星空联盟,以桃园国际机场为枢纽。",
+      "facts": ["长荣集团旗下另有立荣航空运营区域内航线。"]
+    },
+    {
+      "id": "jx", "region": "港澳台", "iata": "JX", "icao": "SJX", "callsign": "Starlux",
+      "founded": 2018, "base": "台湾桃园", "alliance": "",
+      "hubs": [["TPE", "台湾桃园"]],
+      "fleet": ["a21n", "a359"],
+      "intro": "星宇航空 2018 年成立、2020 年首航,总部位于台湾桃园,由长荣航空前董事长张国炜创办,以桃园国际机场为枢纽。",
+      "facts": ["是台湾较新的全服务航空公司,机队全部为空客机型。"]
+    },
+    {
+      "id": "it", "region": "港澳台", "iata": "IT", "icao": "TTW", "callsign": null,
+      "founded": 2014, "base": "台湾桃园", "alliance": "", "approx": ["founded", "icao", "callsign"],
+      "hubs": [["TPE", "台湾桃园"]],
+      "fleet": ["a20n", "a320", "a21n"],
+      "intro": "台湾虎航 2014 年首航,总部位于台湾桃园,是由中华航空与新加坡虎航合资创立的低成本航空公司,以桃园国际机场为主基地。",
+      "facts": ["呼号等代码信息暂未核实。"]
+    },
+    {
+      "id": "b7", "region": "港澳台", "iata": "B7", "icao": "UIA", "callsign": "Glory",
+      "founded": 1988, "base": "台湾", "alliance": "", "approx": ["founded"],
+      "hubs": [["TSA", "台北松山"], ["TPE", "台湾桃园"]],
+      "fleet": ["a20n", "a320", "a321", "at72"],
+      "intro": "立荣航空是长荣集团旗下在台湾运营的航空公司,1998 年由马公航空、大华航空、台湾航空等合并整合而成,以台北松山、桃园等机场为基地,运营 ATR 72 与空客 A320 系列机型。",
+      "facts": ["主要经营台湾岛内及区域短程航线。"]
+    },
+    {
+      "id": "fx", "region": "国际", "iata": "FX", "icao": "FDX", "callsign": "Federal",
+      "founded": 1971, "base": "美国孟菲斯", "alliance": "",
+      "hubs": [["MEM", "孟菲斯"], ["CAN", "广州白云"]],
+      "fleet": ["b752", "b763", "b77w", "b748", "md11"],
+      "intro": "联邦快递 1971 年成立于美国,是全球最大的货运航空公司之一,以孟菲斯为超级枢纽,2009 年在广州白云机场设立亚太转运中心。",
+      "facts": ["波音 777 货机、767 货机与 MD-11 货机都是其主力机型。"]
+    },
+    {
+      "id": "afr", "region": "国际", "iata": "AF", "icao": "AFR", "callsign": "Airfrance",
+      "founded": 1933, "base": "法国巴黎", "alliance": "天合联盟",
+      "hubs": [["CDG", "巴黎戴高乐"], ["ORY", "巴黎奥利"]],
+      "fleet": ["a20n", "a21n", "a320", "a321", "a332", "a359", "a388", "b77w", "b789"],
+      "intro": "法国航空 1933 年成立,总部在巴黎,以戴高乐机场为主要枢纽,是天合联盟的创始成员之一。",
+      "facts": ["与荷兰皇家航空同属法航荷航集团。", "本图鉴 3D 机库的波音 787-8 提供法国航空涂装。"]
+    },
+    {
+      "id": "baw", "region": "国际", "iata": "BA", "icao": "BAW", "callsign": "Speedbird",
+      "founded": 1974, "base": "英国伦敦", "alliance": "寰宇一家",
+      "hubs": [["LHR", "伦敦希思罗"], ["LGW", "伦敦盖特威克"]],
+      "fleet": ["a20n", "a21n", "a320", "a321", "a388", "b77w", "b788", "b789"],
+      "intro": "英国航空 1974 年由英国海外航空(BOAC)与英国欧洲航空(BEA)合并成立,总部在伦敦,以希思罗机场为主要枢纽,是寰宇一家的创始成员之一。",
+      "facts": ["「Speedbird」呼号源自帝国航空的经典涂装。", "本图鉴 3D 机库的波音 787-8 提供英国航空涂装。"]
+    },
+    {
+      "id": "ual", "region": "国际", "iata": "UA", "icao": "UAL", "callsign": "United",
+      "founded": 1926, "base": "美国芝加哥", "alliance": "星空联盟",
+      "hubs": [["ORD", "芝加哥奥黑尔"], ["DEN", "丹佛"], ["IAH", "休斯敦布什"], ["SFO", "旧金山"]],
+      "hubsNote": "美国枢纽机场不在本图鉴机场库中,仅作文字说明。",
+      "fleet": ["a319", "a320", "a321", "a20n", "a21n", "b738", "b77w", "b788", "b789"],
+      "intro": "美国联合航空的历史可追溯到 1926 年的瓦尼航空,总部在芝加哥,以芝加哥奥黑尔、丹佛、休斯敦、旧金山等地为枢纽,是星空联盟的创始成员之一。",
+      "facts": ["本图鉴 3D 机库的波音 787-8 提供美国联合航空涂装。"]
+    },
+    {
+      "id": "ana", "region": "国际", "iata": "NH", "icao": "ANA", "callsign": "All Nippon",
+      "founded": 1952, "base": "日本东京", "alliance": "星空联盟",
+      "hubs": [["HND", "东京羽田"], ["NRT", "东京成田"]],
+      "fleet": ["a20n", "a21n", "a320", "a321", "a388", "b738", "b77w", "b788", "b789"],
+      "intro": "全日空 1952 年成立,总部在东京,以羽田、成田机场为枢纽,是日本最大的航空公司之一,1999 年加入星空联盟,同时也是波音 787 的启动客户。",
+      "facts": ["2011 年接收全球首架波音 787。", "本图鉴 3D 机库的波音 787-8 提供全日空涂装。"]
+    }
+  ]
+}

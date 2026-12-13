@@ -52,8 +52,8 @@ function getTotals() {
       loadJson('../../data/airports.json'),
       loadJson('../../data/wiki.json'),
       loadQuiz(),
-      // P16 辨机指南组合数(徽章判定用;文件缺失不影响其余统计)
-      loadJson('../../data/spotter.json').catch(() => ({ pairs: [] })),
+      // P16 辨机指南组合数(徽章判定用):该模块尚未上线,暂按 0 组计;上线后改为读取 data/spotter.json
+      Promise.resolve({ pairs: [] }),
     ]).then(([lv, ap, wk, qz, sp]) => ({
       variants: [...new Set(lv.liveries.map((l) => l.variant))].length,
       glbVariants: GLB_IDS.length,     // P16:真实 3D 机型总数(机型鉴赏进度条)
@@ -117,14 +117,17 @@ const BADGES = [
   { id: 'fp-prov25',        name: '纵横华夏',     desc: '', dyn: () => '足迹覆盖 25 个省级区域',      test: (t, s) => s.fpProvs >= 25 },
   { id: 'fp-quad',          name: '四至打卡',     desc: '', dyn: () => '最北 / 最南 / 最东 / 最西机场各打卡一次', test: (t, s) => t.extKeys.length === 4 && t.extKeys.every((k) => s.visitedAirports.includes(k)) },
   { id: 'fp-region',        name: '七区走遍',     desc: '', dyn: () => '七大地理分区各有足迹',        test: (t, s) => s.fpRegions >= REGIONS.length },
-  { id: 'guess-first',      name: '初试身手',     desc: '完成 1 局看图猜机',     test: (t, s) => s.guess.rounds >= 1 },
-  { id: 'guess-perfect',    name: '火眼金睛',     desc: '看图猜机单局全对',     test: (t, s) => s.guess.perfect >= 1 },
-  { id: 'guess-100',        name: '猜机达人',     desc: '', dyn: () => '看图猜机累计答对 100 题',    test: (t, s) => s.guess.correct >= 100 },
+  { id: 'guess-first', soon: true,      name: '初试身手',     desc: '完成 1 局看图猜机',     test: (t, s) => s.guess.rounds >= 1 },
+  { id: 'guess-perfect', soon: true,    name: '火眼金睛',     desc: '看图猜机单局全对',     test: (t, s) => s.guess.perfect >= 1 },
+  { id: 'guess-100', soon: true,        name: '猜机达人',     desc: '', dyn: () => '看图猜机累计答对 100 题',    test: (t, s) => s.guess.correct >= 100 },
   { id: 'daily-first',      name: '今日一机',     desc: '每日一机首次打卡',     test: (t, s) => s.daily.days >= 1 },
   { id: 'daily-7',          name: '七日不断',     desc: '', dyn: () => '每日一机连续打卡 7 天',      test: (t, s) => s.daily.best >= 7 },
-  { id: 'tour',             name: '随队讲解',     desc: '看完一次自动导览',     test: (t, s) => !!s.tourDone },
-  { id: 'spotter',          name: '辨机学徒',     desc: '', dyn: (t) => `看完 ${t.spotterPairs} 组辨机指南`, test: (t, s) => t.spotterPairs > 0 && s.seenSpotter.length >= t.spotterPairs },
+  { id: 'tour', soon: true,             name: '随队讲解',     desc: '看完一次自动导览',     test: (t, s) => !!s.tourDone },
+  { id: 'spotter', soon: true,          name: '辨机学徒',     desc: '', dyn: (t) => `看完 ${t.spotterPairs} 组辨机指南`, test: (t, s) => t.spotterPairs > 0 && s.seenSpotter.length >= t.spotterPairs },
 ];
+
+/** soon = 对应玩法尚未上线:暂不参与判定、计数与展示,模块上线后去掉该标记 */
+const LIVE_BADGES = BADGES.filter((b) => !b.soon);
 
 /** 进度快照;t 传入时附带机场数据,用于算足迹覆盖的省份 / 地区数 */
 function collectState(t) {
@@ -181,13 +184,13 @@ export async function checkAchievements() {
   const st = collectState(totals);
   const earned = new Set(storeGet('badges', []) || []);
   const fresh = [];
-  for (const b of BADGES) {
+  for (const b of LIVE_BADGES) {
     if (earned.has(b.id)) continue;
     try { if (b.test(totals, st)) fresh.push(b.id); } catch { /* 单枚判定异常不阻断其余 */ }
   }
   if (fresh.length) {
     storeUpdate('badges', (arr) => [...new Set([...(arr || []), ...fresh])], []);
-    for (const id of fresh) showToast(`成就达成:${BADGES.find((b) => b.id === id).name}`);
+    for (const id of fresh) showToast(`成就达成:${LIVE_BADGES.find((b) => b.id === id).name}`);
   }
   return fresh;
 }
@@ -378,7 +381,7 @@ export function render(container, params) {
     ];
 
     const earned = new Set(storeGet('badges', []) || []);
-    const badgeTiles = BADGES.map((b) => {
+    const badgeTiles = LIVE_BADGES.map((b) => {
       const on = earned.has(b.id);
       const desc = b.dyn ? b.dyn(totals) : b.desc;
       return `
@@ -423,12 +426,10 @@ export function render(container, params) {
     </section>
 
     <section class="g-start glass-card anim-fade-up">
-      <h3>更多玩法 <span class="v-chip">辨机 · 足迹 · 航程 · 图鉴</span></h3>
+      <h3>更多玩法 <span class="v-chip">足迹 · 航程 · 图鉴</span></h3>
       <div class="g-cat-row">
-        <a class="btn btn-primary" href="#/guess">看图猜机</a>
-        <a class="btn btn-ghost" href="#/footprint">飞行足迹</a>
+        <a class="btn btn-primary" href="#/footprint">飞行足迹</a>
         <a class="btn btn-ghost" href="#/range">航程圈</a>
-        <a class="btn btn-ghost" href="#/spotter">辨机指南</a>
         <a class="btn btn-ghost" href="#/timeline">客机时间线</a>
         <a class="btn btn-ghost" href="#/engines">发动机图鉴</a>
         <a class="btn btn-ghost" href="#/airlines">航司图鉴</a>
@@ -446,7 +447,7 @@ export function render(container, params) {
     </section>
 
     <section class="g-badges anim-fade-up">
-      <h2 class="section-title">徽章墙 <span class="sub">BADGES · ${earned.size} / ${BADGES.length} 已点亮</span></h2>
+      <h2 class="section-title">徽章墙 <span class="sub">BADGES · ${earned.size} / ${LIVE_BADGES.length} 已点亮</span></h2>
       <div class="g-badge-wall">${badgeTiles}</div>
     </section>`;
 
