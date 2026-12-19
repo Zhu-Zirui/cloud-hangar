@@ -432,11 +432,41 @@ export function createPartsLayer(ctx) {
 
   /* ----- 相机飞行 + 2 秒驻留高亮 ----- */
   let hlTimer = null;
-  function flyToPart(partId) {
-    if (!index) return;
-    const a = index.anchors.get(partId);
-    if (!a) return;
-    const { L, H } = index.geo;
+  /** 某个部件的取景 { pos, tgt }:从部件指向外侧的方向退一段距离,距离按部件分组与机长定 */
+  const _pv = new THREE.Vector3();
+  function framePart(partId) {
+    if (!index || !acRef.ac) return null;
+    let a = index.anchors.get(partId);
+    if (!a) return null;
+    const { L, H, SP } = index.geo;
+    /* 左右成对的部件(两侧小翼 / 副翼 / 主起落架等)常合成一个网格,锚点落在机身中轴线上,
+       镜头会对着空处:这时改用左舷(+X)那一半的顶点重心 */
+    const own = index.partMeshes.get(partId) || [];
+    let diag = 0;                            // 部件本体包围盒的对角线长:决定要看多近
+    if (own.length) {
+      const bb2 = new THREE.Box3();
+      for (const o of own) bb2.union(new THREE.Box3().setFromObject(o));
+      const sz = bb2.getSize(new THREE.Vector3());
+      diag = sz.length();
+      if (Math.abs(a.x) < SP * 0.04 && sz.x > SP * 0.3 && sz.z < L * 0.4) {   // 整机单网格借来的网格(纵向贯通)不算成对部件
+        const half = new THREE.Box3();
+        let sx = 0, sy = 0, szc = 0, n = 0;
+        for (const o of own) {
+          const pos = o.geometry.attributes.position;
+          if (!pos) continue;
+          for (let i = 0; i < pos.count; i += Math.max(1, Math.floor(pos.count / 300))) {
+            _pv.fromBufferAttribute(pos, i).applyMatrix4(o.matrixWorld);
+            if (_pv.x <= 0) continue;
+            sx += _pv.x; sy += _pv.y; szc += _pv.z; n++;
+            half.expandByPoint(_pv);
+          }
+        }
+        if (n) {
+          a = new THREE.Vector3(sx / n, sy / n, szc / n);
+          diag = half.getSize(new THREE.Vector3()).length();
+        }
+      }
+    }
     const bb = new THREE.Box3().setFromObject(acRef.ac.root);
     const center = bb.getCenter(new THREE.Vector3());
     const dir = a.clone().sub(center);
@@ -445,10 +475,17 @@ export function createPartsLayer(ctx) {
     dir.normalize();
     if (Math.abs(dir.y) > 0.92) dir.y = 0.4; // 避免正俯/仰视
     const group = cardData ? (cardData.parts.find((p) => p.partId === partId) || {}).group : '机身';
-    const dist = Math.max((VIEW_DIST[group] ?? 0.5) * L, 5);
+    /* 距离:按分组取一个上限,小部件再按自身大小拉近(约 4.5 倍对角线),看得清又不至于贴脸 */
+    const far = (VIEW_DIST[group] ?? 0.5) * L;
+    const dist = Math.max(diag ? Math.min(far, Math.max(5.5, diag * 4.5)) : far, 5);
     const pos = a.clone().addScaledVector(dir, dist);
     pos.y = Math.max(pos.y, 1.4);
-    flyTo({ pos: pos.toArray(), tgt: a.toArray() }, 0.55);
+    return { pos: pos.toArray(), tgt: a.toArray() };
+  }
+  function flyToPart(partId) {
+    const f = framePart(partId);
+    if (!f) return;
+    flyTo(f, 0.55);
     setHighlight(partId);                    // 清单/胶囊跳转:驻留 2s
     clearTimeout(hlTimer);
     hlTimer = setTimeout(() => { if (hoverPart === partId) setHighlight(null); }, 2000);
@@ -456,11 +493,14 @@ export function createPartsLayer(ctx) {
   function focusPart(partId) { openCard(partId); flyToPart(partId); }
 
   /* ----- 开关 ----- */
-  function setActive(on) {
+  /* bare = 只启用高亮与拾取,不展开清单和热点圆点(自动导览用:镜头逐站对准部件,不需要清单) */
+  let bareMode = false;
+  function setActive(on, bare) {
+    bareMode = !!bare;
     active = on && !!index;
     if (active) {
-      renderPanel();
-      panel.classList.add('on');
+      if (!bareMode) renderPanel();
+      panel.classList.toggle('on', !bareMode);
     } else {
       panel.classList.remove('on');
       card.style.display = 'none';
@@ -468,7 +508,7 @@ export function createPartsLayer(ctx) {
       setHighlight(null);
       base.renderer.domElement.style.cursor = '';
     }
-    markerGroup.visible = active;
+    markerGroup.visible = active && !bareMode;
     return active;
   }
 
@@ -508,5 +548,10 @@ export function createPartsLayer(ctx) {
     setActive,
     rebind: () => rebuildIndex(),           // 涂装换装后由 viewer 调用
     dispose,
+    /* P16 自动导览用 */
+    framePart,                               // 只算取景不飞行;取不到返回 null
+    hasPart: (partId) => !!(index && (index.partMeshes.get(partId) || []).length),
+    highlight: (partId) => { setHighlight(partId); clearTimeout(hlTimer); },   // 高亮并保持,传 null 清除
+    partInfo: (partId) => (cardData ? cardData.parts.find((p) => p.partId === partId) : null) || null,
   };
 }

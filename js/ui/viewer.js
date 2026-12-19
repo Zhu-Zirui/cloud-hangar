@@ -3,7 +3,8 @@
  * 左:3D 舞台(场景基座 + 真实 GLB 整机 + 人形剪影/客梯车/米数标尺参照物)
  * 右:涂装 / 参数卡 / 相机预设;底部上一架·下一架 + 涂装/部件图鉴(P3)/舱内(P4 预留)。
  * P3:部件热点图鉴层(parts.js)挂在本页,partId 映射见该模块头注释。
- * P16:夜间灯光层(nightLights.js)随「夜间模式」点亮舷窗 / 航行灯 / 频闪与防撞灯 / 着陆灯,可分组开关。
+ * P16:夜间灯光层(nightLights.js)随「夜间模式」点亮舷窗 / 航行灯 / 频闪与防撞灯 / 着陆灯,可分组开关;
+ *     自动导览(tour.js)镜头绕机一周、逐站讲解,字幕取部件知识卡。
  */
 import * as THREE from 'three';
 import { createSceneBase } from '../scene.js';
@@ -16,6 +17,7 @@ import { buildHumanStandee, buildStairTruck, buildGroundRuler } from '../engine/
 import { getAllLiveries, liveriesForVariant } from '../engine/livery.js';
 import { createPartsLayer } from './parts.js';
 import { createNightLights, NL_GROUPS } from './nightLights.js';
+import { createTour } from './tour.js';
 import { favChipHTML, bindFavChips } from '../core/favs.js';
 import { drawShareCard, downloadCanvas, copyText } from '../core/share.js';
 
@@ -121,6 +123,7 @@ export function render(container, params) {
             <span class="v-chip btn-like" id="v-ruler" title="地面米数标尺(比例自检)">标尺</span>
             ${favChipHTML('aircraft', variantId, v.cnName)}
             <button class="v-chip btn-like" id="v-share" type="button" title="生成分享卡片并复制链接">分享</button>
+            <button class="v-chip btn-like" id="btn-tour" type="button" title="自动导览:镜头带你绕机一周,逐站讲解各部位">自动导览</button>
           </div>
         </div>
         <div class="v-bottom">
@@ -492,8 +495,22 @@ export function render(container, params) {
     btnParts.addEventListener('click', onParts);
     run(() => btnParts.removeEventListener('click', onParts));
 
+    /* ---------- P16:自动导览(镜头绕机一周,字幕取部件知识卡;完整看完计入成就) ---------- */
+    const tour = createTour({
+      base, acRef, parts: partsLayer, dims: v, flyTo,
+      title: `${v.cnName}(${familyCn})`,
+      mountEl: container.querySelector('.viewer-main'),
+      setParts: (on) => btnParts.classList.toggle('on', partsLayer.setActive(on, true)),   // 导览期间只开高亮,不展开清单
+      onDone: () => checkAchievements().catch(() => {}),   // 随队讲解
+    });
+    run(() => tour.dispose());
+    const btnTour = container.querySelector('#btn-tour');
+    const onTour = () => { if (!tour.active()) tour.start(); else tour.stop(); };
+    btnTour.addEventListener('click', onTour);
+    run(() => btnTour.removeEventListener('click', onTour));
+
     /* 调试通道(控制台可查几何上下文) */
-    window.__CH_DEBUG = { root: ac.root, variantId, camera: base.camera, controls: base.controls, scene: base.scene, nightLights };
+    window.__CH_DEBUG = { root: ac.root, variantId, camera: base.camera, controls: base.controls, scene: base.scene, nightLights, tour };
 
     /* 换机型时释放整机资源 */
     run(() => acRef.ac.dispose());

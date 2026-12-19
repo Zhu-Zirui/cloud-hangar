@@ -33,12 +33,13 @@ const ROUTES = {
   cookies:  { module: () => import('./ui/legal.js'),     nav: '' },
   links:    { module: () => import('./ui/links.js'),     nav: '' },  // 友情链接
   /* P16 新增页面:统一归"更多"菜单,导航高亮到菜单按钮。
-     辨机指南(#/spotter)与看图猜机(#/guess)的模块尚未完成,暂不登记路由;完成后在此登记并恢复菜单项 */
+     看图猜机(#/guess)的模块尚未完成,暂不登记路由;完成后在此登记并恢复菜单项 */
   timeline: { module: () => import('./ui/timeline.js'),  nav: 'more' },  // 客机进化时间线
   engines:  { module: () => import('./ui/engines.js'),   nav: 'more' },  // 发动机图鉴
   airlines: { module: () => import('./ui/airlines.js'),  nav: 'more' },  // 航司图鉴
   footprint:{ module: () => import('./ui/footprint.js'), nav: 'more' },  // 飞行足迹
   range:    { module: () => import('./ui/range.js'),     nav: 'more' },  // 航程圈
+  spotter:  { module: () => import('./ui/spotter.js'),   nav: 'more' },  // 辨机指南(易混机型 3D 并排比对)
 };
 
 let currentCleanup = null; // 当前页面的清理函数
@@ -91,7 +92,7 @@ async function navigate() {
   const noteSlot = document.getElementById('i18n-note-slot');
   if (noteSlot) {
     noteSlot.innerHTML = (note && ['wiki', 'game', 'airports', 'aircraft', 'terms', 'privacy', 'cookies',
-      'timeline', 'engines', 'airlines', 'footprint', 'range'].includes(route)) ? note : '';
+      'timeline', 'engines', 'airlines', 'footprint', 'range', 'spotter'].includes(route)) ? note : '';
   }
   applyDOM(app);
 }
