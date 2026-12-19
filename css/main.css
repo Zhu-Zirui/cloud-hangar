@@ -2075,3 +2075,7 @@ a.en-app > span { font-size: 12.5px; color: var(--ink-dim); text-align: center; 
 /* 菜单挂在带 backdrop-filter 的顶栏内部:这种嵌套下菜单自己的毛玻璃采样不到身后的页面内容,
    半透明的 .glass-card 底会让页面大标题透过菜单、和菜单项叠字(手机与桌面都会)——改用接近不透明的底色 */
 .nav-more-menu { background: rgba(9, 17, 31, 0.96); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5); }
+
+/* ========== §P16 批二:夜间停机坪 / 自动导览 / 辨机指南 / 看图猜机 / 首页每日一机 ========== */
+/* 查看页:夜间模式说明 */
+.nl-tip { margin: 6px 0 0; }

@@ -16,7 +16,8 @@ const DAY = {
 const NIGHT = {
   skyZenith: 0x020510, skyHorizon: 0x0e2038,
   fog: 0x0a1526, fogNear: 140, fogFar: 480,
-  hemi: 0.12, sun: 0.22, sunColor: 0x93b4ff, ambient: 0.05, exposure: 0.92,
+  /* 夜间停机坪(P16):只剩偏蓝的月光,机身上的舷窗与航行灯才立得住;再暗就看不清机身轮廓 */
+  hemi: 0.09, sun: 0.17, sunColor: 0x93b4ff, ambient: 0.04, exposure: 0.88,
 };
 
 /* ---------- 程序化天空:大球体 + 顶点色渐变 ---------- */

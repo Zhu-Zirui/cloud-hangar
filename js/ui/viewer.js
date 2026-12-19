@@ -3,6 +3,7 @@
  * 左:3D 舞台(场景基座 + 真实 GLB 整机 + 人形剪影/客梯车/米数标尺参照物)
  * 右:涂装 / 参数卡 / 相机预设;底部上一架·下一架 + 涂装/部件图鉴(P3)/舱内(P4 预留)。
  * P3:部件热点图鉴层(parts.js)挂在本页,partId 映射见该模块头注释。
+ * P16:夜间灯光层(nightLights.js)随「夜间模式」点亮舷窗 / 航行灯 / 频闪与防撞灯 / 着陆灯,可分组开关。
  */
 import * as THREE from 'three';
 import { createSceneBase } from '../scene.js';
@@ -14,6 +15,7 @@ import { buildHangarEnv, registerHangarBrand, HANGAR_BOUNDS } from '../engine/ha
 import { buildHumanStandee, buildStairTruck, buildGroundRuler } from '../engine/details.js';
 import { getAllLiveries, liveriesForVariant } from '../engine/livery.js';
 import { createPartsLayer } from './parts.js';
+import { createNightLights, NL_GROUPS } from './nightLights.js';
 import { favChipHTML, bindFavChips } from '../core/favs.js';
 import { drawShareCard, downloadCanvas, copyText } from '../core/share.js';
 
@@ -159,6 +161,14 @@ export function render(container, params) {
           <h3>展示开关</h3>
           <div class="anim-list">
             <label class="switch"><input type="checkbox" id="tg-night"><span class="slider"></span>夜间模式</label>
+            <p class="v-tip nl-tip">夜间模式:机库熄灯,整机停在夜色中的停机坪上。</p>
+            <div class="nl-opts" id="nl-opts">
+              <p class="nl-opts-title">夜间灯光<em>夜间模式下生效</em></p>
+              <label class="switch"><input type="checkbox" id="tg-nl-windows"><span class="slider"></span>客舱舷窗与驾驶舱</label>
+              <label class="switch"><input type="checkbox" id="tg-nl-nav"><span class="slider"></span>航行灯(左红右绿)</label>
+              <label class="switch"><input type="checkbox" id="tg-nl-blink"><span class="slider"></span>频闪灯与防撞灯</label>
+              <label class="switch"><input type="checkbox" id="tg-nl-landing"><span class="slider"></span>着陆灯</label>
+            </div>
             <p class="v-tip" style="margin-top:8px">当前机型为真实 3D 模型,起落架/襟翼为停放姿态,无收放动画(免费模型未含动画数据)。</p>
           </div>
         </section>
@@ -171,6 +181,7 @@ export function render(container, params) {
             <button class="btn btn-ghost btn-sm" data-cam="engine">发动机</button>
             <button class="btn btn-ghost btn-sm" data-cam="gear">起落架</button>
             <button class="btn btn-ghost btn-sm" data-cam="tail">尾翼</button>
+            <button class="btn btn-ghost btn-sm" data-cam="night" title="切换到夜间模式并飞到看灯光的位置">夜景</button>
           </div>
         </section>
         <section class="v-card glass-card">
@@ -198,6 +209,10 @@ export function render(container, params) {
     const hangar = buildHangarEnv(base.scene, base.renderer);
     hangar.setBrand(VARIANT_OEM[variantId] || 'boeing');
     run(() => hangar.dispose());
+
+    /* P16:夜间灯光层(第一次开夜间模式时才对整机打射线求舷窗等位置) */
+    const nightLights = createNightLights({ base });
+    run(() => nightLights.dispose());
 
     /* 相机离开机库壳体即隐藏钢架:侧视/俯视预设按约 2 倍机长取距,落在墙外或屋顶上方,
        不剖切的话柱梁正好横在镜头与飞机之间(墙体屋面本就是单面,外部视角可穿透) */
@@ -243,6 +258,7 @@ export function render(container, params) {
     const acRef = { ac };
     let partsLayer = null; // P3 部件热点层,相机通道就绪后创建
     base.addTick((dt, t) => acRef.ac.update(dt, t));
+    nightLights.bind(ac.root, v, variantId);
     const swWrap = container.querySelector('#lv-swatches');
     const lvSelect = container.querySelector('#lv-select');
     const lvCount = container.querySelector('#lv-count');
@@ -285,6 +301,7 @@ export function render(container, params) {
         const am = ALL_LV.airlines[def.airline] || {};
         if (am.color) curAccent = am.color; // P12:分享卡片主题色跟随涂装
         base.scene.add(acRef.ac.root);
+        nightLights.bind(acRef.ac.root, v, variantId);   // P16:夜间模式下灯光点位跟随新模型
         if (partsLayer) partsLayer.rebind();   // P3:换装后重建 partId 索引与热点圆点
         // 新模型起落架姿态不同,重校取景基线
         const bb2 = new THREE.Box3().setFromObject(acRef.ac.root);
@@ -353,10 +370,19 @@ export function render(container, params) {
       el.addEventListener('change', h);
       run(() => el.removeEventListener('change', h));
     };
+    /* 夜间模式 = 夜色中的停机坪:整座机库隐藏,露出夜空与机坪,机身只剩月光,舷窗与航行灯才立得住 */
     bind('#tg-night', (on) => {
-      acRef.ac.setNight(on); base.setNight(on); hangar.setNight(on);
+      acRef.ac.setNight(on); base.setNight(on); nightLights.setNight(on);
+      hangar.group.visible = !on;
       if (on) { storeSet('nightUsed', true); checkAchievements().catch(() => {}); } // P6:夜航体验徽章
     });
+
+    /* P16:夜间灯光分组开关(沿用上次的选择) */
+    for (const name of NL_GROUPS) {
+      const el = container.querySelector(`#tg-nl-${name}`);
+      el.checked = nightLights.getOption(name);
+      el.addEventListener('change', () => nightLights.setOption(name, el.checked));
+    }
 
     const rulerBtn = container.querySelector('#v-ruler');
     const onRuler = () => {
@@ -418,7 +444,8 @@ export function render(container, params) {
       gear:   { pos: [mainGx + 7.5, 1.7, mainGz + 8.5], tgt: [mainGx * 0.7, 1.3, mainGz] },
       tail:   { pos: [-SP * 0.42, cH + finH * 0.7, zTail - dCam * 0.34],
                 tgt: [0, cH + finH * 0.55, zTail + finH * 1.2] },
-    };
+      // 夜景:左前下方的低机位,舷窗与翼尖灯都在画面里
+      night:  { pos: [L * 0.62, cH * 0.55, L * 1.02], tgt: [0, cH * 0.95, 0] },    };
 
     let tween = null;
     function flyTo(preset, dur = 0.9) {
@@ -438,8 +465,12 @@ export function render(container, params) {
     });
     base.controls.addEventListener('start', () => { tween = null; });
 
+    const tgNight = container.querySelector('#tg-night');
     container.querySelectorAll('[data-cam]').forEach((btn) => {
-      const h = () => flyTo(PRESETS[btn.dataset.cam]);
+      const h = () => {
+        if (btn.dataset.cam === 'night' && tgNight && !tgNight.checked) tgNight.click();   // 夜景 = 夜间模式 + 取景
+        flyTo(PRESETS[btn.dataset.cam]);
+      };
       btn.addEventListener('click', h);
       run(() => btn.removeEventListener('click', h));
     });
@@ -462,7 +493,7 @@ export function render(container, params) {
     run(() => btnParts.removeEventListener('click', onParts));
 
     /* 调试通道(控制台可查几何上下文) */
-    window.__CH_DEBUG = { root: ac.root, variantId, camera: base.camera, controls: base.controls, scene: base.scene };
+    window.__CH_DEBUG = { root: ac.root, variantId, camera: base.camera, controls: base.controls, scene: base.scene, nightLights };
 
     /* 换机型时释放整机资源 */
     run(() => acRef.ac.dispose());
