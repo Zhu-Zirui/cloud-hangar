@@ -38,21 +38,22 @@
 
 ## 它是什么 / What is it
 
-一个**无需安装、无后端、纯静态**的 3D 航空知识平台:打开浏览器即可 360° 赏机、切换真实航司涂装、走进驾驶舱与客舱、浏览全国机场、读民航百科、刷题晋级。
+一个**无需安装、无后端、纯静态**的 3D 航空知识平台:打开浏览器即可 360° 赏机、切换真实航司涂装、走进驾驶舱与客舱、浏览全国机场、读民航百科、刷题晋级、看图猜机。
 
-A purely static, backend-free 3D aviation knowledge platform — browse aircraft in 3D, switch real airline liveries, tour the cockpit and cabin, explore Chinese airports, read the encyclopedia, and level up through quizzes.
+A purely static, backend-free 3D aviation knowledge platform — browse aircraft in 3D, switch real airline liveries, tour the cockpit and cabin, explore Chinese airports, read the encyclopedia, level up through quizzes, and play the photo quiz.
 
 ## 核心功能 / Key Features
 
 | 模块 | 内容 / Highlights |
 | ---- | ----------------- |
-| ✈️ 机库 3D 图鉴 | **43 个机型变体**真实 GLB 模型(波音/空客/商飞/巴航/ATR/麦道/图波列夫/安东诺夫/福克/协和…),360° 查看、相机预设、夜间模式 |
+| ✈️ 机库 3D 图鉴 | **43 个机型变体**真实 GLB 模型(波音/空客/商飞/巴航/ATR/麦道/图波列夫/安东诺夫/福克/协和…),360° 查看、相机预设、自动导览(镜头绕机一周逐站讲解)、夜间停机坪灯光(舷窗 / 航行灯 / 频闪 / 着陆灯) |
 | 🎨 涂装切换 | 787-8 等 10 款真实航司涂装整体换装,机库背景品牌联动(波音/空客/商飞…),分享卡片跟随涂装主色 |
 | 🔍 部件图鉴 | 30 张部件知识卡,点击模型部件即飞行定位 + 讲解 |
 | 🛫 舱内漫游 | 第一人称驾驶舱(A320 标准 SOP 起降演示、英文口令)+ 客舱漫游 |
 | 🛬 机场图鉴 | **287 座中国机场**(34 个省级区域全覆盖):三视图、程序化跑道布局图、可缩放分布地图、基地航司 |
 | 📖 民航百科 + 答题 | 40 条百科词条、**260 题题库**、难度自适应闯关、每日一题、错题本、收集仪表盘与徽章成就 |
 | ⚖️ 机型对比 | 78 款机型全目录 12 项参数并排对比 |
+| 🎮 看图猜机 + 辨机指南 | **748 张飞友实拍照片**四选一猜机型(维基共享资源开放授权作品,逐张署名;含 TWA 传统涂装、星球大战 R2-D2、汉莎复古等彩绘);8 组易混机型 3D 并排比对与识别要点;每日一机打卡 |
 | 🧭 飞行足迹 + 航程圈 | 在 287 座机场地图上打卡到访机场(省份 / 七大地理分区 / 四至机场任务与旅客等级);按机型航程画航程圈,检查任意两场能否直飞并对比机型覆盖 |
 | 📚 发动机 / 航司 / 时间线图鉴 | 51 型发动机(参数、来历、装备机型)、49 家航司(代码、枢纽、机队、涂装)、78 款机型按首飞年份排成的厂商泳道时间线与参数演化图 |
 | 🌍 10 语种界面 | 简中/繁中/英/法/俄/阿(RTL)/西/日/朝/印地,按 IP 归属地自动选择 |
@@ -85,9 +86,10 @@ cloud-hangar/
 │   ├── models/        # 43 个机型变体 GLB(运行时加载)
 │   ├── logos/         # 航司/厂商 LOGO 与品牌图
 │   ├── icons/         # PWA 图标与 OG 分享图
+│   ├── guess/         # 看图猜机题图(748 张 WebP,来源与许可见 CREDITS.md)
 │   └── CREDITS.md     # 素材来源与许可
 ├── css/main.css       # 全站设计系统
-├── data/              # aircraft/ airports wiki quiz parts liveries…(JSON 数据)
+├── data/              # aircraft/ airports wiki quiz guess parts liveries…(JSON 数据)
 ├── js/
 │   ├── core/          # store / i18n / auth / share …
 │   ├── engine/        # 3D 引擎(gltfModel / families / hangarEnv …)
@@ -95,7 +97,7 @@ cloud-hangar/
 │   ├── locales/       # 10 语种语言包
 │   ├── ui/            # 各页面(hangar / viewer / airports / wiki / game …)
 │   └── main.js        # hash 路由与启动
-├── dev/               # 模型转换与图标生成脚本(ac2glb.py / dae2glb.py / gen-icons.py)
+├── dev/               # 模型转换 / 图标生成 / 题图采集脚本(ac2glb.py / dae2glb.py / gen-icons.py / guess_photos.py)
 ├── index.html
 ├── sw.js              # Service Worker(可离线)
 └── PROGRESS.md        # 开发进度账本

@@ -25,7 +25,8 @@ export const LANGS = [
 ];
 
 const DEFAULT_TITLE = 'AeroAtlas · 中国民航 3D 图鉴';
-const CJK_RE = /[\u3400-\u9fff\uf900-\ufaff]/;
+// 汉字 + 中日韩标点 + 全角符号:纯标点节点(链接之间的"、"、句末的"。")也要能查表
+const CJK_RE = /[\u3000-\u303f\u3400-\u9fff\uf900-\ufaff\uff00-\uffef]/;
 
 let lang = null;          // 当前 LANGS 项
 let dict = null;          // 当前语言包 { ui, provinces, oems, meta, notice }
@@ -161,24 +162,30 @@ export function t(zh) {
   return out === null ? zh : out;
 }
 
+/** 整串精确查表:名称映射 / 省份 / 厂商 / 语言包精确条目(不含模式);查不到返回 null */
+function lookupExact(s) {
+  if (nameMap && nameMap[s]) return nameMap[s];
+  const prov = dict.provinces && dict.provinces[s];
+  if (prov) return prov;
+  const oem = dict.oems && dict.oems[s];
+  if (oem) return oem;
+  return exact.get(s) || null;
+}
+
 /** 单条文本翻译;无可译内容返回 null */
 function trText(raw) {
   const lead = raw.match(/^\s*/)[0];
   const trail = raw.match(/\s*$/)[0];
   const s = raw.trim().replace(/\s+/g, ' ');
   if (!s || !CJK_RE.test(s)) return null;
-  if (nameMap && nameMap[s]) return lead + nameMap[s] + trail;
-  const prov = dict.provinces && dict.provinces[s];
-  if (prov) return lead + prov + trail;
-  const oem = dict.oems && dict.oems[s];
-  if (oem) return lead + oem + trail;
-  const ex = exact.get(s);
+  const ex = lookupExact(s);
   if (ex) return lead + ex + trail;
   for (const p of patterns) {
     const m = p.re.exec(s);
     if (m) {
       let out = p.v;
-      for (let i = 1; i < m.length; i++) out = out.replace('{}', m[i]);
+      /* 占位里捕到的是名称(段位名 / 机型名 …)时也查一次表,否则整句译文里会夹一个中文词 */
+      for (let i = 1; i < m.length; i++) out = out.replace('{}', lookupExact(m[i].trim()) || m[i]);
       return lead + out + trail;
     }
   }

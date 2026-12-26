@@ -76,7 +76,7 @@ export function renderDailyAircraft(el, opts = {}) {
         </a>
         <div class="da-body">
           <h3>${a.cn}${a.approx ? ' <i class="cmp-approx">约</i>' : ''}</h3>
-          <p class="da-sub">${a.status} · 首飞 ${a.first} 年</p>
+          <p class="da-sub"><span>${a.status}</span> · 首飞 ${a.first} 年</p>
           <ul class="da-specs">
             ${spec('机身长', `${a.length.toFixed(2)} m`)}
             ${spec('翼展', `${a.span.toFixed(2)} m`)}

@@ -2169,3 +2169,49 @@ a.en-app > span { font-size: 12.5px; color: var(--ink-dim); text-align: center; 
   .tour-actions { width: 100%; justify-content: flex-end; }
   .tour-text { font-size: 13px; }
 }
+
+/* ===== §P16 批二 看图猜机(#/guess):开局卡片 + 照片舞台 + 署名 ===== */
+.gz-intro { margin-top: 22px; padding: 24px 30px 28px; }
+.gz-intro p { color: var(--ink-dim); line-height: 1.8; margin-bottom: 12px; }
+.gz-record { font-family: var(--mono); font-size: 13px; color: var(--ink); }
+.gz-quiz { margin-top: 22px; margin-bottom: 46px; padding: 24px 30px 28px; }
+/* 题面两栏:照片在左占满,问题与选项在右(窄屏上下排) */
+.gz-main { display: grid; grid-template-columns: minmax(0, 1fr) 310px; gap: 22px; align-items: center; }
+.gz-side .g-q { margin-bottom: 12px; font-size: 17px; }
+.gz-side .g-opts { grid-template-columns: 1fr; }
+.gz-photo {
+  position: relative; display: flex; justify-content: center; align-items: center;
+  min-height: 240px; border-radius: var(--radius-sm);
+  background: #050a14; overflow: hidden;
+}
+.gz-photo img { display: block; max-width: 100%; max-height: min(64vh, 620px); width: auto; height: auto; }
+.gz-photo.noimg img { visibility: hidden; }
+.gz-photo .v-loading { position: absolute; inset: 0; }
+.gz-noimg { color: var(--ink-dim); font-size: 14px; }
+.gz-line { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; margin-bottom: 8px; }
+.gz-line b { font-size: 17px; }
+.gz-livery { color: var(--warn); font-size: 13.5px; }
+.gz-k { display: inline-block; margin-right: 8px; color: var(--ink-dim); font-size: 13px; }
+.gz-k + b { margin-right: 18px; font-family: var(--mono); font-weight: 600; }
+.gz-credit { font-size: 12.5px; color: var(--ink-faint); }
+.gz-credit a { color: var(--ink-dim); text-decoration: underline dotted; text-underline-offset: 3px; }
+@media (max-width: 900px) {
+  .gz-main { grid-template-columns: 1fr; gap: 14px; }
+  .gz-photo img { max-height: 44vh; }
+  .gz-side .g-opts { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 720px) {
+  .gz-quiz, .gz-intro { padding: 18px 16px 22px; }
+}
+
+/* P16 看图猜机:.v-loading / .btn 的 display 会盖过 [hidden],加载层与"进入机库"按钮须显式关闭 */
+#gz-loading[hidden], .gz-quiz .btn[hidden] { display: none; }
+
+/* 看图猜机:窄屏下底部按钮不折字,放不下就整颗换行 */
+.gz-quiz .g-detail-foot { flex-wrap: wrap; }
+.gz-quiz .g-detail-foot .btn { white-space: nowrap; }
+
+/* 非中文语言下品牌副标题很长(英文约 312px),1280 宽的屏幕会把主导航挤进横向滚动条里被截断:中等宽度起隐藏副标题 */
+@media (max-width: 1420px) {
+  html:not([lang^="zh"]) .brand-sub { display: none; }
+}

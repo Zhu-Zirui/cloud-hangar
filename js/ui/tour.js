@@ -82,7 +82,9 @@ export function createTour(ctx) {
   function buildStops() {
     const list = [{
       name: '整机概览',
-      text: `这是${title}:机身长 ${dims.length.toFixed(1)} 米、翼展 ${dims.span.toFixed(1)} 米。镜头将从机头到机尾带你走一圈。`,
+      /* 机型名单独成节点(渲染时插入 <b>),非中文语言下才能按名称映射表翻译 */
+      before: '这是', nameNode: title,
+      text: `:机身长 ${dims.length.toFixed(1)} 米、翼展 ${dims.span.toFixed(1)} 米。镜头将从机头到机尾带你走一圈。`,
       frame: overall(1),
     }];
     for (const id of STOPS) {
@@ -104,7 +106,14 @@ export function createTour(ctx) {
     bar.querySelector('.tour-progress i').style.width = `${((i + 1) / stops.length) * 100}%`;
     bar.querySelector('.tour-step').textContent = `自动导览 · 第 ${i + 1} / ${stops.length} 站`;
     bar.querySelector('.tour-name').textContent = s.name;
-    bar.querySelector('.tour-text').textContent = s.text;
+    const textEl = bar.querySelector('.tour-text');
+    if (s.nameNode) {
+      textEl.textContent = s.before;
+      textEl.appendChild(Object.assign(document.createElement('b'), { textContent: s.nameNode }));
+      textEl.appendChild(document.createTextNode(s.text));
+    } else {
+      textEl.textContent = s.text;
+    }
     tag.hidden = !s.part;                      // 整机概览 / 结束两站没有具体部件
     tag.querySelector('span').textContent = s.name;
   }

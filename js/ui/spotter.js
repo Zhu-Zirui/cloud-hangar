@@ -238,8 +238,12 @@ export function render(container, params) {
 
     const b = ensureScene();
     stageEl.hidden = false;
-    container.querySelector('#sp-tag-a').textContent = `A · ${va.cnName}`;
-    container.querySelector('#sp-tag-b').textContent = `B · ${vb.cnName}`;
+    /* 字母与机型名各占一个文本节点:机型名才能按名称映射表翻译 */
+    for (const [sel, letter, v] of [['#sp-tag-a', 'A', va], ['#sp-tag-b', 'B', vb]]) {
+      const tagEl = container.querySelector(sel);
+      tagEl.textContent = `${letter} · `;
+      tagEl.appendChild(Object.assign(document.createElement('b'), { textContent: v.cnName }));
+    }
     for (const m of models) { b.scene.remove(m.ac.root); m.ac.dispose(); }
     models = [];
     loadingEl.hidden = false;

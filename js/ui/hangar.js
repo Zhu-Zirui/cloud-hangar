@@ -10,6 +10,7 @@ import { buildGltfAircraft } from '../engine/gltfModel.js';
 import { getAllLiveries } from '../engine/livery.js';
 import { storeGet } from '../core/store.js';
 import { checkAchievements, RANKS } from './game.js';
+import { renderDailyAircraft } from './daily.js';
 
 /* 机型卡片:数据来自 data/aircraft/*.json(仅真实模型变体,loadAllVariants 已过滤) */
 const CARD_DESC = {
@@ -151,6 +152,11 @@ export function render(container) {
       </div>
     </section>
 
+    <section class="g-daily-sec anim-fade-up" id="home-daily">
+      <h2 class="section-title">每日一机 <span class="sub">DAILY AIRCRAFT · 每天认识一款机型</span></h2>
+      <div id="home-daily-card"></div>
+    </section>
+
     <section id="fleet">
       <h2 class="section-title">机队图鉴
         <span class="sub" id="fleet-sub">FLEET · -- VARIANTS · 点击卡片进入机库</span>
@@ -169,6 +175,9 @@ export function render(container) {
     rankEl.textContent = `${RANKS[rank]} ${'★'.repeat(rank === 4 ? 5 : rank)}`;
   }
   checkAchievements().catch(() => {});
+
+  /* P16 每日一机卡片(与成就中心共用 daily.js;打卡后补检成就) */
+  renderDailyAircraft(container.querySelector('#home-daily-card'), { onCheckin: () => checkAchievements().catch(() => {}) });
 
   /* 机队卡片:异步读全量变体 JSON;涂装角标读 liveries.json(可切换涂装数);
      机型数量回填 hero 文案与标题(不再写死) */

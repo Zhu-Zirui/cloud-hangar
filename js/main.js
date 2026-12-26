@@ -4,7 +4,7 @@
  *         #/login #/register #/account(本机账号) #/terms #/privacy #/cookies(法律文档) #/links(友情链接)
  *         #/compare(机型对比) #/cabin(舱内漫游)
  *         P16:#/footprint(飞行足迹) #/range(航程圈) #/timeline(客机时间线) #/engines(发动机图鉴)
- *             #/airlines(航司图鉴) —— 归"更多"菜单高亮;#/spotter(辨机指南)#/guess(看图猜机)待实现
+ *             #/airlines(航司图鉴) #/spotter(辨机指南) #/guess(看图猜机) —— 归"更多"菜单高亮
  * 页面模块约定:导出 render(container, params) → 返回清理函数或 null。
  * 切换路由时先调用上一页的清理函数(释放 3D 场景 RAF/监听器),再挂载新页。
  */
@@ -32,14 +32,14 @@ const ROUTES = {
   privacy:  { module: () => import('./ui/legal.js'),     nav: '' },
   cookies:  { module: () => import('./ui/legal.js'),     nav: '' },
   links:    { module: () => import('./ui/links.js'),     nav: '' },  // 友情链接
-  /* P16 新增页面:统一归"更多"菜单,导航高亮到菜单按钮。
-     看图猜机(#/guess)的模块尚未完成,暂不登记路由;完成后在此登记并恢复菜单项 */
+  /* P16 新增页面:统一归"更多"菜单,导航高亮到菜单按钮 */
   timeline: { module: () => import('./ui/timeline.js'),  nav: 'more' },  // 客机进化时间线
   engines:  { module: () => import('./ui/engines.js'),   nav: 'more' },  // 发动机图鉴
   airlines: { module: () => import('./ui/airlines.js'),  nav: 'more' },  // 航司图鉴
   footprint:{ module: () => import('./ui/footprint.js'), nav: 'more' },  // 飞行足迹
   range:    { module: () => import('./ui/range.js'),     nav: 'more' },  // 航程圈
   spotter:  { module: () => import('./ui/spotter.js'),   nav: 'more' },  // 辨机指南(易混机型 3D 并排比对)
+  guess:    { module: () => import('./ui/guess.js'),     nav: 'more' },  // 看图猜机(飞友实拍照片四选一)
 };
 
 let currentCleanup = null; // 当前页面的清理函数
@@ -92,7 +92,7 @@ async function navigate() {
   const noteSlot = document.getElementById('i18n-note-slot');
   if (noteSlot) {
     noteSlot.innerHTML = (note && ['wiki', 'game', 'airports', 'aircraft', 'terms', 'privacy', 'cookies',
-      'timeline', 'engines', 'airlines', 'footprint', 'range', 'spotter'].includes(route)) ? note : '';
+      'timeline', 'engines', 'airlines', 'footprint', 'range', 'spotter', 'guess'].includes(route)) ? note : '';
   }
   applyDOM(app);
 }
