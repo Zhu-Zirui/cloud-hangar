@@ -6,7 +6,7 @@
  * 不依赖 three;地图缩放平移沿用 airports.js 的 .ap-map 事件委托。
  */
 import { storeGet, storeSet } from '../core/store.js';
-import { t } from '../core/i18n.js';
+import { t, pickName } from '../core/i18n.js';
 import { checkAchievements } from './game.js';
 import { apKey, airportExtremes, footprintStats, REGIONS, MUNICIPALITIES } from './geo.js';
 import { mapShell } from './chinaMap.js';
@@ -189,14 +189,14 @@ export function render(container) {
     provNEl.textContent = `${st.provs.size} / ${allProv}`;
     provEl.innerHTML = provs.map((p) => {
       const rec = byProv.get(p);
-      return `<span class="fp-prov-chip${rec.hit ? ' on' : ''}${rec.hit === rec.total ? ' full' : ''}" title="${p} ${rec.hit}/${rec.total}">${p}<i>${rec.hit}/${rec.total}</i></span>`;
+      return `<span class="fp-prov-chip${rec.hit ? ' on' : ''}${rec.hit === rec.total ? ' full' : ''}" title="${t(p)} ${rec.hit}/${rec.total}">${p}<i>${rec.hit}/${rec.total}</i></span>`;
     }).join('');
 
     /* 我的足迹 */
     const seen = st.seen.slice().sort((p, q) => provIndex(p.province) - provIndex(q.province) || String(p.pinyin || p.cn).localeCompare(String(q.pinyin || q.cn), 'zh'));
-    listNEl.textContent = `${seen.length} 座`;
+    listNEl.textContent = t(`${seen.length} 座机场`);   // 渲染后才赋值,走代码级翻译;写"座机场"以免套上座位数的"{} 座"
     listEl.innerHTML = seen.length ? seen.map((a) => `
-      <span class="fp-chip"><a href="#/airports/${apKey(a)}" title="查看机场详情">${a.iata || a.icao || a.cn} ${a.cn}</a>
+      <span class="fp-chip"><a href="#/airports/${apKey(a)}" title="查看机场详情">${a.iata || a.icao || a.cn} ${pickName(a.cn)}</a>
         <button type="button" data-id="${apKey(a)}" aria-label="取消打卡" title="取消打卡">✕</button></span>`).join('')
       : '<p class="v-tip">还没有足迹。点击地图上的机场,或在上方"快速打卡"里选择去过的机场。</p>';
 
@@ -292,7 +292,7 @@ export function render(container) {
       quick.innerHTML = '<option value="">选择去过的机场…</option>' + PROV_ORDER.map((p) => {
         const items = list.filter((a) => a.province === p)
           .sort((x, y) => String(x.pinyin || x.cn).localeCompare(String(y.pinyin || y.cn), 'zh'));
-        return items.length ? `<optgroup label="${p}">${items.map((a) => `<option value="${apKey(a)}">${a.cn}${a.iata ? ` ${a.iata}` : ''}</option>`).join('')}</optgroup>` : '';
+        return items.length ? `<optgroup label="${p}">${items.map((a) => `<option value="${apKey(a)}">${pickName(a.cn)}${a.iata ? ` ${a.iata}` : ''}</option>`).join('')}</optgroup>` : '';
       }).join('');
       drawPanels();
     })

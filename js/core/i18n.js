@@ -3,7 +3,8 @@
  * 架构:运行时 DOM 文本翻译。页面代码零侵入,渲染后的文本节点/常用属性
  * 按「语言包词典」整体替换;数据名称(机场/航司/部件/机型)走 names.js 映射表。
  * - 语言检测:navigator.languages → cav3d.lang 持久化;默认简体中文。
- * - zh-CN 为源语言(恒等),其余语言包按需动态 import(js/locales/<code>.js)。
+ * - zh-CN 为源语言(恒等),其余语言包按需动态 import(js/locales/<code>.js;篇幅超 800 行的
+ *   词条拆在同目录 <code>-p16.js,由主包 import 后并进 ui)。
  * - 阿拉伯语 RTL:html[dir=rtl],配合 main.css §I18N。
  * - MutationObserver 兜底覆盖晚插入节点(toast / 命令面板 / 成就弹窗)。
  * - 深度内容(百科正文/题库/法律文本/机场冷知识)暂仅中文,非中文语言下由
@@ -172,27 +173,45 @@ function lookupExact(s) {
   return exact.get(s) || null;
 }
 
+/** 整串翻译:精确表 → 模式(捕获组只按名称 / 精确表查,不再套模式——否则会在中文深度内容里译出零碎英文);都查不到返回 null */
+function trString(s) {
+  const ex = lookupExact(s);
+  if (ex) return ex;
+  for (const p of patterns) {
+    const m = p.re.exec(s);
+    if (m) {
+      let out = p.v;
+      /* 占位里捕到的是名称(段位名 / 机型名 / "停产" 这类状态词)时查一次表,免得整句译文里夹中文;
+         嵌套片段(如"厂商 · 停产(1978)")另写成更具体的模式 */
+      for (let i = 1; i < m.length; i++) out = out.replace('{}', lookupExact(m[i].trim()) || m[i]);
+      return out;
+    }
+  }
+  return null;
+}
+
 /** 单条文本翻译;无可译内容返回 null */
 function trText(raw) {
   const lead = raw.match(/^\s*/)[0];
   const trail = raw.match(/\s*$/)[0];
   const s = raw.trim().replace(/\s+/g, ' ');
   if (!s || !CJK_RE.test(s)) return null;
-  const ex = lookupExact(s);
-  if (ex) return lead + ex + trail;
-  for (const p of patterns) {
-    const m = p.re.exec(s);
-    if (m) {
-      let out = p.v;
-      /* 占位里捕到的是名称(段位名 / 机型名 …)时也查一次表,否则整句译文里会夹一个中文词 */
-      for (let i = 1; i < m.length; i++) out = out.replace('{}', lookupExact(m[i].trim()) || m[i]);
-      return lead + out + trail;
-    }
-  }
-  return null;
+  const out = trString(s);
+  return out === null ? null : lead + out + trail;
 }
 
-/** 翻译一个子树的文本节点与 title/placeholder/aria-label 属性 */
+const ATTRS = ['title', 'placeholder', 'aria-label', 'label'];   // label:<optgroup> / <option> 的分组名
+
+function applyAttrs(el) {
+  for (const a of ATTRS) {
+    const v = el.getAttribute(a);
+    if (!v) continue;
+    const out = trText(v);
+    if (out) el.setAttribute(a, out);
+  }
+}
+
+/** 翻译一个子树的文本节点与 title / placeholder / aria-label / label 属性 */
 export function applyDOM(root) {
   if (!dict || lang.code === 'zh-CN' || !root) return;
   translating = true;
@@ -210,14 +229,11 @@ export function applyDOM(root) {
       const out = trText(n.nodeValue);
       if (out) n.nodeValue = out;
     }
-    root.querySelectorAll('[title],[placeholder],[aria-label]').forEach((el) => {
+    /* 观察器传入的"新插入节点"往往自己就带 title / label:querySelectorAll 不含自身,要单独处理 */
+    if (root.matches(ATTRS.map((a) => `[${a}]`).join(','))) applyAttrs(root);
+    root.querySelectorAll(ATTRS.map((a) => `[${a}]`).join(',')).forEach((el) => {
       if (el.closest('[data-i18n-skip]')) return;
-      for (const a of ['title', 'placeholder', 'aria-label']) {
-        const v = el.getAttribute(a);
-        if (!v) continue;
-        const out = trText(v);
-        if (out) el.setAttribute(a, out);
-      }
+      applyAttrs(el);
     });
   } finally {
     translating = false;

@@ -94,7 +94,7 @@ cloud-hangar/
 │   ├── core/          # store / i18n / auth / share …
 │   ├── engine/        # 3D 引擎(gltfModel / families / hangarEnv …)
 │   ├── interior/      # 驾驶舱与客舱
-│   ├── locales/       # 10 语种语言包
+│   ├── locales/       # 10 语种语言包(主包 + 各自的 -p16 拆分件)
 │   ├── ui/            # 各页面(hangar / viewer / airports / wiki / game …)
 │   └── main.js        # hash 路由与启动
 ├── dev/               # 模型转换 / 图标生成 / 题图采集脚本(ac2glb.py / dae2glb.py / gen-icons.py / guess_photos.py)

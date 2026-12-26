@@ -10,6 +10,7 @@ import { GLB_IDS } from '../engine/glbVariants.js';
 import { gcKm, ringPoints, pathPoints, cruiseKmh, apKey } from './geo.js';
 import { mapShell, linePoints } from './chinaMap.js';
 import { toXY, PROV_ORDER } from './airports.js';
+import { pickName } from '../core/i18n.js';
 
 const REAL = new Set(GLB_IDS);
 const DEFAULT_VIEW = '0 0 560 570';
@@ -140,7 +141,7 @@ export function render(container) {
       side += `
       <section class="rg-panel glass-card hud-frame">
         <h3>航线检查</h3>
-        <p class="rg-route">${D.iata || D.icao} ${D.cn} <i>→</i> ${R.iata || R.icao} ${R.cn}</p>
+        <p class="rg-route">${D.iata || D.icao} ${pickName(D.cn)} <i>→</i> ${R.iata || R.icao} ${pickName(R.cn)}</p>
         <p class="rg-dist">大圆距离 <b>${dKm.toLocaleString()}</b> km</p>
         ${verdict(A)}${B ? verdict(B) : ''}
         <details class="rg-capable">
@@ -210,7 +211,7 @@ export function render(container) {
     /* 机场下拉:按省份分组 */
     const airportHtml = PROV_ORDER.map((p) => {
       const items = airports.filter((a) => a.province === p && Array.isArray(a.coord)).sort(byPinyin);
-      return items.length ? `<optgroup label="${p}">${items.map((a) => `<option value="${apKey(a)}">${a.cn}${a.iata ? ` ${a.iata}` : ''}</option>`).join('')}</optgroup>` : '';
+      return items.length ? `<optgroup label="${p}">${items.map((a) => `<option value="${apKey(a)}">${pickName(a.cn)}${a.iata ? ` ${a.iata}` : ''}</option>`).join('')}</optgroup>` : '';
     }).join('');
     selDep.innerHTML = airportHtml;
     selArr.innerHTML = '<option value="">不做航线检查</option>' + airportHtml;

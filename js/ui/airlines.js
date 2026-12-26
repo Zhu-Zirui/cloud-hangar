@@ -172,7 +172,7 @@ function cardHTML(a, liv) {
     <ul class="al-meta">
       <li><span>成立</span><b>${a.founded ? `${(a.approx || []).includes('founded') ? '约 ' : ''}${a.founded}` : '—'}</b></li>
       <li><span>基地</span><b>${a.base}</b></li>
-      <li><span>图鉴机型</span><b>${fleet.length ? `${fleet.length} 款` : '—'}</b></li>
+      <li><span>图鉴机型</span><b>${fleet.length ? `${fleet.length} 款机型` : '—'}</b></li>
     </ul>
     <div class="al-tags">
       ${a.alliance ? `<span class="chip">${a.alliance}</span>` : ''}
@@ -192,7 +192,8 @@ function renderDetail(container, a, airlines, liv, catalog) {
   const name = (vid) => (byId.get(vid) || {}).cn || vid.toUpperCase();
   const regionPeers = airlines.filter((x) => x.region === a.region && x.id !== a.id);
 
-  /* 代码格:值 + 「待核实」标记;空值直接写待核实 */
+  /* 代码格:值 + 「待核实」标记;空值直接写待核实。
+     航司的 ICAO 代码是三个字母(如国航 CCA),"四字码"是机场 / 机型代码的说法,标签别写错 */
   const code = (label, v, key) => `<div class="al-code${v && approx.includes(key) ? ' approx' : ''}">
       <span>${label}</span><b>${v || '待核实'}</b>${v && approx.includes(key) ? '<i class="cmp-approx">待核实</i>' : ''}</div>`;
 
@@ -225,7 +226,7 @@ function renderDetail(container, a, airlines, liv, catalog) {
 
     <section class="al-codes-strip glass-card" aria-label="航司代码">
       ${code('IATA 二字码', a.iata, 'iata')}
-      ${code('ICAO 四字码', a.icao, 'icao')}
+      ${code('ICAO 三字码', a.icao, 'icao')}
       ${code('无线电呼号', a.callsign, 'callsign')}
     </section>
 

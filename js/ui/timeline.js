@@ -7,6 +7,7 @@
  */
 import { loadCatalog, loadEngines, matchEngines } from './engineMap.js';
 import { GLB_IDS } from '../engine/glbVariants.js';
+import { t } from '../core/i18n.js';
 
 const REAL = new Set(GLB_IDS);
 const PX_YEAR = 22;          // 每年的横向像素
@@ -83,7 +84,8 @@ export function render(container) {
       const decades = [];
       for (let d = y0 + 10; d <= y1; d += 10) decades.push(d);
 
-      container.querySelector('#tl-sub').textContent = `TIMELINE · ${list.length} 款机型 · ${oems.length} 家厂商 · ${Math.min(...years)}—${Math.max(...years)}`;
+      /* 渲染后才赋值的文本不经过整页翻译,走代码级 t() */
+      container.querySelector('#tl-sub').textContent = t(`TIMELINE · ${list.length} 款机型 · ${oems.length} 家厂商 · ${Math.min(...years)}—${Math.max(...years)}`);
 
       /* 厂商筛选 */
       const oemBox = container.querySelector('#tl-oems');
@@ -182,7 +184,7 @@ export function render(container) {
         ${list.map((a, i) => `<circle class="tl-dot${REAL.has(a.id) ? ' real' : ''}" data-id="${a.id}" cx="${X(a.first)}" cy="${y(vals[i])}" r="${REAL.has(a.id) ? 4.5 : 3}" fill="${OEM_COLOR[a.oem] || '#94a3b8'}"><title>${a.cn} · 首飞 ${a.first} 年 · ${m.label} ${Number(a[m.key]).toLocaleString()} ${m.unit}</title></circle>`).join('')}
       </svg>`;
     const maxEl = container.querySelector('#tl-max');
-    if (maxEl) maxEl.textContent = `上限 ${max.toLocaleString()} ${m.unit}`;
+    if (maxEl) maxEl.textContent = t(`上限 ${max.toLocaleString()} ${m.unit}`);
   }
 
   function applyFilter() {
