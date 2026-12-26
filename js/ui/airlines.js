@@ -50,13 +50,14 @@ function liveriesOf(liv, id) {
   return (liv.liveries || []).filter((l) => l.airline === id);
 }
 
-/** LOGO:有图用图,无图(或加载失败)回落为品牌色首字标 */
+/** LOGO:有图用图(.has-img 时垫字隐藏——LOGO 多为透明底 PNG,垫着中文字会透出来);
+    无图或加载失败回落为品牌色 IATA 代码标 */
 function logoHTML(liv, a, cls = 'al-logo') {
   const meta = liv.airlines[a.id] || {};
   const color = meta.color || '#38bdf8';
-  return `<span class="${cls}" style="--al-c:${color}">${meta.logo
+  return `<span class="${cls}${meta.logo ? ' has-img' : ''}" style="--al-c:${color}">${meta.logo
     ? `<img src="${meta.logo}" alt="" loading="lazy" decoding="async">`
-    : ''}<i aria-hidden="true">${a.cn.slice(0, 1)}</i></span>`;
+    : ''}<i aria-hidden="true">${a.iata || (a.icao || a.id).toUpperCase()}</i></span>`;
 }
 
 /* ---------- 入口 ---------- */
@@ -81,8 +82,14 @@ export function render(container, { segments = [] } = {}) {
       console.error('[airlines] 数据加载失败:', err);
       container.innerHTML = `<div class="container"><div class="viewer-error glass-card">航司数据加载失败,请刷新重试。</div></div>`;
     });
-  /* LOGO 加载失败:移除图片,露出品牌色首字标 */
-  const onImgError = (e) => { const img = e.target.closest('.al-logo img'); if (img) img.remove(); };
+  /* LOGO 加载失败:移除图片并露出品牌色代码标 */
+  const onImgError = (e) => {
+    const img = e.target.closest('.al-logo img');
+    if (!img) return;
+    img.remove();
+    const box = e.target.closest('.al-logo');
+    if (box) box.classList.remove('has-img');
+  };
   container.addEventListener('error', onImgError, true);
 
   return () => {
@@ -129,7 +136,7 @@ function renderIndex(container, airlines, liv) {
     if (alliance === 'none') { if (a.alliance) return false; }
     else if (alliance && !a.alliance.includes(alliance)) return false;
     const q = query.trim().toLowerCase();
-    return !q || `${a.cn} ${a.id} ${a.iata || ''} ${a.icao || ''} ${a.callsign || ''} ${a.base}`.toLowerCase().includes(q);
+    return !q || `${a.cn} ${a.id} ${a.iata || ''} ${a.icao || ''} ${a.callsign || ''} ${a.callsignZh || ''} ${a.base}`.toLowerCase().includes(q);
   }
 
   function draw() {
@@ -168,7 +175,7 @@ function cardHTML(a, liv) {
       ${logoHTML(liv, a)}
       <div class="al-name"><h3>${a.cn}</h3><p>${a.en}</p></div>
     </div>
-    <p class="al-codes"><span><i>IATA</i>${a.iata || '—'}</span><span><i>ICAO</i>${a.icao || '—'}</span>${a.callsign ? `<span class="al-cs"><i>呼号</i>${a.callsign}</span>` : ''}</p>
+    <p class="al-codes"><span><i>IATA</i>${a.iata || '—'}</span><span><i>ICAO</i>${a.icao || '—'}</span>${a.callsign ? `<span class="al-cs"><i>呼号</i>${a.callsign}${a.callsignZh ? ` <b class="al-cs-zh">${a.callsignZh}</b>` : ''}</span>` : ''}</p>
     <ul class="al-meta">
       <li><span>成立</span><b>${a.founded ? `${(a.approx || []).includes('founded') ? '约 ' : ''}${a.founded}` : '—'}</b></li>
       <li><span>基地</span><b>${a.base}</b></li>
@@ -228,6 +235,7 @@ function renderDetail(container, a, airlines, liv, catalog) {
       ${code('IATA 二字码', a.iata, 'iata')}
       ${code('ICAO 三字码', a.icao, 'icao')}
       ${code('无线电呼号', a.callsign, 'callsign')}
+      ${a.callsignZh ? code('中文呼号', a.callsignZh, 'callsignZh') : ''}
     </section>
 
     <div class="al-detail">
