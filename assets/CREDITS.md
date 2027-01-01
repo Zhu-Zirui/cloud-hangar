@@ -197,3 +197,109 @@ Public domain(24 张)、CC0(22 张)、GFDL 1.2(13 张)、FAL(1 张)、OGL 2(1 �
 答题后在页面上署名并链接到原始文件页,以满足各授权的署名要求。照片版权归各作者;本目录文件是
 原作的缩放转码派生件,再分发时须保留上述署名信息,CC BY-SA 的派生件按相同方式共享;如后续出现
 任何商业用途,须逐张复核授权条款。下载日期:2026-12-26。
+
+## 航司标志补录 `logos/<IATA>.png`(P17 航司图鉴扩充 135 家航司,2027-01-01)
+
+新增 135 个 LOGO,由 **dev/wiki_fetch.py** 按航司维基条目的 logo 字段取图,统一栅格化为 500px、
+裁去空白边、长边压到 ≤128px。来源分两类:
+
+- **71 个取自维基共享资源(Commons)的自由文件**(多为 SVG / PNG 标志,本目录的 PNG 栅格化件是派生件),
+  各文件许可不一(公有领域 / CC BY-SA / CC BY 等),以各自文件页为准:
+  7c 济州航空、a3 爱琴海航空、ac 加拿大航空、ah 阿尔及利亚航空、ai 印度航空、ak 亚洲航空、as 阿拉斯加航空、at 摩洛哥皇家航空、ay 芬兰航空、az ITA航空、b6 捷蓝航空、bc 天马航空、bt 波罗的海航空、bx 釜山航空、dl 达美航空、dv 斯卡特航空、dy 挪威穿梭航空、ek 阿联酋航空、et 埃塞俄比亚航空、ey 阿提哈德航空、fd 泰国亚洲航空、fi 冰岛航空、fz 迪拜航空、g3 高尔航空、g9 阿拉伯航空、hz 阿芙罗拉航空、ia 伊拉克航空、ib 西班牙国家航空、ir 伊朗航空、ix 印度快运航空、j2 阿塞拜疆航空、j9 半岛航空、jq 捷星航空、kc 阿斯塔纳航空、ke 大韩航空、kl 荷兰皇家航空、kq 肯尼亚航空、la 南美航空、lh 汉莎航空、lx 瑞士国际航空、ly 以色列航空、mm 乐桃航空、nz 新西兰航空、oz 韩亚航空、pa 蓝色航空、pc 飞马航空、pd 波特航空、pr 菲律宾航空、qg 连城航空、qh 越竹航空、qp 阿卡萨航空、rx 利雅得航空、s7 西伯利亚航空、sk 北欧航空、sn 布鲁塞尔航空、tg 泰国国际航空、tk 土耳其航空、tp TAP葡萄牙航空、tr 酷航、tw 泰瑞航空、u2 易捷航空、u6 乌拉尔航空、vj 越捷航空、vs 维珍航空、vy 伏林航空、w6 维兹航空、wn 西南航空、ws 西捷航空、xy 纳斯航空、y4 沃拉里斯航空、zg ZIPAIR Tokyo。
+- **64 个在维基共享资源没有可用的自由版本,取自英文维基百科(en.wikipedia)本地的非自由标志文件**
+  (依据当地「非自由内容」方针以合理使用方式收录的商标图,源文件名见下表)。这类文件**不是自由授权**:
+  本站只以缩小尺寸(长边 ≤128px)标识对应航司,不作其他用途;商标权归各航司所有,如权利人提出异议将立即移除。
+
+| 文件 | 航司 | en.wikipedia 源文件 |
+| ---- | ---- | --------------------- |
+| 5j.png | 宿务太平洋航空 | Cebu Pacific logo.svg |
+| 6e.png | 靛蓝航空 | IndiGo.svg |
+| 7j.png | 塔吉克航空 | Tajik Air Logo.svg |
+| 8m.png | 缅甸国际航空 | Myanmar Airways International Logo.svg |
+| 9s.png | 撒马尔罕航空 | Air_Samarkand_Logo.jpg |
+| a9.png | 格鲁吉亚航空 | Georgian Airways logo.svg |
+| aa.png | 美国航空 | American Airlines logo 2013.svg |
+| am.png | 墨西哥航空 | Aeroméxico_Logo_2024_-_Navy.svg |
+| ar.png | 阿根廷航空 | Logo Aerolíneas Argentinas (2010).svg |
+| av.png | 哥伦比亚航空 | Logo Avianca (Colombia) 2023.svg |
+| bg.png | 孟加拉航空 | Biman Airlines classic logo.svg |
+| bi.png | 文莱皇家航空 | Royal Brunei Airlines Logo.svg |
+| bs.png | 孟加拉优速航空 | Logo of US-Bangla Airlines.svg |
+| cm.png | 巴拿马航空 | Copa airlines logo.svg |
+| d7.png | 亚洲航空长途 | AirAsia X logo.svg |
+| fj.png | 斐济航空 | Fiji Airways logo.svg |
+| fr.png | 瑞安航空 | Ryanair.svg |
+| ga.png | 嘉鲁达印尼航空 | Garuda Indonesia Logo.svg |
+| gf.png | 海湾航空 | Gulf Air Logo 2018.svg |
+| ha.png | 夏威夷航空 | Hawaiian Airlines logo 2017.svg |
+| hy.png | 乌兹别克斯坦航空 | Uzbekistan Airways logo.svg |
+| id.png | 峇迪航空 | Batik Air logo.svg |
+| iz.png | 阿基亚以色列航空 | Arkia_logo.svg |
+| jl.png | 日本航空 | Japan Airlines Logo (2011).svg |
+| jt.png | 狮子航空 | Lion Air.svg |
+| ju.png | 塞尔维亚航空 | Air Serbia logo-en.svg |
+| k6.png | 柬埔寨国家航空 | Air_Cambodia_new_logo.png |
+| kb.png | 不丹皇家航空 | Drukair-royal-bhutan-airlines-logo.svg |
+| ku.png | 科威特航空 | Kuwait Airways logo.svg |
+| lj.png | 真航空 | Jin Air logo.svg |
+| lo.png | LOT波兰航空 | LOT Polish Airlines.svg |
+| lyn.png | 吉尔吉斯航空 | AirKyrgyz_logo_en.png |
+| me.png | 中东航空 | Middle East Airlines (logo).svg |
+| mh.png | 马来西亚国际航空 | Malaysia Airlines Logo.svg |
+| ms.png | 埃及航空 | Egypt Air.svg |
+| od.png | 马来西亚峇迪航空 | Batik Air logo.svg |
+| om.png | 蒙古民用航空 | MIAT Eng Logo.svg |
+| os.png | 奥地利航空 | Austrian Airlines logo.svg |
+| ov.png | 萨拉姆航空 | Salam Air Logo.svg |
+| pg.png | 曼谷航空 | Bangkok Airways logo.svg |
+| pk.png | 巴基斯坦国际航空 | Pakistan International Airlines logo (2004).svg |
+| q2.png | 马尔代夫航空 | Maldivian (airline) logo.svg |
+| qf.png | 澳洲航空 | Qantas Airways logo 2016.svg |
+| qr.png | 卡塔尔航空 | Qatar Airways Logo.svg |
+| qv.png | 老挝航空 | LaoAirlineslogo.svg |
+| ra.png | 尼泊尔航空 | Nepal Airlines logo.svg |
+| rj.png | 皇家约旦航空 | Royal Jordanian Logo.svg |
+| sa.png | 南非航空 | SAA logo (2019).svg |
+| sg.png | 香料航空 | SpiceJet_logo.svg |
+| sl.png | 泰国狮子航空 | Thai Lion Air logo.png |
+| sq.png | 新加坡航空 | Singapore Airlines Logo 2.svg |
+| su.png | 俄罗斯航空 | Aeroflot Logo en.svg |
+| sv.png | 沙特阿拉伯航空 | Logo of Saudia.svg |
+| sz.png | 索蒙航空 | Somon Air logo.png |
+| t5.png | 土库曼斯坦航空 | Turkmenistan Airlines logo.svg |
+| tu.png | 突尼斯航空 | Tunisair logo.svg |
+| u4.png | 佛陀航空 | Buddha Air logo.svg |
+| ub.png | 缅甸国家航空 | Myanmar National Airlines Logo.svg |
+| ul.png | 斯里兰卡航空 | SriLankan Airlines Logo.svg |
+| va.png | 维珍澳洲航空 | Virgin Australia Logo 2022.svg |
+| vn.png | 越南航空 | Vietnam Airlines logo 2015.svg |
+| w5.png | 马汉航空 | Mahan Air Logo.svg |
+| wb.png | 卢旺达航空 | RwandAir logo.svg |
+| wy.png | 阿曼航空 | Oman Air logo.svg |
+
+## 世界地图海岸线 `data/geo/land-110m.json`(P17 机场图鉴世界地图,2027-01-01)
+
+取自 **[Natural Earth](https://www.naturalearthdata.com/)** 1:110m 陆地层 `ne_110m_land`(公有领域数据集,
+无需署名、可自由使用;来源 [nvkelso/natural-earth-vector](https://github.com/nvkelso/natural-earth-vector) 的
+GeoJSON),经 **dev/geo_land.py** 存为经纬度 ×10 的整数多边形;只画海岸线、不含国界数据,
+仅用于示意机场所在位置。
+
+## 看图猜机题图补充 `guess/<机型>-<序号>.webp`(P17,2027-01-01)
+
+在上面 748 张的基础上新增 **427 张**(题库共 1175 张,合计 92.9 MB),来源同为
+**[Wikimedia Commons](https://commons.wikimedia.org)** 上飞友上传的开放授权实拍照片,用 **dev/guess_airline.py**
+按航司 / 彩绘定向检索候选(`intitle:` 平铺检索式,本地按标题去掉座舱 / 特写 / 模型 / 事故等),
+联系表逐张目检挑图(机头特写、同框两种机型、带水印、客舱内饰等不收),导出前再逐张核实机型;
+处理方式与上节相同(1280 档位缩略图、长边 1280px、WebP q78,不裁剪、不调色)。
+
+- **按航司 390 张**:中国大陆 26 家 + 港澳台 9 家,各家的张数——上海航空 23、四川航空 21、天津航空 21、中华航空 21、海南航空 19、香港航空 19、中国南方航空 18、中国东方航空 17、祥鹏航空 15、中国国际航空 14、厦门航空 14、吉祥航空 14、港龙航空 14、香港快运 14、深圳航空 13、西部航空 13、澳门航空 12、成都航空 10、中国联合航空 10、长荣航空 9、首都航空 7、河北航空 7、顺丰航空 7、国泰航空 7、星宇航空 7、山东航空 5、春秋航空 5、浙江长龙航空 5、九元航空 5、东海航空 5、台湾虎航 5、奥凯航空 4、昆明航空 4、多彩贵州航空 4、中国货运航空 2。
+- **彩绘专题 37 张**(全库带彩绘名的共 63 张):全日空《星球大战》BB-8 / R2-D2、长荣航空 Hello Kitty(苹果 / 魔幻星辰 / 环游世界)与酷企鹅、
+  日本航空东京迪士尼度假区 35 周年、汉莎 / 荷航 / 英航(BEA、Negus)/ 奥地利航空复古涂装、新西兰航空全黑队与霍比特人;
+  国内航司的厦航「联合梦想号」、吉祥航空牡丹彩绘、长龙航空 5G 彩绘、天津航空「70」纪念彩绘、四川航空中华龙号 / 长虹号 / 五粮液号 / 成都大运会、
+  河北航空「乐享河北」号、上航 / 深航 / 厦航的星空联盟涂装、山东航空青岛世园会彩绘等。彩绘名只在文件名、文件描述或画面能确认时才标注。
+- **检索词撞车的均未收录**:为"西部航空"检索到的 West Air Sweden ATR-72 与 Transamerica DC-10、为"九元航空"检索到的
+  加拿大航空 / 国航 787、为"中国货运航空"检索到的 TUI 737,以及"华夏航空"命中的历史公司"大新华快运"照片(华夏航空本次未采到)。
+- 许可:各张不一,均为开放授权——CC BY-SA 2.0 203 张、CC BY-SA 4.0 79 张、CC BY-SA 3.0 58 张、CC BY 2.0 38 张、CC BY 4.0 37 张、CC0 6 张、CC BY 3.0 4 张、Public domain 1 张、CC BY-SA 3.0 au 1 张。
+  **每张照片的作者、授权名与原始文件页链接逐条记录在 `data/guess.json` 的 `author` / `license` / `page` 字段**;
+  新题图另有 `airline`(航司图鉴里的 id)与 `an`(航司中文名)字段,答题后在页面上显示航司并署名、链接原始文件页。
+  照片版权归各作者,本目录文件是原作的缩放转码派生件,再分发时须保留署名信息,CC BY-SA 的派生件按相同方式共享。下载日期:2027-01-01。

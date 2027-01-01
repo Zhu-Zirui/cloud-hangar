@@ -122,10 +122,8 @@ PREVIEW_W = 960          # 联系表预览图宽度
 SHEET_COLS, SHEET_ROWS = 6, 4
 SHEET_TW, SHEET_TH = 300, 200
 
-
 # ---------------------------------------------------------------- 接口
 API_GAP = 2.2   # 两次接口调用之间的间隔(秒):维基接口对匿名连续调用限流很严,被拒(429)要等上一分钟
-
 
 def api(params, tries=8):
     params = dict(params, format='json', formatversion='2')
@@ -135,6 +133,11 @@ def api(params, tries=8):
             req = urllib.request.Request(API + '?' + urllib.parse.urlencode(params), headers={'User-Agent': UA})
             with urllib.request.urlopen(req, timeout=40) as r:
                 data = json.loads(r.read().decode('utf-8'))
+            err = (data.get('error') or {}).get('code', '')
+            if 'busy' in err or err in ('ratelimited', 'maxlag'):   # 检索后端忙:HTTP 仍是 200,只在结果里带 error,不重试就会被当成 0 命中
+                print('  接口忙(%s),%d 秒后重试(%d/%d)' % (err, 15 + 10 * i, i + 1, tries), flush=True); time.sleep(15 + 10 * i); last = RuntimeError('接口报错:' + err); continue
+            if err:
+                raise RuntimeError('接口报错:' + err)
             time.sleep(API_GAP)
             return data
         except urllib.error.HTTPError as e:
@@ -142,12 +145,13 @@ def api(params, tries=8):
             wait = int(e.headers.get('Retry-After') or 0) if e.code == 429 else 0
             print('  接口 %s,%d 秒后重试(%d/%d)' % (e.code, max(wait, 25) + 10 * i, i + 1, tries), flush=True)
             time.sleep(max(wait, 25) + 10 * i)
+        except RuntimeError:
+            raise
         except Exception as e:  # 偶发超时 / 连接被重置:退避后重试
             last = e
             print('  接口连不上(%s),%d 秒后重试(%d/%d)' % (e, 5 + 5 * i, i + 1, tries), flush=True)
             time.sleep(5 + 5 * i)
     raise last
-
 
 def fetch(url, tries=5):
     last = None
@@ -168,14 +172,12 @@ def fetch(url, tries=5):
             time.sleep(1.5 + i)
     raise last
 
-
 def dump_json(path, obj, indent=2):
     """先写临时文件再替换:中途被杀也不会留下半截 JSON"""
     tmp = path + '.tmp'
     with open(tmp, 'w', encoding='utf-8') as f:
         json.dump(obj, f, ensure_ascii=False, indent=indent)
     os.replace(tmp, path)
-
 
 def search_files(query, limit=200):
     """fulltext 检索文件,返回 [{title, index}]"""
@@ -189,7 +191,6 @@ def search_files(query, limit=200):
         if not hits or offset is None:
             break
     return out
-
 
 def file_info(titles, thumb_w=PREVIEW_W, usage=True):
     """
@@ -230,7 +231,6 @@ def file_info(titles, thumb_w=PREVIEW_W, usage=True):
             'usage': p['usage'],
         })
     return out
-
 
 def strip_tags(s):
     s = re.sub(r'<[^>]+>', ' ', s or '')

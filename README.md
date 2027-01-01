@@ -18,7 +18,7 @@
 
 <p align="center">
   <img alt="Variants" src="https://img.shields.io/badge/机型变体-43-38bdf8" />
-  <img alt="Airports" src="https://img.shields.io/badge/机场图鉴-287-38bdf8" />
+  <img alt="Airports" src="https://img.shields.io/badge/机场图鉴-395-38bdf8" />
   <img alt="Languages" src="https://img.shields.io/badge/界面语言-10-38bdf8" />
   <img alt="PWA" src="https://img.shields.io/badge/PWA-可安装·离线-38bdf8" />
   <img alt="License" src="https://img.shields.io/badge/License-MIT-blue" />
@@ -38,9 +38,9 @@
 
 ## 它是什么 / What is it
 
-一个**无需安装、无后端、纯静态**的 3D 航空知识平台:打开浏览器即可 360° 赏机、切换真实航司涂装、走进驾驶舱与客舱、浏览全国机场、读民航百科、刷题晋级、看图猜机。
+一个**无需安装、无后端、纯静态**的 3D 航空知识平台:打开浏览器即可 360° 赏机、切换真实航司涂装、走进驾驶舱与客舱、浏览中国与亚洲各国的机场、读民航百科、刷题晋级、看图猜机。
 
-A purely static, backend-free 3D aviation knowledge platform — browse aircraft in 3D, switch real airline liveries, tour the cockpit and cabin, explore Chinese airports, read the encyclopedia, level up through quizzes, and play the photo quiz.
+A purely static, backend-free 3D aviation knowledge platform — browse aircraft in 3D, switch real airline liveries, tour the cockpit and cabin, explore airports across China and Asia, read the encyclopedia, level up through quizzes, and play the photo quiz.
 
 ## 核心功能 / Key Features
 
@@ -50,14 +50,14 @@ A purely static, backend-free 3D aviation knowledge platform — browse aircraft
 | 🎨 涂装切换 | 787-8 等 10 款真实航司涂装整体换装,机库背景品牌联动(波音/空客/商飞…),分享卡片跟随涂装主色 |
 | 🔍 部件图鉴 | 30 张部件知识卡,点击模型部件即飞行定位 + 讲解 |
 | 🛫 舱内漫游 | 第一人称驾驶舱(A320 标准 SOP 起降演示、英文口令)+ 客舱漫游 |
-| 🛬 机场图鉴 | **287 座中国机场**(34 个省级区域全覆盖):三视图、程序化跑道布局图、可缩放分布地图、基地航司 |
+| 🛬 机场图鉴 | **395 座机场**(中国 287 座,34 个省级区域全覆盖 + 亚洲其他国家的 108 座较大机场):列表 / 吞吐量排名 / 地图三种看法,可缩放平移的世界地图与国家筛选,详情页(跑道 / 航站楼 / 海拔 / 开航年份 / 基地航司 / 航程可达) |
 | 📖 民航百科 + 答题 | 40 条百科词条、**260 题题库**、难度自适应闯关、每日一题、错题本、收集仪表盘与徽章成就 |
 | ⚖️ 机型对比 | 78 款机型全目录 12 项参数并排对比 |
-| 🎮 看图猜机 + 辨机指南 | **748 张飞友实拍照片**四选一猜机型(维基共享资源开放授权作品,逐张署名;含 TWA 传统涂装、星球大战 R2-D2、汉莎复古等彩绘);8 组易混机型 3D 并排比对与识别要点;每日一机打卡 |
-| 🧭 飞行足迹 + 航程圈 | 在 287 座机场地图上打卡到访机场(省份 / 七大地理分区 / 四至机场任务与旅客等级);按机型航程画航程圈,检查任意两场能否直飞并对比机型覆盖 |
-| 📚 发动机 / 航司 / 时间线图鉴 | 51 型发动机(参数、来历、装备机型)、49 家航司(代码、枢纽、机队、涂装)、78 款机型按首飞年份排成的厂商泳道时间线与参数演化图 |
+| 🎮 看图猜机 + 辨机指南 | **1175 张飞友实拍照片**四选一猜机型(维基共享资源开放授权作品,逐张署名;含 35 家中国航司的日常涂装,以及星球大战 BB-8、Hello Kitty、全黑队、汉莎 / 荷航 / 英航复古、联合梦想号、中华龙号等彩绘,答题后显示航司与彩绘名);8 组易混机型 3D 并排比对与识别要点;每日一机打卡 |
+| 🧭 飞行足迹 + 航程圈 | 在 287 座中国机场地图上打卡到访机场(省份 / 七大地理分区 / 四至机场任务与旅客等级);按机型航程画航程圈,在 395 座机场间检查任意两场能否直飞并对比机型覆盖 |
+| 📚 发动机 / 航司 / 时间线图鉴 | 51 型发动机(参数、来历、装备机型)、**184 家航司**(中国大陆 / 港澳台 / 亚洲六区 / 全球主流与载旗航司:代码、呼号、枢纽、机队、涂装、LOGO,按地区 / 联盟 / 载旗筛选)、78 款机型按首飞年份排成的厂商泳道时间线与参数演化图 |
 | 🌍 10 语种界面 | 简中/繁中/英/法/俄/阿(RTL)/西/日/朝/印地,按 IP 归属地自动选择 |
-| 🔎 全站搜索 | Ctrl+K 命令面板,机型/机场/词条一站直达 |
+| 🔎 全站搜索 | Ctrl+K 命令面板,机型 / 机场 / 航司 / 词条一站直达 |
 | 📲 PWA | 可安装到主屏,Service Worker 缓存,断网也能赏机 |
 
 ## 快速开始 / Quick Start
@@ -86,18 +86,18 @@ cloud-hangar/
 │   ├── models/        # 43 个机型变体 GLB(运行时加载)
 │   ├── logos/         # 航司/厂商 LOGO 与品牌图
 │   ├── icons/         # PWA 图标与 OG 分享图
-│   ├── guess/         # 看图猜机题图(748 张 WebP,来源与许可见 CREDITS.md)
+│   ├── guess/         # 看图猜机题图(1175 张 WebP,来源与许可见 CREDITS.md)
 │   └── CREDITS.md     # 素材来源与许可
 ├── css/main.css       # 全站设计系统
-├── data/              # aircraft/ airports wiki quiz guess parts liveries…(JSON 数据)
+├── data/              # aircraft / airports(+ 亚洲机场 airports-asia)/ geo / wiki quiz guess liveries…(JSON 数据)
 ├── js/
 │   ├── core/          # store / i18n / auth / share …
 │   ├── engine/        # 3D 引擎(gltfModel / families / hangarEnv …)
 │   ├── interior/      # 驾驶舱与客舱
-│   ├── locales/       # 10 语种语言包(主包 + 各自的 -p16 拆分件)
-│   ├── ui/            # 各页面(hangar / viewer / airports / wiki / game …)
+│   ├── locales/       # 10 语种语言包(主包 + 各自的 -p16 拆分件 + 名称表 names.js)
+│   ├── ui/            # 各页面(hangar / viewer / airports / worldMap / airlines / wiki / game …)
 │   └── main.js        # hash 路由与启动
-├── dev/               # 模型转换 / 图标生成 / 题图采集脚本(ac2glb.py / dae2glb.py / gen-icons.py / guess_photos.py)
+├── dev/               # 取数 / 转换 / 题图采集脚本(wiki_fetch.py / wiki_airports.py / geo_land.py / ac2glb.py / dae2glb.py / gen-icons.py / guess_photos.py / guess_airline.py)
 ├── index.html
 ├── sw.js              # Service Worker(可离线)
 └── PROGRESS.md        # 开发进度账本
@@ -107,7 +107,7 @@ cloud-hangar/
 
 欢迎一切形式的贡献:机型/机场数据纠错、翻译完善、新功能想法、UI 打磨、Bug 报告。提 [Issue](https://github.com/Zhu-Zirui/cloud-hangar/issues) 或直接 Fork + PR。
 
-数据口径:机场/机型参数以官方与权威资料为准,存疑条目在数据中带 `approx` 标记,欢迎指正。
+数据口径:机场 / 机型参数以官方与权威资料为准(国内机场旅客吞吐量取自中国民航局年度统计公报,国外机场与航司资料取自维基百科与维基数据),存疑条目在数据中带 `approx` 标记,欢迎指正。
 
 ## 许可 / License
 

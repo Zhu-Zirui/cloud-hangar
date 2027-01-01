@@ -1,66 +1,58 @@
 {
-  "updated": "2026-12-26",
-  "note": "成立年份、代码与基地为公开资料整理的参考值;approx 列出的字段未在可靠来源中核实,页面上标注「约 / 待核实」,以民航主管部门与航司官方信息为准。机队(fleet)只列与本图鉴 3D 机型重叠的主要机型,实际机队随时间变化。 中文无线电呼号(callsignZh)取自中文维基《中国大陆航空公司列表》、VATPRC 呼号表与中国民航飞行学院《飞行员英语等级考试航空公司代码表》,多源印证;单一来源的标 approx。",
+  "updated": "2027-01-01",
+  "note": "成立年份、代码与基地为公开资料整理的参考值;approx 列出的字段未在可靠来源中核实,页面上标注「约 / 待核实」,以民航主管部门与航司官方信息为准。机队(fleet)只列与本图鉴 3D 机型重叠的主要机型,实际机队随时间变化。 中文无线电呼号(callsignZh)取自中文维基《中国大陆航空公司列表》、VATPRC 呼号表与中国民航飞行学院《飞行员英语等级考试航空公司代码表》,多源印证;单一来源的标 approx。 2026-12-31 起新增的国外航司:代码 / 呼号 / 成立年份 / 枢纽 / 联盟 / 机队取自英文维基百科条目(source 字段),名称与简介取自中文维基百科,枢纽机场 IATA 与中文名取自维基数据;所属国家 / 总部 / 是否载旗为人工维护的名册。",
   "airlines": [
     {
-      "id": "ca", "region": "中国大陆", "iata": "CA", "icao": "CCA", "callsign": "Air China", "callsignZh": "国航",
-      "founded": 1988, "base": "北京", "alliance": "星空联盟",
+      "id": "ca", "region": "中国大陆", "iata": "CA", "icao": "CCA", "callsign": "Air China", "callsignZh": "国航", "founded": 1988, "base": "北京", "alliance": "星空联盟",
       "hubs": [["PEK", "北京首都"], ["PKX", "北京大兴"], ["CTU", "成都双流"], ["TFU", "成都天府"]],
       "fleet": ["b748", "b77w", "b789", "a359", "a332", "a333", "b738", "a319", "a320", "a321", "a20n", "a21n"],
       "intro": "中国国际航空简称国航,1988 年成立,总部在北京,是中国载国旗飞行的航空公司,机队规模与航线网络长期位居国内前列。",
       "facts": ["2007 年 12 月加入星空联盟,是星空联盟在中国大陆的首批成员之一。", "以北京首都、北京大兴为枢纽,并在成都等地设有基地。"]
     },
     {
-      "id": "mu", "region": "中国大陆", "iata": "MU", "icao": "CES", "callsign": "China Eastern", "callsignZh": "东方",
-      "founded": 1988, "base": "上海", "alliance": "天合联盟",
+      "id": "mu", "region": "中国大陆", "iata": "MU", "icao": "CES", "callsign": "China Eastern", "callsignZh": "东方", "founded": 1988, "base": "上海", "alliance": "天合联盟",
       "hubs": [["PVG", "上海浦东"], ["SHA", "上海虹桥"], ["KMG", "昆明长水"], ["XIY", "西安咸阳"]],
       "fleet": ["b789", "b77w", "a359", "a332", "a333", "a320", "a321", "a319", "a20n", "a21n", "b738"],
       "intro": "中国东方航空总部在上海,以浦东、虹桥两大机场为主基地,2011 年加入天合联盟,在昆明、西安等地设有分支基地。",
       "facts": ["旗下有东航云南、东航江苏、东航武汉、中国联合航空、上海航空等子公司。", "是国内 C919 国产客机的首家全球用户。"]
     },
     {
-      "id": "cz", "region": "中国大陆", "iata": "CZ", "icao": "CSN", "callsign": "China Southern", "callsignZh": "南方",
-      "founded": 1991, "base": "广州", "alliance": "",
+      "id": "cz", "region": "中国大陆", "iata": "CZ", "icao": "CSN", "callsign": "China Southern", "callsignZh": "南方", "founded": 1991, "base": "广州", "alliance": "",
       "hubs": [["CAN", "广州白云"], ["PKX", "北京大兴"], ["SZX", "深圳宝安"]],
       "fleet": ["b788", "b789", "b77w", "a359", "a332", "a333", "a320", "a321", "a319", "a20n", "a21n", "b738"],
       "intro": "中国南方航空总部在广州,机队规模长期居中国各航空公司之首,以广州白云、北京大兴机场为主要基地。",
       "facts": ["2007 年加入天合联盟,2019 年 1 月起退出。", "曾是空客 A380 在中国大陆的唯一用户,该机于 2022 年前后退役。"]
     },
     {
-      "id": "hu", "region": "中国大陆", "iata": "HU", "icao": "CHH", "callsign": "Hainan", "callsignZh": "海南",
-      "founded": 1993, "base": "海口", "alliance": "",
+      "id": "hu", "region": "中国大陆", "iata": "HU", "icao": "CHH", "callsign": "Hainan", "callsignZh": "海南", "founded": 1993, "base": "海口", "alliance": "",
       "hubs": [["HAK", "海口美兰"], ["PEK", "北京首都"]],
       "fleet": ["b788", "b789", "a359", "a332", "a333", "b738", "a320", "a321", "a20n", "a21n"],
       "intro": "海南航空成立于 1993 年,总部在海口,以海口、北京为主基地,是海航集团的核心航空企业。",
       "facts": ["自 2011 年起连续多年获 SKYTRAX 五星航空公司评级。", "本图鉴 3D 机库的波音 787-8 提供海南航空涂装。"]
     },
     {
-      "id": "3u", "region": "中国大陆", "iata": "3U", "icao": "CSC", "callsign": "Sichuan", "callsignZh": "四川",
-      "founded": 1986, "base": "成都", "alliance": "",
+      "id": "3u", "region": "中国大陆", "iata": "3U", "icao": "CSC", "callsign": "Sichuan", "callsignZh": "四川", "founded": 1986, "base": "成都", "alliance": "",
       "hubs": [["CTU", "成都双流"], ["TFU", "成都天府"]],
       "fleet": ["a319", "a320", "a321", "a20n", "a21n", "a332", "a333", "a359"],
       "intro": "四川航空 1986 年成立,总部在成都,是国内知名的「熊猫航」,以「中国元素」主题彩绘飞机闻名。",
       "facts": ["2018 年接收空客 A350,是中国内地首家运营该机型的航空公司。", "机队全部为空客机型,包括 A320 系列、A330 与 A350。"]
     },
     {
-      "id": "mf", "region": "中国大陆", "iata": "MF", "icao": "CXA", "callsign": "Xiamen Air", "callsignZh": "白鹭",
-      "founded": 1984, "base": "厦门", "alliance": "天合联盟",
+      "id": "mf", "region": "中国大陆", "iata": "MF", "icao": "CXA", "callsign": "Xiamen Air", "callsignZh": "白鹭", "founded": 1984, "base": "厦门", "alliance": "天合联盟",
       "hubs": [["XMN", "厦门高崎"], ["FOC", "福州长乐"], ["HGH", "杭州萧山"]],
       "fleet": ["b738", "b788", "b789", "a20n", "a21n"],
       "intro": "厦门航空 1984 年成立,总部在厦门,2012 年加入天合联盟,长期以波音机型为主,近年开始引进空客 A320neo 系列。",
       "facts": ["是中国首家按现代企业制度组建的航空公司。", "本图鉴 3D 机库的波音 787-8 提供厦门航空涂装。"]
     },
     {
-      "id": "zh", "region": "中国大陆", "iata": "ZH", "icao": "CSZ", "callsign": "Shenzhen Air", "callsignZh": "深圳",
-      "founded": 1992, "base": "深圳", "alliance": "星空联盟",
+      "id": "zh", "region": "中国大陆", "iata": "ZH", "icao": "CSZ", "callsign": "Shenzhen Air", "callsignZh": "深圳", "founded": 1992, "base": "深圳", "alliance": "星空联盟",
       "hubs": [["SZX", "深圳宝安"]],
       "fleet": ["a319", "a320", "a321", "a20n", "a21n", "b738", "a333"],
       "intro": "深圳航空 1992 年成立,总部在深圳,2012 年加入星空联盟,以深圳宝安机场为主基地,是国航控股的航空公司。",
       "facts": ["与国航同属星空联盟成员,机队由空客 A320 系列、A330 与波音 737 组成。"]
     },
     {
-      "id": "sc", "region": "中国大陆", "iata": "SC", "icao": "CDG", "callsign": "Shandong", "callsignZh": "山东",
-      "founded": 1994, "base": "济南", "alliance": "",
+      "id": "sc", "region": "中国大陆", "iata": "SC", "icao": "CDG", "callsign": "Shandong", "callsignZh": "山东", "founded": 1994, "base": "济南", "alliance": "",
       "approx": ["founded"],
       "hubs": [["TNA", "济南遥墙"], ["TAO", "青岛胶东"]],
       "fleet": ["b738"],
@@ -68,8 +60,7 @@
       "facts": ["本图鉴收录的 737-800 与其主力机型一致。"]
     },
     {
-      "id": "fu", "region": "中国大陆", "iata": "FU", "icao": "FZA", "callsign": "Strait Air", "callsignZh": "涌泉",
-      "founded": 2014, "base": "福州", "alliance": "",
+      "id": "fu", "region": "中国大陆", "iata": "FU", "icao": "FZA", "callsign": "Strait Air", "callsignZh": "涌泉", "founded": 2014, "base": "福州", "alliance": "",
       "approx": ["founded"],
       "hubs": [["FOC", "福州长乐"]],
       "fleet": ["b738"],
@@ -77,8 +68,7 @@
       "facts": ["机队以波音 737-800 为主。"]
     },
     {
-      "id": "ho", "region": "中国大陆", "iata": "HO", "icao": "DKH", "callsign": "Air Juneyao", "callsignZh": "吉祥",
-      "founded": 2005, "base": "上海", "alliance": "星空联盟优连伙伴",
+      "id": "ho", "region": "中国大陆", "iata": "HO", "icao": "DKH", "callsign": "Air Juneyao", "callsignZh": "吉祥", "founded": 2005, "base": "上海", "alliance": "星空联盟优连伙伴",
       "hubs": [["PVG", "上海浦东"], ["SHA", "上海虹桥"]],
       "fleet": ["a320", "a321", "a20n", "a21n", "b789"],
       "intro": "吉祥航空 2005 年成立、2006 年首航,总部在上海,以浦东、虹桥机场为基地,2018 年成为星空联盟「优连伙伴」。",
@@ -86,16 +76,14 @@
       "approx": ["callsign"]
     },
     {
-      "id": "9c", "region": "中国大陆", "iata": "9C", "icao": "CQH", "callsign": "Air Spring", "callsignZh": "春秋",
-      "founded": 2004, "base": "上海", "alliance": "",
+      "id": "9c", "region": "中国大陆", "iata": "9C", "icao": "CQH", "callsign": "Air Spring", "callsignZh": "春秋", "founded": 2004, "base": "上海", "alliance": "",
       "hubs": [["PVG", "上海浦东"], ["SHA", "上海虹桥"]],
       "fleet": ["a320", "a321", "a20n", "a21n"],
       "intro": "春秋航空 2004 年成立、2005 年首航,总部在上海,是中国首家低成本航空公司,由春秋国旅发起组建,以单一机型、高客座率运营著称。",
       "facts": ["机队以空客 A320 系列为主。"]
     },
     {
-      "id": "kn", "region": "中国大陆", "iata": "KN", "icao": "CUA", "callsign": "Lianhang", "callsignZh": "联航",
-      "founded": 1986, "base": "北京", "alliance": "",
+      "id": "kn", "region": "中国大陆", "iata": "KN", "icao": "CUA", "callsign": "Lianhang", "callsignZh": "联航", "founded": 1986, "base": "北京", "alliance": "",
       "hubs": [["PKX", "北京大兴"]],
       "fleet": ["b738"],
       "intro": "中国联合航空 1986 年成立,总部在北京,是东航旗下的低成本航空公司,2019 年随机场转场以北京大兴机场为主基地。",
@@ -103,24 +91,21 @@
       "approx": ["callsign"]
     },
     {
-      "id": "fm", "region": "中国大陆", "iata": "FM", "icao": "CSH", "callsign": "Shanghai Air", "callsignZh": "上航",
-      "founded": 1985, "base": "上海", "alliance": "星空联盟",
+      "id": "fm", "region": "中国大陆", "iata": "FM", "icao": "CSH", "callsign": "Shanghai Air", "callsignZh": "上航", "founded": 1985, "base": "上海", "alliance": "星空联盟",
       "hubs": [["PVG", "上海浦东"], ["SHA", "上海虹桥"]],
       "fleet": ["b738", "b789"],
       "intro": "上海航空 1985 年成立,总部在上海,2010 年与中国东方航空联合重组后加入星空联盟,以浦东、虹桥机场为基地。",
       "facts": ["与东方航空同属一家,但保留了独立的品牌与呼号。"]
     },
     {
-      "id": "g5", "region": "中国大陆", "iata": "G5", "icao": "HXA", "callsign": "China Express", "callsignZh": "华夏",
-      "founded": 2006, "base": "重庆", "alliance": "",
+      "id": "g5", "region": "中国大陆", "iata": "G5", "icao": "HXA", "callsign": "China Express", "callsignZh": "华夏", "founded": 2006, "base": "重庆", "alliance": "",
       "hubs": [["CKG", "重庆江北"]],
       "fleet": ["a320"],
       "intro": "华夏航空 2006 年成立,总部在重庆,是中国首家专注支线航空的航空公司,以重庆江北机场为主基地,运营 CRJ900、ARJ21 等支线机型,并已引进空客 A320。",
       "facts": ["主要航线为连接中小城市与区域枢纽的支线航班。"]
     },
     {
-      "id": "8l", "region": "中国大陆", "iata": "8L", "icao": "LKE", "callsign": "Lucky Air", "callsignZh": "祥鹏",
-      "founded": 2004, "base": "昆明", "alliance": "",
+      "id": "8l", "region": "中国大陆", "iata": "8L", "icao": "LKE", "callsign": "Lucky Air", "callsignZh": "祥鹏", "founded": 2004, "base": "昆明", "alliance": "",
       "approx": ["founded"],
       "hubs": [["KMG", "昆明长水"]],
       "fleet": ["b738", "a320", "a321", "a20n", "a21n"],
@@ -128,16 +113,14 @@
       "facts": ["机队由空客 A320 系列与波音 737 组成。"]
     },
     {
-      "id": "gj", "region": "中国大陆", "iata": "GJ", "icao": "CDC", "callsign": "Loong Air", "callsignZh": "华龙",
-      "founded": 2011, "base": "杭州", "alliance": "",
+      "id": "gj", "region": "中国大陆", "iata": "GJ", "icao": "CDC", "callsign": "Loong Air", "callsignZh": "华龙", "founded": 2011, "base": "杭州", "alliance": "",
       "hubs": [["HGH", "杭州萧山"]],
       "fleet": ["a320", "a321", "a20n", "a21n"],
       "intro": "浙江长龙航空 2011 年成立,总部在杭州,2013 年开始客运运营,以杭州萧山机场为主基地,由货运起步转为客货兼营。",
       "facts": ["机队以空客 A320 系列为主。"]
     },
     {
-      "id": "qd", "region": "中国大陆", "iata": "QW", "icao": "QDA", "callsign": "Sky Legend", "callsignZh": "胶澳",
-      "founded": 2013, "base": "青岛", "alliance": "",
+      "id": "qd", "region": "中国大陆", "iata": "QW", "icao": "QDA", "callsign": "Sky Legend", "callsignZh": "胶澳", "founded": 2013, "base": "青岛", "alliance": "",
       "approx": ["icao"],
       "hubs": [["TAO", "青岛胶东"]],
       "fleet": ["a320", "a321", "a20n", "a21n"],
@@ -145,8 +128,7 @@
       "facts": ["呼号等代码信息暂未核实。"]
     },
     {
-      "id": "gs", "region": "中国大陆", "iata": "GS", "icao": "GCR", "callsign": "Bo Hai", "callsignZh": "渤海",
-      "founded": 2009, "base": "天津", "alliance": "",
+      "id": "gs", "region": "中国大陆", "iata": "GS", "icao": "GCR", "callsign": "Bo Hai", "callsignZh": "渤海", "founded": 2009, "base": "天津", "alliance": "",
       "approx": ["founded", "icao"],
       "hubs": [["TSN", "天津滨海"]],
       "fleet": ["a320", "a321", "a20n", "a21n", "e190"],
@@ -154,8 +136,7 @@
       "facts": ["呼号等代码信息暂未核实。"]
     },
     {
-      "id": "bk", "region": "中国大陆", "iata": "BK", "icao": "OKA", "callsign": "Okay Jet", "callsignZh": "奥凯",
-      "founded": 2004, "base": "天津", "alliance": "",
+      "id": "bk", "region": "中国大陆", "iata": "BK", "icao": "OKA", "callsign": "Okay Jet", "callsignZh": "奥凯", "founded": 2004, "base": "天津", "alliance": "",
       "approx": ["founded"],
       "hubs": [["TSN", "天津滨海"], ["CSX", "长沙黄花"]],
       "fleet": ["b738"],
@@ -163,16 +144,14 @@
       "facts": ["现以波音 737-800 为主要机型。"]
     },
     {
-      "id": "ns", "region": "中国大陆", "iata": "NS", "icao": "HBH", "callsign": "Hebei Air", "callsignZh": "河北",
-      "founded": 2010, "base": "石家庄", "alliance": "",
+      "id": "ns", "region": "中国大陆", "iata": "NS", "icao": "HBH", "callsign": "Hebei Air", "callsignZh": "河北", "founded": 2010, "base": "石家庄", "alliance": "",
       "hubs": [["SJW", "石家庄正定"]],
       "fleet": ["b738"],
       "intro": "河北航空 2010 年成立,总部在石家庄,由河北航空投资集团整合资源组建,现由厦门航空控股经营,以石家庄正定机场为主基地。",
       "facts": ["机队以波音 737-800 为主。"]
     },
     {
-      "id": "ry", "region": "中国大陆", "iata": "RY", "icao": "CJX", "callsign": "Air Crane", "callsignZh": "仙鹤",
-      "founded": 2015, "base": "南昌", "alliance": "",
+      "id": "ry", "region": "中国大陆", "iata": "RY", "icao": "CJX", "callsign": "Air Crane", "callsignZh": "仙鹤", "founded": 2015, "base": "南昌", "alliance": "",
       "approx": ["founded", "icao"],
       "hubs": [["KHN", "南昌昌北"]],
       "fleet": ["b738"],
@@ -180,16 +159,14 @@
       "facts": ["除波音 737-800 外还运营国产 ARJ21 支线客机。", "呼号等代码信息暂未核实。"]
     },
     {
-      "id": "jd", "region": "中国大陆", "iata": "JD", "icao": "CBJ", "callsign": "Capital Jet", "callsignZh": "神鹿",
-      "founded": 2010, "base": "北京", "alliance": "",
+      "id": "jd", "region": "中国大陆", "iata": "JD", "icao": "CBJ", "callsign": "Capital Jet", "callsignZh": "神鹿", "founded": 2010, "base": "北京", "alliance": "",
       "hubs": [["PEK", "北京首都"], ["XIY", "西安咸阳"], ["HGH", "杭州萧山"]],
       "fleet": ["a320", "a321", "a20n", "a21n", "b738", "a332"],
       "intro": "首都航空 2010 年成立,总部在北京,前身可追溯到金鹿公务机与金鹿航空,是海航集团旗下以北京首都机场为主基地的航空公司。",
       "facts": ["机队由空客 A320 系列、A330 与波音 737 组成。"]
     },
     {
-      "id": "gx", "region": "中国大陆", "iata": "GX", "icao": "CBG", "callsign": "Spray", "callsignZh": "浪花",
-      "founded": 2015, "base": "南宁", "alliance": "",
+      "id": "gx", "region": "中国大陆", "iata": "GX", "icao": "CBG", "callsign": "Spray", "callsignZh": "浪花", "founded": 2015, "base": "南宁", "alliance": "",
       "approx": ["founded", "icao"],
       "hubs": [["NNG", "南宁吴圩"]],
       "fleet": ["a320", "a20n", "e190"],
@@ -197,8 +174,7 @@
       "facts": ["呼号等代码信息暂未核实。"]
     },
     {
-      "id": "dr", "region": "中国大陆", "iata": "GY", "icao": "CGZ", "callsign": "Colorful", "callsignZh": "黔兴",
-      "founded": 2015, "base": "贵阳", "alliance": "",
+      "id": "dr", "region": "中国大陆", "iata": "GY", "icao": "CGZ", "callsign": "Colorful", "callsignZh": "黔兴", "founded": 2015, "base": "贵阳", "alliance": "",
       "approx": ["icao", "callsign"],
       "hubs": [["KWE", "贵阳龙洞堡"]],
       "fleet": ["a320", "a20n", "e190"],
@@ -206,16 +182,14 @@
       "facts": ["呼号等代码信息暂未核实。"]
     },
     {
-      "id": "tv", "region": "中国大陆", "iata": "TV", "icao": "TBA", "callsign": "Tibet", "callsignZh": "西藏",
-      "founded": 2010, "base": "拉萨", "alliance": "",
+      "id": "tv", "region": "中国大陆", "iata": "TV", "icao": "TBA", "callsign": "Tibet", "callsignZh": "西藏", "founded": 2010, "base": "拉萨", "alliance": "",
       "hubs": [["LXA", "拉萨贡嘎"], ["CTU", "成都双流"], ["TFU", "成都天府"]],
       "fleet": ["a319", "a320", "a321", "a20n", "a21n", "a332"],
       "intro": "西藏航空 2010 年成立、2011 年首航,总部在拉萨,是世界首家以高高原机场为主基地的航空公司,运营大量西藏区内航线。",
       "facts": ["A319 因高原性能出色,是其高高原航线的主力机型之一。"]
     },
     {
-      "id": "9d", "region": "中国大陆", "iata": "9D", "icao": "NMG", "callsign": "Tianjiao Air", "callsignZh": "牧歌",
-      "founded": 2017, "base": "呼和浩特", "alliance": "",
+      "id": "9d", "region": "中国大陆", "iata": "9D", "icao": "NMG", "callsign": "Tianjiao Air", "callsignZh": "牧歌", "founded": 2017, "base": "呼和浩特", "alliance": "",
       "approx": ["callsign", "founded", "callsignZh"],
       "hubs": [["HET", "呼和浩特白塔"]],
       "fleet": [],
@@ -224,8 +198,7 @@
       "facts": ["代码与呼号暂未核实。"]
     },
     {
-      "id": "aq", "region": "中国大陆", "iata": "AQ", "icao": "JYH", "callsign": "Trans Jade", "callsignZh": "如意",
-      "founded": 2014, "base": "广州", "alliance": "",
+      "id": "aq", "region": "中国大陆", "iata": "AQ", "icao": "JYH", "callsign": "Trans Jade", "callsignZh": "如意", "founded": 2014, "base": "广州", "alliance": "",
       "approx": ["icao"],
       "hubs": [["CAN", "广州白云"]],
       "fleet": ["b738", "b789"],
@@ -233,8 +206,7 @@
       "facts": ["呼号等代码信息暂未核实。"]
     },
     {
-      "id": "ky", "region": "中国大陆", "iata": "KY", "icao": "KNA", "callsign": "Kunming Air", "callsignZh": "昆航",
-      "founded": 2009, "base": "昆明", "alliance": "",
+      "id": "ky", "region": "中国大陆", "iata": "KY", "icao": "KNA", "callsign": "Kunming Air", "callsignZh": "昆航", "founded": 2009, "base": "昆明", "alliance": "",
       "approx": ["founded"],
       "hubs": [["KMG", "昆明长水"]],
       "fleet": ["b738"],
@@ -242,8 +214,7 @@
       "facts": ["机队以波音 737-800 为主。"]
     },
     {
-      "id": "a6", "region": "中国大陆", "iata": "A6", "icao": "OTC", "callsign": "Air Travel", "callsignZh": "乐程",
-      "founded": 2014, "base": "长沙", "alliance": "",
+      "id": "a6", "region": "中国大陆", "iata": "A6", "icao": "OTC", "callsign": "Air Travel", "callsignZh": "乐程", "founded": 2014, "base": "长沙", "alliance": "",
       "approx": ["iata"],
       "hubs": [["CSX", "长沙黄花"], ["KMG", "昆明长水"]],
       "fleet": ["a320", "a321", "a20n", "a21n"],
@@ -251,8 +222,7 @@
       "facts": ["代码与呼号暂未核实。"]
     },
     {
-      "id": "sf", "region": "中国大陆", "iata": "O3", "icao": "CSS", "callsign": "Shunfeng", "callsignZh": "顺丰",
-      "founded": 2009, "base": "深圳", "alliance": "",
+      "id": "sf", "region": "中国大陆", "iata": "O3", "icao": "CSS", "callsign": "Shunfeng", "callsignZh": "顺丰", "founded": 2009, "base": "深圳", "alliance": "",
       "hubs": [["SZX", "深圳宝安"], ["EHU", "鄂州花湖"]],
       "fleet": ["b752", "b763", "b744", "b748"],
       "intro": "顺丰航空 2009 年首航,总部在深圳,是顺丰旗下的货运航空公司,2022 年起以鄂州花湖机场为货运枢纽,机队以波音货机为主。",
@@ -260,8 +230,7 @@
       "approx": ["iata"]
     },
     {
-      "id": "jg", "region": "中国大陆", "iata": "JG", "icao": "JDL", "callsign": "Jingdong", "callsignZh": "展翅",
-      "founded": 2019, "base": "南通", "alliance": "",
+      "id": "jg", "region": "中国大陆", "iata": "JG", "icao": "JDL", "callsign": "Jingdong", "callsignZh": "展翅", "founded": 2019, "base": "南通", "alliance": "",
       "approx": ["callsign", "callsignZh"],
       "hubs": [["NTG", "南通兴东"]],
       "fleet": ["b738"],
@@ -269,8 +238,7 @@
       "facts": ["代码与呼号暂未核实。"]
     },
     {
-      "id": "pn", "region": "中国大陆", "iata": "PN", "icao": "CHB", "callsign": "West China", "callsignZh": "西部",
-      "founded": 2007, "base": "重庆", "alliance": "",
+      "id": "pn", "region": "中国大陆", "iata": "PN", "icao": "CHB", "callsign": "West China", "callsignZh": "西部", "founded": 2007, "base": "重庆", "alliance": "",
       "approx": ["founded", "icao"],
       "hubs": [["CKG", "重庆江北"], ["HAK", "海口美兰"]],
       "fleet": ["a320", "a321", "a20n", "a21n"],
@@ -278,8 +246,7 @@
       "facts": ["呼号等代码信息暂未核实。"]
     },
     {
-      "id": "eu", "region": "中国大陆", "iata": "EU", "icao": "UEA", "callsign": "United Eagle", "callsignZh": "锦绣",
-      "founded": 2004, "base": "成都", "alliance": "",
+      "id": "eu", "region": "中国大陆", "iata": "EU", "icao": "UEA", "callsign": "United Eagle", "callsignZh": "锦绣", "founded": 2004, "base": "成都", "alliance": "",
       "approx": ["founded"],
       "hubs": [["CTU", "成都双流"], ["TFU", "成都天府"]],
       "fleet": ["a320", "a321"],
@@ -287,8 +254,7 @@
       "facts": ["机队由空客 A320 系列与 ARJ21 组成。", "呼号等代码信息暂未核实。"]
     },
     {
-      "id": "cao", "region": "中国大陆", "iata": "CA", "icao": "CAO", "callsign": "Air China Freight", "callsignZh": "凤凰",
-      "founded": 2003, "base": "北京", "alliance": "",
+      "id": "cao", "region": "中国大陆", "iata": "CA", "icao": "CAO", "callsign": "Air China Freight", "callsignZh": "凤凰", "founded": 2003, "base": "北京", "alliance": "",
       "approx": ["icao", "founded"],
       "fleet": ["b744", "b748"],
       "intro": "中国国际货运航空简称国货航,2003 年前后成立,总部在北京,是国航旗下的货运航空公司,以北京首都机场为主基地,运营波音宽体货机。",
@@ -296,32 +262,28 @@
       "hubs": [["PEK", "北京首都"]]
     },
     {
-      "id": "ck", "region": "中国大陆", "iata": "CK", "icao": "CKK", "callsign": "Cargo King", "callsignZh": "货航",
-      "founded": 1998, "base": "上海", "alliance": "",
+      "id": "ck", "region": "中国大陆", "iata": "CK", "icao": "CKK", "callsign": "Cargo King", "callsignZh": "货航", "founded": 1998, "base": "上海", "alliance": "",
       "hubs": [["PVG", "上海浦东"]],
       "fleet": ["b77w"],
       "intro": "中国货运航空 1998 年成立,总部在上海,是东航旗下的货运航空公司,也是中国内地首家全货运航空公司,以浦东机场为主基地。",
       "facts": ["现役货机以波音 777 货机为主,早期曾运营 MD-11 货机。"]
     },
     {
-      "id": "cx", "region": "港澳台", "iata": "CX", "icao": "CPA", "callsign": "Cathay",
-      "founded": 1946, "base": "香港", "alliance": "寰宇一家",
+      "id": "cx", "region": "港澳台", "iata": "CX", "icao": "CPA", "callsign": "Cathay", "founded": 1946, "base": "香港", "alliance": "寰宇一家",
       "hubs": [["HKG", "香港国际"]],
       "fleet": ["a20n", "a21n", "a333", "a359", "b77w", "b748"],
       "intro": "国泰航空 1946 年在香港成立,以香港国际机场为枢纽,是寰宇一家的创会成员,机队以宽体客机为主,航线遍布全球。",
       "facts": ["2019 年完成对香港快运航空的收购。"]
     },
     {
-      "id": "hx", "region": "港澳台", "iata": "HX", "icao": "CRK", "callsign": "Bauhinia",
-      "founded": 2006, "base": "香港", "alliance": "",
+      "id": "hx", "region": "港澳台", "iata": "HX", "icao": "CRK", "callsign": "Bauhinia", "founded": 2006, "base": "香港", "alliance": "",
       "hubs": [["HKG", "香港国际"]],
       "fleet": ["a320", "a321", "a332", "a333"],
       "intro": "香港航空前身为 2001 年成立的中富航空,2006 年更名为现名,总部在香港,以香港国际机场为枢纽。",
       "facts": ["机队由空客 A320 系列与 A330 组成。"]
     },
     {
-      "id": "uo", "region": "港澳台", "iata": "UO", "icao": "HKE", "callsign": "Hong Kong Shuttle",
-      "founded": 2004, "base": "香港", "alliance": "",
+      "id": "uo", "region": "港澳台", "iata": "UO", "icao": "HKE", "callsign": "Hong Kong Shuttle", "founded": 2004, "base": "香港", "alliance": "",
       "approx": ["founded"],
       "hubs": [["HKG", "香港国际"]],
       "fleet": ["a320", "a321", "a20n", "a21n"],
@@ -329,40 +291,35 @@
       "facts": ["机队以空客 A320 系列为主。"]
     },
     {
-      "id": "nx", "region": "港澳台", "iata": "NX", "icao": "AMU", "callsign": "Macau",
-      "founded": 1994, "base": "澳门", "alliance": "",
+      "id": "nx", "region": "港澳台", "iata": "NX", "icao": "AMU", "callsign": "Macau", "founded": 1994, "base": "澳门", "alliance": "",
       "hubs": [["MFM", "澳门国际"]],
       "fleet": ["a320", "a321", "a20n", "a21n", "a332", "a333"],
       "intro": "澳门航空 1994 年成立,总部在澳门,以澳门国际机场为枢纽,是澳门的基地航空公司,由中国国际航空等股东持股。",
       "facts": ["机队由空客 A320 系列与 A330 组成。"]
     },
     {
-      "id": "ci", "region": "港澳台", "iata": "CI", "icao": "CAL", "callsign": "Dynasty",
-      "founded": 1959, "base": "台湾桃园", "alliance": "天合联盟",
+      "id": "ci", "region": "港澳台", "iata": "CI", "icao": "CAL", "callsign": "Dynasty", "founded": 1959, "base": "台湾桃园", "alliance": "天合联盟",
       "hubs": [["TPE", "台湾桃园"]],
       "fleet": ["a20n", "a21n", "a333", "b738", "b77w", "b744"],
       "intro": "中华航空 1959 年成立,总部位于台湾桃园,以桃园国际机场为枢纽,2011 年加入天合联盟,机队规模在台湾居前。",
       "facts": ["除客机外还运营波音 747 货机。"]
     },
     {
-      "id": "br", "region": "港澳台", "iata": "BR", "icao": "EVA", "callsign": "Eva",
-      "founded": 1989, "base": "台湾桃园", "alliance": "星空联盟",
+      "id": "br", "region": "港澳台", "iata": "BR", "icao": "EVA", "callsign": "Eva", "founded": 1989, "base": "台湾桃园", "alliance": "星空联盟",
       "hubs": [["TPE", "台湾桃园"]],
       "fleet": ["a20n", "a21n", "a320", "a321", "a332", "a333", "b77w", "b789"],
       "intro": "长荣航空 1989 年成立、1991 年首航,总部位于台湾桃园,2013 年加入星空联盟,以桃园国际机场为枢纽。",
       "facts": ["长荣集团旗下另有立荣航空运营区域内航线。"]
     },
     {
-      "id": "jx", "region": "港澳台", "iata": "JX", "icao": "SJX", "callsign": "Starlux",
-      "founded": 2018, "base": "台湾桃园", "alliance": "",
+      "id": "jx", "region": "港澳台", "iata": "JX", "icao": "SJX", "callsign": "Starlux", "founded": 2018, "base": "台湾桃园", "alliance": "",
       "hubs": [["TPE", "台湾桃园"]],
       "fleet": ["a21n", "a359"],
       "intro": "星宇航空 2018 年成立、2020 年首航,总部位于台湾桃园,由长荣航空前董事长张国炜创办,以桃园国际机场为枢纽。",
       "facts": ["是台湾较新的全服务航空公司,机队全部为空客机型。"]
     },
     {
-      "id": "it", "region": "港澳台", "iata": "IT", "icao": "TTW", "callsign": null,
-      "founded": 2014, "base": "台湾桃园", "alliance": "",
+      "id": "it", "region": "港澳台", "iata": "IT", "icao": "TTW", "callsign": null, "founded": 2014, "base": "台湾桃园", "alliance": "",
       "approx": ["founded", "icao", "callsign"],
       "hubs": [["TPE", "台湾桃园"]],
       "fleet": ["a20n", "a320", "a21n"],
@@ -370,8 +327,7 @@
       "facts": ["呼号等代码信息暂未核实。"]
     },
     {
-      "id": "b7", "region": "港澳台", "iata": "B7", "icao": "UIA", "callsign": "Glory",
-      "founded": 1988, "base": "台湾", "alliance": "",
+      "id": "b7", "region": "港澳台", "iata": "B7", "icao": "UIA", "callsign": "Glory", "founded": 1988, "base": "台湾", "alliance": "",
       "approx": ["founded"],
       "hubs": [["TSA", "台北松山"], ["TPE", "台湾桃园"]],
       "fleet": ["a20n", "a320", "a321", "at72"],
@@ -379,45 +335,1127 @@
       "facts": ["主要经营台湾岛内及区域短程航线。"]
     },
     {
-      "id": "fx", "region": "国际", "iata": "FX", "icao": "FDX", "callsign": "Federal",
-      "founded": 1971, "base": "美国孟菲斯", "alliance": "",
+      "id": "fx", "region": "北美", "subregion": "", "country": "美国", "flagCarrier": false, "iata": "FX", "icao": "FDX", "callsign": "Federal", "founded": 1971, "base": "美国孟菲斯", "alliance": "",
       "hubs": [["MEM", "孟菲斯"], ["CAN", "广州白云"]],
       "fleet": ["b752", "b763", "b77w", "b748", "md11"],
       "intro": "联邦快递 1971 年成立于美国,是全球最大的货运航空公司之一,以孟菲斯为超级枢纽,2009 年在广州白云机场设立亚太转运中心。",
-      "facts": ["波音 777 货机、767 货机与 MD-11 货机都是其主力机型。"]
+      "facts": ["波音 777 货机、767 货机与 MD-11 货机都是其主力机型。"],
+      "en": "FedEx Express"
     },
     {
-      "id": "afr", "region": "国际", "iata": "AF", "icao": "AFR", "callsign": "Airfrance",
-      "founded": 1933, "base": "法国巴黎", "alliance": "天合联盟",
+      "id": "afr", "region": "欧洲", "subregion": "", "country": "法国", "flagCarrier": true, "iata": "AF", "icao": "AFR", "callsign": "Airfrance", "founded": 1933, "base": "法国巴黎", "alliance": "天合联盟",
       "hubs": [["CDG", "巴黎戴高乐"], ["ORY", "巴黎奥利"]],
       "fleet": ["a20n", "a21n", "a320", "a321", "a332", "a359", "a388", "b77w", "b789"],
       "intro": "法国航空 1933 年成立,总部在巴黎,以戴高乐机场为主要枢纽,是天合联盟的创始成员之一。",
-      "facts": ["与荷兰皇家航空同属法航荷航集团。", "本图鉴 3D 机库的波音 787-8 提供法国航空涂装。"]
+      "facts": ["与荷兰皇家航空同属法航荷航集团。", "本图鉴 3D 机库的波音 787-8 提供法国航空涂装。"],
+      "en": "Air France"
     },
     {
-      "id": "baw", "region": "国际", "iata": "BA", "icao": "BAW", "callsign": "Speedbird",
-      "founded": 1974, "base": "英国伦敦", "alliance": "寰宇一家",
+      "id": "baw", "region": "欧洲", "subregion": "", "country": "英国", "flagCarrier": true, "iata": "BA", "icao": "BAW", "callsign": "Speedbird", "founded": 1974, "base": "英国伦敦", "alliance": "寰宇一家",
       "hubs": [["LHR", "伦敦希思罗"], ["LGW", "伦敦盖特威克"]],
       "fleet": ["a20n", "a21n", "a320", "a321", "a388", "b77w", "b788", "b789"],
       "intro": "英国航空 1974 年由英国海外航空(BOAC)与英国欧洲航空(BEA)合并成立,总部在伦敦,以希思罗机场为主要枢纽,是寰宇一家的创始成员之一。",
-      "facts": ["「Speedbird」呼号源自帝国航空的经典涂装。", "本图鉴 3D 机库的波音 787-8 提供英国航空涂装。"]
+      "facts": ["「Speedbird」呼号源自帝国航空的经典涂装。", "本图鉴 3D 机库的波音 787-8 提供英国航空涂装。"],
+      "en": "British Airways"
     },
     {
-      "id": "ual", "region": "国际", "iata": "UA", "icao": "UAL", "callsign": "United",
-      "founded": 1926, "base": "美国芝加哥", "alliance": "星空联盟",
+      "id": "ual", "region": "北美", "subregion": "", "country": "美国", "flagCarrier": false, "iata": "UA", "icao": "UAL", "callsign": "United", "founded": 1926, "base": "美国芝加哥", "alliance": "星空联盟",
       "hubs": [["ORD", "芝加哥奥黑尔"], ["DEN", "丹佛"], ["IAH", "休斯敦布什"], ["SFO", "旧金山"]],
       "hubsNote": "美国枢纽机场不在本图鉴机场库中,仅作文字说明。",
       "fleet": ["a319", "a320", "a321", "a20n", "a21n", "b738", "b77w", "b788", "b789"],
       "intro": "美国联合航空的历史可追溯到 1926 年的瓦尼航空,总部在芝加哥,以芝加哥奥黑尔、丹佛、休斯敦、旧金山等地为枢纽,是星空联盟的创始成员之一。",
-      "facts": ["本图鉴 3D 机库的波音 787-8 提供美国联合航空涂装。"]
+      "facts": ["本图鉴 3D 机库的波音 787-8 提供美国联合航空涂装。"],
+      "en": "United Airlines"
     },
     {
-      "id": "ana", "region": "国际", "iata": "NH", "icao": "ANA", "callsign": "All Nippon",
-      "founded": 1952, "base": "日本东京", "alliance": "星空联盟",
+      "id": "ana", "region": "亚洲", "subregion": "东亚", "country": "日本", "flagCarrier": true, "iata": "NH", "icao": "ANA", "callsign": "All Nippon", "founded": 1952, "base": "日本东京", "alliance": "星空联盟",
       "hubs": [["HND", "东京羽田"], ["NRT", "东京成田"]],
       "fleet": ["a20n", "a21n", "a320", "a321", "a388", "b738", "b77w", "b788", "b789"],
       "intro": "全日空 1952 年成立,总部在东京,以羽田、成田机场为枢纽,是日本最大的航空公司之一,1999 年加入星空联盟,同时也是波音 787 的启动客户。",
-      "facts": ["2011 年接收全球首架波音 787。", "本图鉴 3D 机库的波音 787-8 提供全日空涂装。"]
+      "facts": ["2011 年接收全球首架波音 787。", "本图鉴 3D 机库的波音 787-8 提供全日空涂装。"],
+      "en": "All Nippon Airways"
+    },
+    {
+      "id": "jl", "region": "亚洲", "subregion": "东亚", "country": "日本", "flagCarrier": true, "iata": "JL", "icao": "JAL", "callsign": "JAPAN AIR", "founded": 1951, "base": "日本东京", "alliance": "寰宇一家",
+      "hubs": [["HND", "东京羽田"], ["NRT", "东京成田"], ["ITM", "大阪国际机场"], ["KIX", "大阪关西"]],
+      "fleet": ["b738", "b763", "b77w", "b788", "b789", "a21n", "a359"],
+      "intro": "日本航空株式会社,简称日航 或JAL(ジャル),是日航集团中的核心企业,为日本的国家航空公司及最大的民用航空业者,同时为寰宇一家成员之一。总部设于东京都品川区,现与全日空(全日空集团)并列为日本两大航空公司(航空大手2社);截至2025会计年度,营收次于全日空集团位居日本第二。2018年7月17日,获Skytrax评为“五星级航空公司”。\n",
+      "facts": ["机队规模约 146 架,通航约 91 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Japan_Airlines"
+    },
+    {
+      "id": "bc", "region": "亚洲", "subregion": "东亚", "country": "日本", "flagCarrier": false, "iata": "BC", "icao": "SKY", "callsign": "SKYMARK", "founded": 1996, "base": "日本东京", "alliance": "",
+      "hubs": [["FUK", "福冈机场"], ["UKB", "神户机场"], ["KOJ", "鹿儿岛机场"], ["OKA", "那霸机场"]],
+      "fleet": ["b738"],
+      "intro": "天马航空 是日本的一家航空公司,总部设于东京,目前经营多条定期日本国内航线。其枢纽机场是东京国际机场及神户机场。\n",
+      "facts": ["机队规模约 31 架,通航约 11 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Skymark_Airlines"
+    },
+    {
+      "id": "mm", "region": "亚洲", "subregion": "东亚", "country": "日本", "flagCarrier": false, "iata": "MM", "icao": "APJ", "callsign": "AIR PEACH", "founded": 2011, "base": "日本大阪", "alliance": "",
+      "hubs": [["OKA", "那霸机场"], ["KIX", "大阪关西"], ["SDJ", "仙台机场"], ["NRT", "东京成田"]],
+      "fleet": ["a320", "a20n"],
+      "intro": "乐桃航空,品牌名Peach,是一家日本低成本航空公司,以关西国际机场为运营基地,提供日本国内线及亚洲区域型国际线。公司正式登记名称为“乐桃航空株式会社”(Peach・Aviation株式会社)。2011年2月10日成立、2012年3月1日开航;成立时为全日空(ANA)与其他日本国内外企业之合资公司,2019年10月27日将同属全日空旗下的香草航空并入,2024年12月20日起成为全日空母公司ANA控股的全资子公司;目前其运营规模,位居日本各家低成本航空公司前列。\n",
+      "facts": ["机队规模约 40 架,通航约 37 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Peach_Aviation"
+    },
+    {
+      "id": "zg", "region": "亚洲", "subregion": "东亚", "country": "日本", "flagCarrier": false, "iata": "ZG", "icao": "TZP", "callsign": "ZIPPY", "founded": 2018, "base": "日本东京", "alliance": "",
+      "hubs": [["NRT", "东京成田"]],
+      "fleet": ["b788"],
+      "intro": "ZIPAIR Tokyo 是一家日本廉价航空公司,隶属日本航空旗下。\n",
+      "facts": ["机队规模约 8 架,通航约 10 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Zipair_Tokyo"
+    },
+    {
+      "id": "ke", "region": "亚洲", "subregion": "东亚", "country": "韩国", "flagCarrier": true, "iata": "KE", "icao": "KAL", "callsign": "KOREAN AIR", "founded": 1962, "base": "韩国首尔", "alliance": "天合联盟",
+      "hubs": [["GMP", "首尔金浦"], ["ICN", "首尔仁川"]],
+      "fleet": ["b738", "b39e", "b748", "b77w", "b788", "b789", "a223", "a321", "a21n", "a333", "a359", "a388"],
+      "intro": "大韩航空,中文简称韩航,是大韩民国的国家航空公司,也是韩国最大的民用航空业者。作为天合联盟创始成员之一的大韩航空,曾获Skytrax评为“五星级航空公司”。该航空公司现为韩进集团的子公司。\n",
+      "facts": ["机队规模约 230 架,通航约 108 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Korean_Air"
+    },
+    {
+      "id": "oz", "region": "亚洲", "subregion": "东亚", "country": "韩国", "flagCarrier": false, "iata": "OZ", "icao": "AAR", "callsign": "ASIANA", "founded": 1988, "base": "韩国首尔", "alliance": "星空联盟",
+      "hubs": [["GMP", "首尔金浦"], ["ICN", "首尔仁川"]],
+      "fleet": ["a321", "a21n", "a333", "a359", "a388"],
+      "intro": "韩亚航空 是一间已被合并的航空公司,曾以首尔为基地,是大韩民国的第二大航空公司,仅次于大韩航空,与大韩航空同为韩国的两间主流航空公司。韩亚航空是九间被Skytrax评为“五星级航空公司”之一。 \n",
+      "facts": ["机队规模约 66 架,通航约 78 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Asiana_Airlines"
+    },
+    {
+      "id": "lj", "region": "亚洲", "subregion": "东亚", "country": "韩国", "flagCarrier": false, "iata": "LJ", "icao": "JNA", "callsign": "JIN AIR", "founded": 2008, "base": "韩国首尔", "alliance": "",
+      "hubs": [["GMP", "首尔金浦"], ["ICN", "首尔仁川"]],
+      "fleet": ["b738", "b39e", "a321"],
+      "intro": "真航空 是韩国一家有名的低成本航空,随着全世界掀起韩国旅游热潮,真航空的航班迎来爆发式成长。真航空是大韩航空的全资子公司,同时也是韩进集团旗下的航空公司。目前真航空在全球有许多个通航城市。\n",
+      "facts": ["机队规模约 31 架,通航约 45 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Jin_Air"
+    },
+    {
+      "id": "tw", "region": "亚洲", "subregion": "东亚", "country": "韩国", "flagCarrier": false, "iata": "TW", "icao": "TWB", "callsign": "SONOROUS", "founded": 2005, "base": "韩国首尔", "alliance": "",
+      "hubs": [["TAE", "大邱国际机场"], ["GMP", "首尔金浦"], ["ICN", "首尔仁川"]],
+      "fleet": ["b738", "b77w", "a332", "a333"],
+      "intro": "泰瑞航空 是由德威航空于2026年9月10日更名而成的韩国的低成本航空,总部位于首都首尔。\n",
+      "facts": ["机队规模约 48 架,通航约 46 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Trinity_Airways"
+    },
+    {
+      "id": "7c", "region": "亚洲", "subregion": "东亚", "country": "韩国", "flagCarrier": false, "iata": "7C", "icao": "JJA", "callsign": "JEJU AIR", "founded": 2005, "base": "韩国济州", "alliance": "",
+      "hubs": [["PUS", "釜山金海"], ["CJU", "济州国际机场"], ["GMP", "首尔金浦"], ["ICN", "首尔仁川"]],
+      "fleet": ["b738", "dh8d"],
+      "intro": "济州航空 是韩国有名的低成本航空公司,和泰瑞航空在载客量都是并列第一名,于2006年6月5日起开航,飞航包含济州与韩国主要城市的韩国国内航线以及韩国与日本、台湾、中国大陆、东南亚及大洋洲的国际航线。\n",
+      "facts": ["机队规模约 45 架,通航约 41 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Jeju_Air"
+    },
+    {
+      "id": "bx", "region": "亚洲", "subregion": "东亚", "country": "韩国", "flagCarrier": false, "iata": "BX", "icao": "ABL", "callsign": "AIR BUSAN", "founded": 2007, "base": "韩国釜山", "alliance": "",
+      "hubs": [["PUS", "釜山金海"]],
+      "fleet": ["a320", "a321", "a21n"],
+      "intro": "釜山航空 是韩国有名的低成本航空公司,釜山航空在2025年运送了超过2800万名国际观光客到釜山旅游,客运量增长了250％。总部位于韩国釜山的釜山镇区,是韩亚航空的子公司。\n",
+      "facts": ["机队规模约 21 架,通航约 35 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Air_Busan"
+    },
+    {
+      "id": "om", "region": "亚洲", "subregion": "东亚", "country": "蒙古", "flagCarrier": true, "iata": "OM", "icao": "MGL", "callsign": "MONGOL AIR", "founded": 1956, "base": "蒙古乌兰巴托", "alliance": "",
+      "hubs": [["UBN", "新乌兰巴托国际机场"]],
+      "fleet": ["b738", "b752", "b763", "b789"],
+      "intro": "蒙古民用航空 是一家位于蒙古国的航空公司,成立于1954年,经营蒙古的国际航线为主,基地位于乌兰巴托的成吉思汗国际机场。\n",
+      "facts": ["机队规模约 10 架,通航约 21 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/MIAT_Mongolian_Airlines"
+    },
+    {
+      "id": "su", "region": "亚洲", "subregion": "北亚", "country": "俄罗斯", "flagCarrier": true, "iata": "SU", "icao": "AFL", "callsign": "AEROFLOT", "founded": 1932, "base": "俄罗斯莫斯科", "alliance": "天合联盟",
+      "hubs": [["KJA", "克拉斯诺亚尔斯克"], ["SVO", "莫斯科谢列梅捷沃"], ["LED", "圣彼得堡普尔科沃"]],
+      "fleet": ["b738", "b77w", "a320", "a321", "a20n", "a21n", "a333", "a359"],
+      "intro": "俄罗斯航空,又译为俄罗斯国际航空、阿洛福航空,中文简称俄航,是俄罗斯的国家航空公司,总部设在莫斯科。最初前身为1923年成立之苏联民航总局,其运营部门“Aeroflot”曾垄断苏联国内外所有民航服务,当时是世界最大的民用航空业者,也是世界历史最悠久的航空公司之一;而IATA代码“SU”即为苏联。\n",
+      "facts": ["机队规模约 171 架,通航约 104 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Aeroflot"
+    },
+    {
+      "id": "s7", "region": "亚洲", "subregion": "北亚", "country": "俄罗斯", "flagCarrier": false, "iata": "S7", "icao": "SBI", "callsign": "SIBERIAN AIRLINES", "founded": 1957, "base": "俄罗斯新西伯利亚", "alliance": "寰宇一家",
+      "hubs": [["DME", "莫斯科多莫杰多沃"], ["OVB", "新西伯利亚托尔马切沃"]],
+      "fleet": ["b738", "a319", "a320", "a321", "a20n", "a21n", "e170"],
+      "intro": "西伯利亚航空,通称S7航空,是一间俄罗斯航空公司,总部位于俄罗斯新西伯利亚州鄂毕。西伯利亚航空现时是俄罗斯发展最快的航空公司,2008年起成为当地主要的国内线航空公司。\n",
+      "facts": ["机队规模约 104 架,通航约 77 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/S7_Airlines"
+    },
+    {
+      "id": "u6", "region": "亚洲", "subregion": "北亚", "country": "俄罗斯", "flagCarrier": false, "iata": "U6", "icao": "SVR", "callsign": "SVERDLOVSK AIR", "founded": 1943, "base": "俄罗斯叶卡捷琳堡", "alliance": "",
+      "hubs": [["DME", "莫斯科多莫杰多沃"], ["SVX", "叶卡捷琳堡科尔佐沃"], ["ZIA", "拉缅斯科耶机场"], ["LED", "圣彼得堡普尔科沃"]],
+      "fleet": ["a319", "a320", "a321", "a20n", "a21n"],
+      "intro": "乌拉尔航空 是一家俄罗斯的航空公司,总部位于俄罗斯叶卡捷琳堡,成立于1943年,前身为斯维尔德洛夫斯克州航空,1993年改名为乌拉尔航空,以科利佐沃国际机场为枢纽机场。主要经营俄罗斯国内和国际定期及包机航班。\n",
+      "facts": ["机队规模约 51 架,通航约 52 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Ural_Airlines"
+    },
+    {
+      "id": "hz", "region": "亚洲", "subregion": "北亚", "country": "俄罗斯", "flagCarrier": false, "iata": "HZ", "icao": "SHU", "callsign": "AURORA", "founded": 2013, "base": "俄罗斯符拉迪沃斯托克", "alliance": "",
+      "hubs": [["VVO", "符拉迪沃斯托克克涅维奇"]],
+      "fleet": ["a319", "dh8d"],
+      "intro": "阿芙罗拉航空 是一家以俄罗斯海参崴为基地的航空公司,经营国内以及亚洲地区的航线。除此之外还经营专机及直升机服务。其枢纽机场为海参崴国际机场。于2014年海参崴航空与萨哈林航空合并组成一间新的航空公司,服务俄罗斯远东地区。“阿芙罗拉航空”名称是以纪念“阿芙罗拉号巡洋舰”而来命名。\n",
+      "facts": ["机队规模约 19 架,通航约 32 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Aurora_(airline)"
+    },
+    {
+      "id": "sq", "region": "亚洲", "subregion": "东南亚", "country": "新加坡", "flagCarrier": true, "iata": "SQ", "icao": "SIA", "callsign": "SINGAPORE", "founded": 1947, "base": "新加坡", "alliance": "星空联盟",
+      "hubs": [["SIN", "新加坡樟宜"]],
+      "fleet": ["b77w", "a359", "a388"],
+      "intro": "新加坡航空 是新加坡的国家航空公司,故一般简称新航。新加坡航空以樟宜机场为枢纽,经营航班往东南亚、东亚、南亚、西亚(中东)、欧洲、北美、大洋洲和南非共32个国家66个目的地,并占据袋鼠航线的部分市场。新航亦是首间运营空中客车A380、A350-900ULR和波音787-10,以及亚洲唯一运营过协和式客机的航空公司。\n",
+      "facts": ["机队规模约 167 架,通航约 87 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Singapore_Airlines"
+    },
+    {
+      "id": "tr", "region": "亚洲", "subregion": "东南亚", "country": "新加坡", "flagCarrier": false, "iata": "TR", "icao": "TGW", "callsign": "SCOOTER", "founded": 2011, "base": "新加坡", "alliance": "",
+      "hubs": [["SIN", "新加坡樟宜"]],
+      "fleet": ["b788", "b789", "a320", "a20n", "a21n"],
+      "intro": "酷航 是一间新加坡的低成本航空公司,专营自该国樟宜机场出发之中长途航线。2011年5月由母公司新加坡航空宣告成立,同年11月1日正式定名为“酷航”。2012年6月起,酷航正式营运,主要航点为澳大利亚和中国大陆,前两年使用从母公司取得的波音777型客机,从2015年开始将其机队汰换为波音787梦幻客机。酷航所有航班之货舱统一由母公司新加坡航空管理,并以新航名义进行销售。\n",
+      "facts": ["机队规模约 65 架,通航约 83 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Scoot"
+    },
+    {
+      "id": "mh", "region": "亚洲", "subregion": "东南亚", "country": "马来西亚", "flagCarrier": true, "iata": "MH", "icao": "MAS", "callsign": "MALAYSIAN", "founded": 1947, "base": "马来西亚吉隆坡", "alliance": "寰宇一家",
+      "hubs": [["KUL", "吉隆坡国际"], ["BKI", "哥打基纳巴卢国际机场"]],
+      "fleet": ["b738", "a332", "a333", "a359"],
+      "intro": "马来西亚国际航空,通称马来西亚航空,简称马航,是马来西亚的国家航空公司,成立于1947年5月1日。曾获Skytrax五星级航空公司评价,最新评价为四星级航空公司。营运基地、总部办公室以及主要枢纽机场设于吉隆坡国际机场,次要枢纽设于古晋国际机场和亚庇国际机场。马航主要经营马来西亚国内航线以及横跨亚洲、欧洲及大洋洲的国际航线。\n",
+      "facts": ["机队规模约 86 架,通航约 69 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Malaysia_Airlines"
+    },
+    {
+      "id": "ak", "region": "亚洲", "subregion": "东南亚", "country": "马来西亚", "flagCarrier": false, "iata": "AK", "icao": "AXM", "callsign": "RED CAP", "founded": 1993, "base": "马来西亚吉隆坡", "alliance": "",
+      "hubs": [["JHB", "士乃国际机场"], ["BKI", "哥打基纳巴卢国际机场"], ["KUL", "吉隆坡国际"], ["KCH", "古晋国际机场"]],
+      "fleet": ["a320", "a321", "a20n", "a21n"],
+      "intro": "亚洲航空有限公司 简称“亚洲航空”或“亚航”,成立于2001年,是马来西亚第二家国际航空公司,也是亚洲规模最大的廉价航空公司,主要枢纽机场为吉隆坡国际机场第二航厦,集团伙伴公司泰国亚洲航空、印尼亚洲航空与菲律宾亚洲航空分别选定曼谷廊曼国际机场、苏加诺-哈达国际机场与克拉克国际机场作为枢纽机场,整个集团的国内及国际定期航班共超过165个航点,遍布25个国家。亚航是马来西亚国家足球队、新加坡国家足球队和女王公园巡游者队的赞助商。\n",
+      "facts": ["机队规模约 111 架,通航约 166 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/AirAsia"
+    },
+    {
+      "id": "d7", "region": "亚洲", "subregion": "东南亚", "country": "马来西亚", "flagCarrier": false, "iata": "D7", "icao": "XAX", "callsign": "XANADU", "founded": 2007, "base": "马来西亚吉隆坡", "alliance": "",
+      "hubs": [["KUL", "吉隆坡国际"]],
+      "fleet": ["a333"],
+      "intro": "亚洲航空长途有限公司 简称“亚航长途”或“亚航X”,是位于马来西亚的低成本航空公司,前身为“Fly Asian Xpress Sdn Bhd”(简称“FAX”),于2007年获得亚洲航空授权,以相同品牌名称营运,使用同一个售票系统、飞机涂装、员工制服和管理方法,大幅减低营运成本。\n",
+      "facts": ["机队规模约 20 架,通航约 22 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/AirAsia_X"
+    },
+    {
+      "id": "od", "region": "亚洲", "subregion": "东南亚", "country": "马来西亚", "flagCarrier": false, "iata": "OD", "icao": "MXD", "callsign": "MALINDO", "founded": 2012, "base": "马来西亚吉隆坡", "alliance": "",
+      "hubs": [["KUL", "吉隆坡国际"]],
+      "fleet": ["b738", "a333"],
+      "intro": "马来西亚峇迪航空,又译蜡染航空,前称马印航空,是马来西亚的一家航空公司,也是马来西亚国内规模仅次于马来西亚航空、亚洲航空以及亚洲航空X的国际航空公司。其主要枢纽设于吉隆坡国际机场,次要枢纽则设于梳邦机场,总部办公处则设于雪兰莪八打灵再也。\n",
+      "facts": ["机队规模约 49 架,通航约 56 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Batik_Air_Malaysia"
+    },
+    {
+      "id": "tg", "region": "亚洲", "subregion": "东南亚", "country": "泰国", "flagCarrier": true, "iata": "TG", "icao": "THA", "callsign": "THAI", "founded": 1960, "base": "泰国曼谷", "alliance": "星空联盟",
+      "hubs": [["BKK", "曼谷素万那普"]],
+      "fleet": ["b77w", "b788", "b789", "a320", "a20n", "a21n", "a333", "a359"],
+      "intro": "泰国国际航空,中文简称泰航,是泰国的国家航空公司,总部设在曼谷,主要枢纽为素万那普机场。泰航的收入来源包括客运、货运、邮件、代理其他航空公司在曼谷机场之地勤业务及机上免税商品贩售等。\n",
+      "facts": ["机队规模约 80 架,通航约 65 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Thai_Airways_International"
+    },
+    {
+      "id": "fd", "region": "亚洲", "subregion": "东南亚", "country": "泰国", "flagCarrier": false, "iata": "FD", "icao": "AIQ", "callsign": "THAI ASIA", "founded": 2003, "base": "泰国曼谷", "alliance": "",
+      "hubs": [["BKK", "曼谷素万那普"], ["CNX", "清迈国际机场"], ["CEI", "清莱国际机场"], ["HDY", "合艾国际机场"]],
+      "fleet": ["a320", "a20n", "a21n"],
+      "intro": "泰国亚洲航空,成立于2003年12月8日,于2004年2月首航,由马来西亚低成本航空公司亚洲航空与泰国亚洲航运有限公司的合资成立,经营自曼谷和泰国其它城市出发的国内及国际航线。\n",
+      "facts": ["机队规模约 62 架,通航约 67 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Thai_AirAsia"
+    },
+    {
+      "id": "sl", "region": "亚洲", "subregion": "东南亚", "country": "泰国", "flagCarrier": false, "iata": "SL", "icao": "TLM", "callsign": "MENTARI", "founded": 2013, "base": "泰国曼谷", "alliance": "",
+      "hubs": [["BKK", "曼谷素万那普"], ["TPE", "台湾桃园国际机场"]],
+      "fleet": ["b738", "b39e"],
+      "intro": "泰国狮子航空 是泰国一家低成本航空,并以廊曼国际机场作为枢纽机场。泰狮航是印尼狮子航空与泰国的合作伙伴以合资的方式成立。\n",
+      "facts": ["机队规模约 28 架,通航约 50 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Thai_Lion_Air"
+    },
+    {
+      "id": "pg", "region": "亚洲", "subregion": "东南亚", "country": "泰国", "flagCarrier": false, "iata": "PG", "icao": "BKP", "callsign": "BANGKOK AIR", "founded": 1968, "base": "泰国曼谷", "alliance": "",
+      "hubs": [["BKK", "曼谷素万那普"], ["USM", "苏梅国际机场"]],
+      "fleet": ["b712", "a319", "a320", "at42", "at72", "f100"],
+      "intro": "曼谷航空 是泰国的全服务航空公司,总部设在该国首都曼谷,以素万那普机场作为基地及转运中心,苏梅国际机场是它的重点机场。该公司营运国内及国际航线,往来泰国以及柬埔寨、马来西亚、新加坡、印度、香港、老挝、马尔代夫等地之间,也利用共用班号扩大飞航版图。暹粒国际航空是曼谷航空的全资子公司。曼谷航空的收入来源包括客运、货运、邮件、机场经营及代理其他航空公司在苏梅机场和素万那普机场内之地勤业务、机上免税商品贩售及提供旅客饭店机场间交通运送服务等。\n",
+      "facts": ["机队规模约 23 架,通航约 20 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Bangkok_Airways"
+    },
+    {
+      "id": "vn", "region": "亚洲", "subregion": "东南亚", "country": "越南", "flagCarrier": true, "iata": "VN", "icao": "HVN", "callsign": "VIET NAM AIRLINES", "founded": 1956, "base": "越南河内", "alliance": "天合联盟",
+      "hubs": [["HAN", "河内内排"], ["SGN", "胡志明市新山一"], ["DAD", "岘港国际机场"]],
+      "fleet": ["b763", "b789", "a306", "a310", "a320", "a321", "a20n", "a21n", "a332", "a333", "a359", "at72", "t134"],
+      "intro": "越南航空,中文简称越航,是越南的国家航空公司。公司前身为1956年成立的“越南民用航空局”,1989年4月正式改组为国有企业。越南航空总部位于河内市龙编坊,主要枢纽为内排国际机场与新山一国际机场,航线网络覆盖19个国家的65个航点。\n",
+      "facts": ["机队规模约 97 架,通航约 65 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Vietnam_Airlines"
+    },
+    {
+      "id": "vj", "region": "亚洲", "subregion": "东南亚", "country": "越南", "flagCarrier": false, "iata": "VJ", "icao": "VJC", "callsign": "VIETJET", "founded": 2007, "base": "越南河内", "alliance": "",
+      "hubs": [["DAD", "岘港国际机场"], ["HPH", "吉碑国际机场"], ["HAN", "河内内排"], ["SGN", "胡志明市新山一"]],
+      "fleet": ["a320", "a321", "a21n", "a333"],
+      "intro": "越捷航空 是越南一家低成本航空公司,由阮氏芳草创立,为越南首家私营航空公司。阮氏芳草亦因此成为东南亚首位女性亿万富翁。\n",
+      "facts": ["机队规模约 104 架,通航约 56 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/VietJet_Air"
+    },
+    {
+      "id": "qh", "region": "亚洲", "subregion": "东南亚", "country": "越南", "flagCarrier": false, "iata": "QH", "icao": "BAV", "callsign": "BAMBOO", "founded": 2017, "base": "越南河内", "alliance": "",
+      "hubs": [["HAN", "河内内排"], ["SGN", "胡志明市新山一"], ["UIH", "符吉机场"]],
+      "fleet": ["a321"],
+      "intro": "越竹航空 是越南的一间航空公司,是越南的第五家航空,第二家私营航空公司,2019年1月中开始运营,1个月内以开辟10条国内航线。经营由归仁及河内出发的国内线以及亚洲区域国际线。\n",
+      "facts": [],
+      "source": "https://en.wikipedia.org/wiki/Bamboo_Airways"
+    },
+    {
+      "id": "pr", "region": "亚洲", "subregion": "东南亚", "country": "菲律宾", "flagCarrier": true, "iata": "PR", "icao": "PAL", "callsign": "PHILIPPINE", "founded": 1941, "base": "菲律宾马尼拉", "alliance": "",
+      "hubs": [["MNL", "马尼拉尼诺伊·阿基诺"], ["CEB", "麦克坦－宿务国际机场"]],
+      "fleet": ["b77w", "a321", "a21n", "a333", "a359"],
+      "intro": "菲律宾航空 是菲律宾的国家航空公司,也是亚洲第一家商业航空公司。其公司总部设在帕赛市,菲律宾航空公司服务国内和国际航班。截至2013年12月,它的航点遍布31个国内机场和41个海外目的地。它的主要枢纽是马尼拉的艾奎诺国际机场,它被Skytrax评为四星级。\n",
+      "facts": ["机队规模约 53 架,通航约 73 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Philippine_Airlines"
+    },
+    {
+      "id": "5j", "region": "亚洲", "subregion": "东南亚", "country": "菲律宾", "flagCarrier": false, "iata": "5J", "icao": "CEB", "callsign": "CEBU", "founded": 1988, "base": "菲律宾马尼拉", "alliance": "",
+      "hubs": [["ZAM", "三宝颜机场"], ["CEB", "麦克坦－宿务国际机场"], ["CRK", "迪奥斯达多·马卡帕加尔国际机场"], ["DVO", "达沃国际机场"]],
+      "fleet": ["a320", "a321", "a20n", "a21n"],
+      "intro": "宿务太平洋航空 是菲律宾的一家廉价航空公司,专门营运国内和国际航班。宿务太平洋拥有最多的国内目的地以及航班数量,并且配备了较新的飞机。\n",
+      "facts": ["机队规模约 82 架,通航约 62 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Cebu_Pacific"
+    },
+    {
+      "id": "ga", "region": "亚洲", "subregion": "东南亚", "country": "印度尼西亚", "flagCarrier": true, "iata": "GA", "icao": "GIA", "callsign": "INDONESIA", "founded": 1949, "base": "印度尼西亚雅加达", "alliance": "天合联盟",
+      "hubs": [["CGK", "雅加达苏加诺-哈达"], ["DPS", "巴厘岛登巴萨"], ["UPG", "望加锡国际机场"]],
+      "fleet": ["b738", "b77w", "a332", "a333"],
+      "intro": "印度尼西亚鹰航空 是印尼的国家航空公司。公司的印尼语名称中“嘉鲁达”三字,是来自印度教中的神鸟迦楼罗,这种鸟在南亚、印尼和许多东南亚国家的神话中都有被提及,公司标志上正是这种鸟的形象。\n",
+      "facts": ["机队规模约 78 架,通航约 53 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Garuda_Indonesia"
+    },
+    {
+      "id": "jt", "region": "亚洲", "subregion": "东南亚", "country": "印度尼西亚", "flagCarrier": false, "iata": "JT", "icao": "LNI", "callsign": "LION INTER", "founded": 1999, "base": "印度尼西亚雅加达", "alliance": "",
+      "hubs": [["CGK", "雅加达苏加诺-哈达"], ["UPG", "望加锡国际机场"], ["SUB", "朱安达国际机场"], ["DPS", "巴厘岛登巴萨"]],
+      "fleet": ["b738", "b39e", "a333"],
+      "intro": "狮子航空,又称印尼狮航,是印度尼西亚的一家民营航空,专门服务于东南亚如印度尼西亚、马来西亚、新加坡;中东地区的国家如沙特阿拉伯以及澳大利亚等地之间的航线。其总部设在雅加达苏卡诺-哈达国际机场,次要转运点是泗水朱安达国际机场及巴厘岛伍拉·赖国际机场。\n",
+      "facts": ["机队规模约 99 架,通航约 47 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Lion_Air"
+    },
+    {
+      "id": "qg", "region": "亚洲", "subregion": "东南亚", "country": "印度尼西亚", "flagCarrier": false, "iata": "QG", "icao": "CTV", "callsign": "SUPERGREEN", "founded": null, "base": "印度尼西亚雅加达", "alliance": "",
+      "approx": ["founded"],
+      "hubs": [["BTH", "韩那丁国际机场"], ["DPS", "巴厘岛登巴萨"], ["HLP", "达哈利姆-珀达纳库苏马机场"], ["CGK", "雅加达苏加诺-哈达"]],
+      "fleet": ["a320", "a20n", "a333", "at72"],
+      "intro": "连城航空 是一家位于印度尼西亚的廉价航空公司,主要营运印尼的国内航线。目前共有10个国内飞航目的地。\n",
+      "facts": ["机队规模约 59 架,通航约 45 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Citilink"
+    },
+    {
+      "id": "id", "region": "亚洲", "subregion": "东南亚", "country": "印度尼西亚", "flagCarrier": false, "iata": "ID", "icao": "BTK", "callsign": "BATIK", "founded": 2012, "base": "印度尼西亚雅加达", "alliance": "",
+      "hubs": [["CGK", "雅加达苏加诺-哈达"], ["UPG", "望加锡国际机场"], ["HLP", "达哈利姆-珀达纳库苏马机场"], ["DPS", "巴厘岛登巴萨"]],
+      "fleet": ["b738", "a320", "a20n", "a333"],
+      "intro": "印尼峇迪航空 是一家印度尼西亚的航空公司,其母公司是狮子航空。\n",
+      "facts": ["机队规模约 61 架,通航约 49 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Batik_Air"
+    },
+    {
+      "id": "k6", "region": "亚洲", "subregion": "东南亚", "country": "柬埔寨", "flagCarrier": true, "iata": "K6", "icao": "KHV", "callsign": "CAMBODIA AIR", "founded": 2009, "base": "柬埔寨金边", "alliance": "",
+      "hubs": [["KTI", "德崇国际机场"], ["SAI", "暹粒吴哥国际机场"]],
+      "fleet": ["b788", "a320", "a321", "a21n", "at72"],
+      "intro": "柬埔寨国家航空 是柬埔寨的国家航空公司,前称柬埔寨吴哥航空。于2009年由柬埔寨政府及越南航空合资成立,初期各分别占51%及49%股权。柬埔寨国家航空的枢纽机场为金边国际机场和暹粒国际机场,航点包括柬埔寨国内城市、中国大陆及东南亚各地。\n",
+      "facts": ["机队规模约 6 架,通航约 14 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Air_Cambodia"
+    },
+    {
+      "id": "qv", "region": "亚洲", "subregion": "东南亚", "country": "老挝", "flagCarrier": true, "iata": "QV", "icao": "LAO", "callsign": "LAO", "founded": 1976, "base": "老挝万象", "alliance": "",
+      "hubs": [["VTE", "万象瓦岱"], ["LPQ", "琅勃拉邦国际机场"]],
+      "fleet": ["a320", "at72"],
+      "intro": "老挝航空 是老挝的国家航空公司,总部设在万象。\n",
+      "facts": ["机队规模约 13 架,通航约 21 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Lao_Airlines"
+    },
+    {
+      "id": "8m", "region": "亚洲", "subregion": "东南亚", "country": "缅甸", "flagCarrier": true, "iata": "8M", "icao": "MMA", "callsign": "MYANMAR", "founded": 1993, "base": "缅甸仰光", "alliance": "",
+      "hubs": [["RGN", "仰光国际机场"], ["MDL", "曼德勒国际机场"]],
+      "fleet": ["a319", "a320", "a321", "e190", "at72"],
+      "intro": "缅甸国际航空 是一家缅甸的航空公司,成立于1993年,经营国际定期客运和货运航班服务,总部在仰光国际机场。\n",
+      "facts": ["机队规模约 16 架,通航约 30 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Myanmar_Airways_International"
+    },
+    {
+      "id": "ub", "region": "亚洲", "subregion": "东南亚", "country": "缅甸", "flagCarrier": false, "iata": "UB", "icao": "UBA", "callsign": "UNIONAIR", "founded": 1948, "base": "缅甸仰光", "alliance": "",
+      "hubs": [["RGN", "仰光国际机场"], ["MDL", "曼德勒国际机场"]],
+      "fleet": ["b738", "at72"],
+      "intro": "",
+      "facts": ["机队规模约 11 架,通航约 36 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Myanmar_National_Airlines"
+    },
+    {
+      "id": "bi", "region": "亚洲", "subregion": "东南亚", "country": "文莱", "flagCarrier": true, "iata": "BI", "icao": "RBA", "callsign": "BRUNEI", "founded": 1974, "base": "文莱斯里巴加湾市", "alliance": "",
+      "hubs": [["BWN", "文莱国际机场"]],
+      "fleet": ["b763", "b788", "a320", "a20n"],
+      "intro": "文莱皇家航空 简称文莱航空,为文莱达鲁萨兰国最大的航空公司,也是国营的国际航空公司,为该国的载旗航空。该公司基地位于首都斯里巴加湾市以北的文莱国际机场。\n",
+      "facts": ["机队规模约 12 架,通航约 22 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Royal_Brunei_Airlines"
+    },
+    {
+      "id": "ai", "region": "亚洲", "subregion": "南亚", "country": "印度", "flagCarrier": true, "iata": "AI", "icao": "AIC", "callsign": "AIRINDIA", "founded": 1932, "base": "印度新德里", "alliance": "星空联盟",
+      "hubs": [["BOM", "孟买贾特拉帕蒂·希瓦吉"], ["BLR", "班加罗尔坎佩戈达"], ["DEL", "德里英迪拉·甘地"]],
+      "fleet": ["b77w", "b788", "b789", "a319", "a320", "a321", "a20n", "a21n", "a359"],
+      "intro": "印度航空 是印度的国家航空公司,总部位于新德里。印度航空曾是一家国营事业,在2022年由塔塔集团收购。印度航空的枢纽机场位于德里的英迪拉·甘地国际机场,还有其他几个印度重要城市作为重点航点。印度航空是印度最大的国际航空公司,服务于五大洲60多个国际目的地,并拥有一支由空客和波音飞机组成的机队。该航空公司于2014年7月11日加入星空联盟,成为第27个成员。\n",
+      "facts": ["机队规模约 182 架,通航约 87 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Air_India"
+    },
+    {
+      "id": "6e", "region": "亚洲", "subregion": "南亚", "country": "印度", "flagCarrier": false, "iata": "6E", "icao": "IGO", "callsign": "IFLY", "founded": 2005, "base": "印度古尔冈", "alliance": "",
+      "hubs": [["DEL", "德里英迪拉·甘地"]],
+      "fleet": ["a320", "a321", "a359", "at72", "a20n", "a21n"],
+      "intro": "靛蓝航空 是一家印度的航空公司,总部位于古尔冈。靛蓝航空于2006年首航以来,一直运营以空中客车A320为主力的机队,提供全经济舱座位布局。截至2016年2月,靛蓝航空是印度运载乘客人数最高的航空公司,市场份额达到36.8%,在亚洲低成本航空公司中规模仅次于印尼狮航。靛蓝航空拥有40个航点,主要枢纽机场为德里英迪拉·甘地国际机场。\n",
+      "facts": ["机队规模约 425 架,通航约 128 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/IndiGo"
+    },
+    {
+      "id": "sg", "region": "亚洲", "subregion": "南亚", "country": "印度", "flagCarrier": false, "iata": "SG", "icao": "SEJ", "callsign": "SPICEJET", "founded": 1994, "base": "印度古尔冈", "alliance": "",
+      "hubs": [["DEL", "德里英迪拉·甘地"], ["HYD", "海得拉巴"]],
+      "fleet": ["b738", "b39e", "dh8d"],
+      "intro": "香料航空 是一家印度的低成本航空公司,总部位于古尔冈,目前是印度第四大航空公司。截止2015年11月,香料航空的市场份额达到了13.1%。截至2016年3月,香料航空拥有34个国内航点和7个国际航点,主要枢纽机场包括金奈国际机场、德里英迪拉·甘地国际机场、海得拉巴拉吉夫·甘地国际机场,机队主要由波音737和庞巴迪Dash 8组成。\n",
+      "facts": ["机队规模约 42 架,通航约 35 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/SpiceJet"
+    },
+    {
+      "id": "qp", "region": "亚洲", "subregion": "南亚", "country": "印度", "flagCarrier": false, "iata": "QP", "icao": "AKJ", "callsign": "AKASA AIR", "founded": 2021, "base": "印度孟买", "alliance": "",
+      "hubs": [["BLR", "班加罗尔坎佩戈达"], ["BOM", "孟买贾特拉帕蒂·希瓦吉"]],
+      "fleet": [],
+      "intro": "",
+      "facts": ["机队规模约 48 架,通航约 36 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Akasa_Air"
+    },
+    {
+      "id": "ix", "region": "亚洲", "subregion": "南亚", "country": "印度", "flagCarrier": false, "iata": "IX", "icao": "AXB", "callsign": "EXPRESS INDIA", "founded": 2005, "base": "印度高知", "alliance": "",
+      "hubs": [["BLR", "班加罗尔坎佩戈达"], ["DEL", "德里英迪拉·甘地"], ["BOM", "孟买贾特拉帕蒂·希瓦吉"]],
+      "fleet": ["b738", "a320", "a20n", "a21n"],
+      "intro": "印度快运航空,中文也称为印度航空快运、印航快运、印航快运航空、印度快线航空、印度航空快线及印航快线,是印度的低成本航空公司,总部设在印度喀拉拉邦科契,它为印度航空的子公司。\n",
+      "facts": ["机队规模约 112 架,通航约 62 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Air_India_Express"
+    },
+    {
+      "id": "pk", "region": "亚洲", "subregion": "南亚", "country": "巴基斯坦", "flagCarrier": true, "iata": "PK", "icao": "PIA", "callsign": "PAKISTAN", "founded": 1946, "base": "巴基斯坦卡拉奇", "alliance": "",
+      "hubs": [["KHI", "真纳国际机场"], ["ISB", "伊斯兰堡"], ["LHE", "拉合尔"]],
+      "fleet": ["b77w", "a320", "at42"],
+      "intro": "巴基斯坦国际航空 是巴基斯坦的国家航空公司和国有企业,前身是东方航空,成立于1955年。总部在卡拉奇真纳国际机场。它有航班飞往24个国内和亚洲、欧洲以及北美27个国家38个国际机场。枢纽有卡拉奇真纳国际机场和拉合尔阿拉马·伊克巴勒国际机场,第二枢纽为伊斯兰堡、贝娜齐尔·布托国际机场、白沙瓦国际机场、费萨拉巴德国际机场、奎达国际机场、锡亚尔科特国际机场和木尔坦国际机场。\n",
+      "facts": ["机队规模约 38 架,通航约 50 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Pakistan_International_Airlines"
+    },
+    {
+      "id": "pa", "region": "亚洲", "subregion": "南亚", "country": "巴基斯坦", "flagCarrier": false, "iata": "PA", "icao": "ABQ", "callsign": "AIRBLUE", "founded": 2003, "base": "巴基斯坦伊斯兰堡", "alliance": "",
+      "hubs": [["AUH", "阿布扎比国际机场"], ["DXB", "迪拜国际"], ["ISB", "伊斯兰堡"], ["JED", "吉达阿卜杜勒-阿齐兹国王"]],
+      "fleet": ["a320", "a321", "a20n", "a21n"],
+      "intro": "蓝色航空有限公司 是一间私营航空公司。总部位于巴基斯坦伊斯兰堡伊斯兰堡证券交易所大楼12楼。蓝色航空为巴基斯坦第二大的航空公司,占国内市场超过20%。巴基斯坦蓝色航空每日执行30班定期航班连接4个国内目的地和国际服务前往迪拜、阿布扎比、沙迦、 马喀斯特和曼彻斯特。在2006至07年度,共运载了140万乘客,穿梭国内目的地。枢纽机场是位于卡拉奇真纳国际机场。\n",
+      "facts": ["机队规模约 13 架,通航约 22 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Airblue"
+    },
+    {
+      "id": "bg", "region": "亚洲", "subregion": "南亚", "country": "孟加拉国", "flagCarrier": true, "iata": "BG", "icao": "BBC", "callsign": "BANGLADESH", "founded": 1972, "base": "孟加拉国达卡", "alliance": "",
+      "hubs": [["DAC", "达卡沙阿贾拉勒"], ["CGP", "吉大港"], ["ZYL", "欧西玛尼国际机场"]],
+      "fleet": ["b738", "b77w", "b788", "b789", "dh8d"],
+      "intro": "孟加拉航空,为孟加拉国的国家航空公司,也是孟加拉国规模最大的民用航空业者,总部位于达卡,主要的营运中心和转运站是达卡国际机场,客运和货运的服务并重,航点遍布亚洲、中东和欧洲。\n",
+      "facts": ["机队规模约 19 架,通航约 30 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Biman_Bangladesh_Airlines"
+    },
+    {
+      "id": "bs", "region": "亚洲", "subregion": "南亚", "country": "孟加拉国", "flagCarrier": false, "iata": "BS", "icao": "UBG", "callsign": "BANGLASTAR", "founded": 2010, "base": "孟加拉国达卡", "alliance": "",
+      "hubs": [["DAC", "达卡沙阿贾拉勒"]],
+      "fleet": ["b738", "a333", "at72"],
+      "intro": "孟加拉优速航空是一家私营的孟加拉航空公司。其总部设在达卡,枢纽机场为沙阿贾拉勒国际机场。\n",
+      "facts": ["机队规模约 16 架,通航约 20 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/US-Bangla_Airlines"
+    },
+    {
+      "id": "ul", "region": "亚洲", "subregion": "南亚", "country": "斯里兰卡", "flagCarrier": true, "iata": "UL", "icao": "ALK", "callsign": "SRILANKAN", "founded": 1979, "base": "斯里兰卡科伦坡", "alliance": "寰宇一家",
+      "hubs": [["CMB", "科伦坡班达拉奈克"]],
+      "fleet": ["a320", "a20n", "a21n", "a332", "a333", "a343"],
+      "intro": "斯里兰卡航空,旧称兰卡航空,是斯里兰卡的国家航空公司,经营来往中东、欧洲和亚洲的航线。该公司前身为成立于1947年的锡兰航空,后于1979年改制至今。\n",
+      "facts": ["机队规模约 23 架,通航约 35 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/SriLankan_Airlines"
+    },
+    {
+      "id": "ra", "region": "亚洲", "subregion": "南亚", "country": "尼泊尔", "flagCarrier": true, "iata": "RA", "icao": "RNA", "callsign": "ROYAL NEPAL", "founded": 1958, "base": "尼泊尔加德满都", "alliance": "",
+      "hubs": [["KTM", "加德满都特里布万"], ["BIR", "比拉德讷格尔机场"], ["KEP", "尼泊尔根杰机场"], ["PHH", "博克拉国际机场"]],
+      "fleet": ["a320", "a332"],
+      "intro": "尼泊尔航空,旧称皇家尼泊尔航空,是一家尼泊尔国营的航空公司,总部设于尼泊尔首都加德满都,营运国内及国际定期航班服务。皇家一词在2006年尼泊尔革命后被删除。\n",
+      "facts": ["机队规模约 6 架,通航约 36 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Nepal_Airlines"
+    },
+    {
+      "id": "u4", "region": "亚洲", "subregion": "南亚", "country": "尼泊尔", "flagCarrier": false, "iata": "U4", "icao": "BHA", "callsign": "BUDDHA AIR", "founded": 1996, "base": "尼泊尔加德满都", "alliance": "",
+      "hubs": [["KTM", "加德满都特里布万"], ["PHH", "博克拉国际机场"]],
+      "fleet": ["at42", "at72"],
+      "intro": "佛陀航空 是一家位于尼泊尔的航空公司,成立于1997年,经营尼泊尔的国内航线为主,也营运山脉观光航线,基地位于加德满都的加德满都国际机场。\n",
+      "facts": ["机队规模约 17 架,通航约 14 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Buddha_Air"
+    },
+    {
+      "id": "kb", "region": "亚洲", "subregion": "南亚", "country": "不丹", "flagCarrier": true, "iata": "KB", "icao": "DRK", "callsign": "ROYAL BHUTAN", "founded": 1981, "base": "不丹帕罗", "alliance": "",
+      "hubs": [["PBH", "帕罗机场"]],
+      "fleet": ["a319", "a20n", "at42"],
+      "intro": "不丹皇家航空 是不丹的国家航空公司,成立于1981年,1983年以多尼尔228飞机开始营运,经营国际定期客运和货运航班服务。1988年引入BAe-146型,2004年引入空中客车A319经营较远的航线。\n",
+      "facts": ["机队规模约 6 架,通航约 19 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Drukair"
+    },
+    {
+      "id": "q2", "region": "亚洲", "subregion": "南亚", "country": "马尔代夫", "flagCarrier": true, "iata": "Q2", "icao": "DQA", "callsign": "SKY SURFER", "founded": 2000, "base": "马尔代夫马累", "alliance": "",
+      "hubs": [["MLE", "马累韦拉纳"]],
+      "fleet": ["a320", "a332", "at42", "at72"],
+      "intro": "马尔代夫航空 是马尔代夫的国家航空公司,以韦拉纳国际机场为枢纽机场,营运马尔代夫国内岛际航线以及往亚洲的国际航线。马尔代夫航空为马尔代夫政府全资拥有的Island Aviation Services Limited的航空业务,总部设在马尔代夫首都马累。\n",
+      "facts": ["机队规模约 25 架,通航约 33 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Maldivian_(airline)"
+    },
+    {
+      "id": "kc", "region": "亚洲", "subregion": "中亚", "country": "哈萨克斯坦", "flagCarrier": true, "iata": "KC", "icao": "KZR", "callsign": "ASTANALINE", "founded": 2001, "base": "哈萨克斯坦阿拉木图", "alliance": "",
+      "hubs": [["ALA", "阿拉木图国际机场"], ["NQZ", "阿斯塔纳纳扎尔巴耶夫"]],
+      "fleet": ["b763", "a321", "a20n", "a21n"],
+      "intro": "阿斯塔纳航空 是哈萨克的国家航空公司,以首都阿斯塔纳作为公司基地,开办定期的国际、国内航班。它在哈萨克国内主要以阿拉木图国际机场和努尔苏丹·纳扎尔巴耶夫国际机场作为枢纽机场。阿斯塔纳航空也是哈国内一个职业公路自行车赛——阿斯塔纳队的主要赞助商。阿斯塔纳航空亦为2017年阿斯塔纳世界博览会的赞助商之一,在展期期间,该公司向所有乘坐其国际航班抵达首都阿斯塔纳的乘客提供一张免费的世博会门票。\n",
+      "facts": ["机队规模约 65 架,通航约 105 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Air_Astana"
+    },
+    {
+      "id": "dv", "region": "亚洲", "subregion": "中亚", "country": "哈萨克斯坦", "flagCarrier": false, "iata": "DV", "icao": "VSV", "callsign": "VLASTA", "founded": 1997, "base": "哈萨克斯坦奇姆肯特", "alliance": "",
+      "hubs": [["CIT", "奇姆肯特国际机场"]],
+      "fleet": ["b738", "b752"],
+      "intro": "斯卡特航空 是一家总部位于哈萨克斯坦南哈萨克斯坦州首府奇姆肯特的航空公司,于1997年成立,以奇姆肯特国际机场作为枢纽,提供来住欧亚大陆的客运服务。\n",
+      "facts": ["机队规模约 35 架,通航约 60 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/SCAT_Airlines"
+    },
+    {
+      "id": "hy", "region": "亚洲", "subregion": "中亚", "country": "乌兹别克斯坦", "flagCarrier": true, "iata": "HY", "icao": "UZB", "callsign": "UZBEK", "founded": 1992, "base": "乌兹别克斯坦塔什干", "alliance": "",
+      "hubs": [["TAS", "塔什干国际机场"]],
+      "fleet": ["b763", "b788", "a320", "a20n", "a359"],
+      "intro": "乌兹别克斯坦航空 是乌兹别克斯坦的国家航空公司。\n",
+      "facts": ["机队规模约 48 架,通航约 70 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Uzbekistan_Airways"
+    },
+    {
+      "id": "9s", "region": "亚洲", "subregion": "中亚", "country": "乌兹别克斯坦", "flagCarrier": false, "iata": "9S", "icao": "UZS", "callsign": "SAMARKAND", "founded": 2022, "base": "乌兹别克斯坦撒马尔罕", "alliance": "",
+      "hubs": [["SKD", "撒马尔罕国际机场"]],
+      "fleet": ["a321", "a333"],
+      "intro": "撒马尔罕航空,是一家总部位于乌兹别克撒马尔罕国际机场的航空公司,公司营运亚洲区内的定期和非定期航班。\n",
+      "facts": ["机队规模约 6 架,通航约 9 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Air_Samarkand"
+    },
+    {
+      "id": "lyn", "region": "亚洲", "subregion": "中亚", "country": "吉尔吉斯斯坦", "flagCarrier": true, "iata": "QH", "icao": "LYN", "callsign": "ALTYN AVIA", "founded": 2001, "base": "吉尔吉斯斯坦比什凯克", "alliance": "",
+      "hubs": [["FRU", "比什凯克玛纳斯"], ["OSS", "奥什机场"]],
+      "fleet": ["b753", "a320", "t134", "t154", "a24r"],
+      "intro": "吉尔吉斯斯坦航空,是一间位于中亚国家吉尔吉斯斯坦的航空公司,于2005年取代倒闭的国营吉尔吉斯斯坦航空成为国家航空公司,并于2018年停飞。其营运比什凯克与奥什对其他独联体城市的区域国际航线,除此之外也有营运中国航线以及些许的韩国的包机航线。\n",
+      "facts": ["机队规模约 1 架,通航约 3 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Air_Kyrgyzstan"
+    },
+    {
+      "id": "sz", "region": "亚洲", "subregion": "中亚", "country": "塔吉克斯坦", "flagCarrier": true, "iata": "SZ", "icao": "SMR", "callsign": "SOMON AIR", "founded": 2007, "base": "塔吉克斯坦杜尚别", "alliance": "",
+      "hubs": [["DYU", "杜尚别国际机场"]],
+      "fleet": ["b738", "b39e"],
+      "intro": "索蒙航空 是一家位于塔吉克斯坦的航空公司、为国际航空运输协会成员、总部位于杜尚别、经营为杜尚别国际机场。截至2018年5月、它在欧洲、亚洲、俄罗斯、中亚和中东地区飞航24个目的地与杜尚别、苦盏和库里亚布之间的航线。该公司也为塔吉克斯坦总统及塔吉克斯坦其他高级官员执行出访任务航班。\n",
+      "facts": ["机队规模约 6 架,通航约 27 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Somon_Air"
+    },
+    {
+      "id": "7j", "region": "亚洲", "subregion": "中亚", "country": "塔吉克斯坦", "flagCarrier": false, "iata": "7J", "icao": "TJK", "callsign": "TAJIKAIR", "founded": null, "base": "塔吉克斯坦杜尚别", "alliance": "",
+      "approx": ["founded"],
+      "hubs": [["DYU", "杜尚别国际机场"]],
+      "fleet": ["b752", "b763"],
+      "intro": "塔吉克航空 是塔吉克斯坦的国家航空公司,总部设在该国首都杜尚别,主要服务于塔吉克斯坦国内航线。\n",
+      "facts": ["机队规模约 4 架,通航约 5 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Tajik_Air"
+    },
+    {
+      "id": "t5", "region": "亚洲", "subregion": "中亚", "country": "土库曼斯坦", "flagCarrier": true, "iata": "T5", "icao": "TUA", "callsign": "TURKMENISTAN", "founded": 1992, "base": "土库曼斯坦阿什哈巴德", "alliance": "",
+      "hubs": [["ASB", "阿什哈巴德国际机场"]],
+      "fleet": ["b738", "b77w", "a332"],
+      "intro": "土库曼斯坦航空 是土库曼斯坦的国家航空公司。该航空公司的总部设在阿什哈巴德,并由土库曼斯坦国家民航部管理。\n",
+      "facts": ["机队规模约 25 架,通航约 19 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Turkmenistan_Airlines"
+    },
+    {
+      "id": "tk", "region": "亚洲", "subregion": "西亚", "country": "土耳其", "flagCarrier": true, "iata": "TK", "icao": "THY", "callsign": "TURKISH", "founded": 1933, "base": "土耳其伊斯坦布尔", "alliance": "星空联盟",
+      "hubs": [["ISL", "伊斯坦布尔机场"]],
+      "fleet": ["a310", "dc10", "b738", "b39e", "b77w", "b789", "a319", "a320", "a321", "a21n", "a332", "a333", "a359"],
+      "intro": "土耳其航空 是土耳其的国家航空公司,故中文一般简称土航。该航空公司现时是星空联盟的成员之一。它在全球飞航358个目的地,是全世界最多直飞航点的航空公司。自2012年以来服务131个国家的航线与业务,为全世界第一。而货运方面,它拥有4架货机,服务82个目的地。\n",
+      "facts": ["机队规模约 569 架,通航约 358 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Turkish_Airlines"
+    },
+    {
+      "id": "pc", "region": "亚洲", "subregion": "西亚", "country": "土耳其", "flagCarrier": false, "iata": "PC", "icao": "PGT", "callsign": "SUNTURK", "founded": 1991, "base": "土耳其伊斯坦布尔", "alliance": "",
+      "hubs": [["COV", "Çukurova International Airport"], ["ESB", "埃森博阿国际机场"], ["AYT", "安塔利亚机场"], ["BJV", "米拉斯-博德鲁姆机场"]],
+      "fleet": ["b738", "a320", "a20n", "a21n"],
+      "intro": "飞马航空 是一间位于土耳其的低成本航空公司,总部设于伊斯坦布尔彭迪克。\n",
+      "facts": ["机队规模约 131 架,通航约 161 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Pegasus_Airlines"
+    },
+    {
+      "id": "ek", "region": "亚洲", "subregion": "西亚", "country": "阿联酋", "flagCarrier": true, "iata": "EK", "icao": "UAE", "callsign": "EMIRATES", "founded": 1985, "base": "阿联酋迪拜", "alliance": "",
+      "hubs": [["DXB", "迪拜国际"]],
+      "fleet": ["b77w", "b788", "a359", "a388"],
+      "intro": "阿联酋航空 是阿拉伯联合酋长国的客运航空公司,于1985年成立,提供来往迪拜的民航服务。阿联酋航空为西亚地区最大的航空公司,每周营运超过3600个由迪拜国际机场出发的航班,截至2026年5月6日航线遍布六大洲的72个国家和137个城市。该公司还营运着世界上四个最长的直飞航线,从迪拜到洛杉矶、旧金山、达拉斯-沃斯堡和休斯敦。2016/17年度阿联酋航空运送旅客5610万人次。",
+      "facts": ["机队规模约 290 架,通航约 148 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Emirates_(airline)"
+    },
+    {
+      "id": "ey", "region": "亚洲", "subregion": "西亚", "country": "阿联酋", "flagCarrier": true, "iata": "EY", "icao": "ETD", "callsign": "ETIHAD", "founded": 2003, "base": "阿联酋阿布扎比", "alliance": "",
+      "hubs": [["AUH", "阿布扎比国际机场"]],
+      "fleet": ["b77w", "b789", "a320", "a321", "a20n", "a21n", "a388"],
+      "intro": "阿提哈德航空 是阿联酋的国家航空公司之一,总部设于阿布扎比,2003年11月开始营运。该公司有飞往遍布中东、欧洲、亚太、印度次大陆地区和北美96个航点的定期航班。阿提哈德航空是阿拉伯航空运输组织成员,主要营运基地在阿布扎比国际机场,旗下设阿提哈德假期和阿提哈德货运两个子品牌。\n2015年,阿提哈德航空运载1480万乘客,比2014年增长22.3％,收入达90.2亿美元,净利润1.03亿美元。",
+      "facts": ["机队规模约 110 架,通航约 120 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Etihad_Airways"
+    },
+    {
+      "id": "fz", "region": "亚洲", "subregion": "西亚", "country": "阿联酋", "flagCarrier": false, "iata": "FZ", "icao": "FDB", "callsign": "SKYDUBAI", "founded": 2008, "base": "阿联酋迪拜", "alliance": "",
+      "hubs": [["DXB", "迪拜国际"]],
+      "fleet": ["b738"],
+      "intro": "\n迪拜航空,商业名称flydubai,是一间总部位于阿联酋迪拜国际机场第二航厦的低成本航空公司。\n",
+      "facts": ["机队规模约 88 架,通航约 131 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Flydubai"
+    },
+    {
+      "id": "g9", "region": "亚洲", "subregion": "西亚", "country": "阿联酋", "flagCarrier": false, "iata": "G9", "icao": "ABY", "callsign": "ARABIA", "founded": 2003, "base": "阿联酋沙迦", "alliance": "",
+      "hubs": [["AUH", "阿布扎比国际机场"], ["RKT", "哈伊马角国际机场"], ["SHJ", "沙迦国际机场"]],
+      "fleet": ["a320", "a321", "a20n", "a21n"],
+      "intro": "阿拉伯航空,或译阿拉比亚航空,是一家总部设在阿联酋沙迦的廉价航空公司,是阿拉伯航空运输组织的成员。该公司以沙迦国际机场和穆罕默德五世国际机场为枢纽,经营中东、北非、印度次大陆、中亚和欧洲等地共计51多个目的地的航线。\n",
+      "facts": ["机队规模约 85 架,通航约 81 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Air_Arabia"
+    },
+    {
+      "id": "qr", "region": "亚洲", "subregion": "西亚", "country": "卡塔尔", "flagCarrier": true, "iata": "QR", "icao": "QTR", "callsign": "QATARI", "founded": 1993, "base": "卡塔尔多哈", "alliance": "寰宇一家",
+      "hubs": [["DOH", "多哈哈马德国际"]],
+      "fleet": ["b77w", "b788", "b789", "a320", "a21n", "a359", "a388"],
+      "intro": "卡塔尔航空公司 是卡塔尔的国家航空公司,成立于1993年。该公司是寰宇一家及阿拉伯航空运输组织成员之一。它以哈马德国际机场为主要基地,并以枢纽航线网络模式运作,至今已开通了全球150多个国际城市的航线,亦为其中一间于六大洲均有航点的航空公司。\n",
+      "facts": ["机队规模约 218 架,通航约 198 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Qatar_Airways"
+    },
+    {
+      "id": "sv", "region": "亚洲", "subregion": "西亚", "country": "沙特阿拉伯", "flagCarrier": true, "iata": "SV", "icao": "SVA", "callsign": "SAUDIA", "founded": 1945, "base": "沙特阿拉伯吉达", "alliance": "天合联盟",
+      "hubs": [["JED", "吉达阿卜杜勒-阿齐兹国王"], ["MED", "穆罕默德·本·阿卜杜勒-阿齐兹亲王国际机场"], ["DMM", "法赫德国王国际机场"], ["RUH", "利雅得哈立德国王"]],
+      "fleet": ["b748", "b77w", "b789", "a320", "a321", "a21n", "a333", "e170"],
+      "intro": "沙特阿拉伯航空,是沙特阿拉伯的国家航空公司,总部设于吉达,在利雅得设有分部。\n",
+      "facts": ["机队规模约 157 架,通航约 148 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Saudia"
+    },
+    {
+      "id": "xy", "region": "亚洲", "subregion": "西亚", "country": "沙特阿拉伯", "flagCarrier": false, "iata": "XY", "icao": "KNE", "callsign": "FLYNAS", "founded": 2007, "base": "沙特阿拉伯利雅得", "alliance": "",
+      "hubs": [["AHB", "艾卜哈地区机场"], ["DMM", "法赫德国王国际机场"], ["JED", "吉达阿卜杜勒-阿齐兹国王"], ["MED", "穆罕默德·本·阿卜杜勒-阿齐兹亲王国际机场"]],
+      "fleet": ["b744", "b763", "a319", "a320", "a20n", "a332", "a333"],
+      "intro": "纳斯航空 是一家沙特阿拉伯的低成本航空公司,总部位于沙特阿拉伯利雅得,成立于2007年,2013年11月将航空公司英文名称Nas Air更名为Flynas,为沙特阿拉伯第一家低成本航空公司,主要经营国内航线、中东、亚太和欧洲等定期国际航线,主要枢纽机场为哈立德国王国际机场、阿卜杜拉·阿齐兹国王国际机场。\n",
+      "facts": ["机队规模约 65 架,通航约 88 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Flynas"
+    },
+    {
+      "id": "rx", "region": "亚洲", "subregion": "西亚", "country": "沙特阿拉伯", "flagCarrier": false, "iata": "RX", "icao": "RXI", "callsign": "RIYADH", "founded": 2023, "base": "沙特阿拉伯利雅得", "alliance": "",
+      "hubs": [["RUH", "利雅得哈立德国王"], ["ELQ", "卡西姆地区机场"]],
+      "fleet": ["b789", "a21n"],
+      "intro": "利雅得航空 是沙特阿拉伯的第二间国家航空公司,总部设在该国首都利雅得。该航司计划以哈立德国王国际机场为运营基地。该航司计划超越其沙特阿拉伯航空,成为中东营收第一的航司。该航司以世界市场为主,计划营运涵盖中东、非洲、亚洲、欧洲、南美洲和北美洲的一百个国内外航点。当前该公司已确定其机队将由A321-neo、A35K、B789及B78X组成。\n",
+      "facts": ["机队规模约 12 架,通航约 16 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Riyadh_Air"
+    },
+    {
+      "id": "wy", "region": "亚洲", "subregion": "西亚", "country": "阿曼", "flagCarrier": true, "iata": "WY", "icao": "OMA", "callsign": "OMAN AIR", "founded": 1949, "base": "阿曼马斯喀特", "alliance": "寰宇一家",
+      "hubs": [["MCT", "马斯喀特国际机场"]],
+      "fleet": ["b39e", "b789"],
+      "intro": "阿曼航空,是阿曼苏丹国的国家航空公司、阿拉伯航空运输组织成员,总部设在阿曼首都马斯喀特。阿曼航空以马斯喀特国际机场为枢纽机场,经营阿曼国内航线以及中东、南亚、欧洲等地的国际航线。\n",
+      "facts": ["机队规模约 33 架,通航约 43 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Oman_Air"
+    },
+    {
+      "id": "ov", "region": "亚洲", "subregion": "西亚", "country": "阿曼", "flagCarrier": false, "iata": "OV", "icao": "OMS", "callsign": "MAZOON", "founded": 2016, "base": "阿曼马斯喀特", "alliance": "",
+      "hubs": [["MCT", "马斯喀特国际机场"]],
+      "fleet": ["a321", "a20n", "a21n"],
+      "intro": "",
+      "facts": ["机队规模约 16 架,通航约 41 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/SalamAir"
+    },
+    {
+      "id": "ku", "region": "亚洲", "subregion": "西亚", "country": "科威特", "flagCarrier": true, "iata": "KU", "icao": "KAC", "callsign": "KUWAITI", "founded": 1953, "base": "科威特科威特城", "alliance": "",
+      "hubs": [["KWI", "科威特国际机场"]],
+      "fleet": ["b77w", "a320", "a20n", "a21n", "a332"],
+      "intro": "科威特航空,是科威特的国家航空公司,总部设在科威特城,以科威特国际机场为枢纽,经营中东、印度次大陆、欧洲、东南亚和美洲等地的航线。科威特航空是阿拉伯航空运输组织的成员。\n",
+      "facts": ["机队规模约 36 架,通航约 52 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Kuwait_Airways"
+    },
+    {
+      "id": "j9", "region": "亚洲", "subregion": "西亚", "country": "科威特", "flagCarrier": false, "iata": "J9", "icao": "JZR", "callsign": "JAZEERA", "founded": 2004, "base": "科威特科威特城", "alliance": "",
+      "hubs": [["KWI", "科威特国际机场"]],
+      "fleet": ["a320", "a20n"],
+      "intro": "半岛航空,是一家总部设在科威特的廉价航空公司。其枢纽机场为科威特国际机场和迪拜国际机场,通航目的地分布在中东、欧洲和南亚等地。\n",
+      "facts": ["机队规模约 22 架,通航约 57 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Jazeera_Airways"
+    },
+    {
+      "id": "gf", "region": "亚洲", "subregion": "西亚", "country": "巴林", "flagCarrier": true, "iata": "GF", "icao": "GFA", "callsign": "GULF AIR", "founded": 1974, "base": "巴林穆哈拉格", "alliance": "",
+      "hubs": [["BAH", "巴林国际机场"]],
+      "fleet": ["b789", "a320", "a321", "a20n", "a21n"],
+      "intro": "海湾航空 是属于中东国家巴林的国家航空公司,总部设于巴林首都麦纳玛,主要枢纽机场是巴林国际机场。\n",
+      "facts": ["机队规模约 46 架,通航约 65 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Gulf_Air"
+    },
+    {
+      "id": "ly", "region": "亚洲", "subregion": "西亚", "country": "以色列", "flagCarrier": true, "iata": "LY", "icao": "ELY", "callsign": "ELAL", "founded": 1948, "base": "以色列特拉维夫", "alliance": "",
+      "hubs": [["TLV", "特拉维夫本-古里安"]],
+      "fleet": ["b738", "b39e", "b788", "b789"],
+      "intro": "以色列航空,中文简称以航,是以色列的国家航空公司,总部设在特拉维夫的本-古里安机场,并飞往欧洲、中东、美洲、非洲和东南亚的航班。\n",
+      "facts": ["机队规模约 47 架,通航约 49 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/El_Al"
+    },
+    {
+      "id": "iz", "region": "亚洲", "subregion": "西亚", "country": "以色列", "flagCarrier": false, "iata": "IZ", "icao": "AIZ", "callsign": "ARKIA", "founded": 1949, "base": "以色列特拉维夫", "alliance": "",
+      "hubs": [["ETM", "拉蒙机场"]],
+      "fleet": ["a320"],
+      "intro": "阿基亚以色列航空 简称“阿基亚”,是以色列的一家航空公司,总部设在特拉维夫士德多夫机场。该公司是以色列第二大航空公司,主营国际及国内航线,以及以色列前往西欧和地中海地区的包机。该公司的主要基地是本古里安机场,枢纽位于拉蒙机场。\n",
+      "facts": ["机队规模约 7 架,通航约 32 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Arkia"
+    },
+    {
+      "id": "rj", "region": "亚洲", "subregion": "西亚", "country": "约旦", "flagCarrier": true, "iata": "RJ", "icao": "RJA", "callsign": "JORDANIAN", "founded": 1963, "base": "约旦安曼", "alliance": "寰宇一家",
+      "hubs": [["AMM", "安曼阿丽亚王后"]],
+      "fleet": ["b788", "b789", "a320", "a321", "a20n", "a21n", "e175"],
+      "intro": "皇家约旦航空 是约旦的国家航空公司,总部设在该国首都安曼。其主要基地位于安曼的阿丽亚王后国际机场,国际航线覆盖了四大洲。\n",
+      "facts": ["机队规模约 40 架,通航约 51 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Royal_Jordanian"
+    },
+    {
+      "id": "me", "region": "亚洲", "subregion": "西亚", "country": "黎巴嫩", "flagCarrier": true, "iata": "ME", "icao": "MEA", "callsign": "CEDAR JET", "founded": 1945, "base": "黎巴嫩贝鲁特", "alliance": "天合联盟",
+      "hubs": [["BEY", "贝鲁特拉菲克·哈里里"]],
+      "fleet": ["a320", "a21n", "a332"],
+      "intro": "中东航空 是黎巴嫩的国家航空公司,总部设在贝鲁特,并以贝鲁特-拉菲克·哈里里国际机场作为枢纽。\n",
+      "facts": ["机队规模约 24 架,通航约 33 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Middle_East_Airlines"
+    },
+    {
+      "id": "ir", "region": "亚洲", "subregion": "西亚", "country": "伊朗", "flagCarrier": true, "iata": "IR", "icao": "IRA", "callsign": "IRANAIR", "founded": 1944, "base": "伊朗德黑兰", "alliance": "",
+      "hubs": [["IKA", "德黑兰伊玛目霍梅尼"], ["THR", "德黑兰梅赫拉巴德"]],
+      "fleet": ["a306", "a310", "a319", "a320", "a321", "a332", "at72", "f100"],
+      "intro": "伊朗航空 是伊朗的国营航空公司及第一大航空公司。在2016年伊朗成功被解除制裁后,已经积极订购西方国家生产的新世代客机以取代目前已经非常老旧的机队。但是2020年时,随着伊朗宣布终止伊核协议,伊朗航空宣布所有新飞机订单取消。\n",
+      "facts": ["机队规模约 32 架,通航约 62 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Iran_Air"
+    },
+    {
+      "id": "w5", "region": "亚洲", "subregion": "西亚", "country": "伊朗", "flagCarrier": false, "iata": "W5", "icao": "IRM", "callsign": "MAHAN AIR", "founded": 1991, "base": "伊朗德黑兰", "alliance": "",
+      "hubs": [["THR", "德黑兰梅赫拉巴德"], ["IKA", "德黑兰伊玛目霍梅尼"]],
+      "fleet": ["b744", "a306", "a310", "a343", "a346"],
+      "intro": "伊朗马汉航空 是一家位于伊朗的航空公司,主要提供伊朗国内线以及欧洲地区的航班。其总部位于德黑兰的伊玛目霍梅尼国际机场。\n",
+      "facts": ["机队规模约 41 架,通航约 48 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Mahan_Air"
+    },
+    {
+      "id": "a9", "region": "亚洲", "subregion": "西亚", "country": "格鲁吉亚", "flagCarrier": true, "iata": "A9", "icao": "TGZ", "callsign": "TAMAZI", "founded": 1993, "base": "格鲁吉亚第比利斯", "alliance": "",
+      "hubs": [["TBS", "第比利斯国际机场"]],
+      "fleet": ["b738", "b39e"],
+      "intro": "格鲁吉亚航空 是西亚北部国家格鲁吉亚的国家航空公司,总部设在第比利斯。该航空公司成立于1994年,原名为泽娜航空(Airzena),1999年改名,主要经营欧洲、中东、中亚等定期国际航线。\n",
+      "facts": ["机队规模约 10 架,通航约 16 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Georgian_Airways"
+    },
+    {
+      "id": "j2", "region": "亚洲", "subregion": "西亚", "country": "阿塞拜疆", "flagCarrier": true, "iata": "J2", "icao": "AHY", "callsign": "AZAL", "founded": 1992, "base": "阿塞拜疆巴库", "alliance": "",
+      "hubs": [["GYD", "巴库盖达尔·阿利耶夫"]],
+      "fleet": ["b752", "b763", "b788", "a319", "a320", "a20n", "a21n", "a346", "e190"],
+      "intro": "阿塞拜疆航空 是西亚北部国家阿塞拜疆的国家航空公司,总部设在巴库。\n",
+      "facts": ["机队规模约 49 架,通航约 57 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Azerbaijan_Airlines"
+    },
+    {
+      "id": "ia", "region": "亚洲", "subregion": "西亚", "country": "伊拉克", "flagCarrier": true, "iata": "IA", "icao": "IAW", "callsign": "IRAQI", "founded": 1945, "base": "伊拉克巴格达", "alliance": "",
+      "hubs": [["BSR", "巴士拉国际机场"], ["EBL", "埃尔比勒国际机场"]],
+      "fleet": ["b738", "b788", "a223", "a320", "a321", "a332"],
+      "intro": "伊拉克航空,是伊拉克的国家航空公司,也是中东地区历史最悠久的一家航空公司,总部设在伊拉克首都巴格达。其枢纽机场为巴格达国际机场。伊拉克航空是阿拉伯航空运输组织的成员。\n",
+      "facts": ["机队规模约 40 架,通航约 50 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Iraqi_Airways"
+    },
+    {
+      "id": "lh", "region": "欧洲", "country": "德国", "flagCarrier": true, "iata": "LH", "icao": "DLH", "callsign": "LUFTHANSA", "founded": 1953, "base": "德国科隆", "alliance": "星空联盟",
+      "hubs": [["FRA", "法兰克福机场"], ["MUC", "慕尼黑机场"]],
+      "fleet": ["b744", "b748", "b789", "a319", "a320", "a321", "a20n", "a21n", "a333", "a343", "a359", "a388"],
+      "intro": "德国汉莎航空,简称汉莎或德航,是德国的国家航空公司,也是星空联盟的创始成员之一。按照载客量和机队规模计算,为欧洲最大的航空公司;而按照乘客载运量计算,则为世界第四大航空公司。此外,汉莎航空也与英国航空为目前欧洲仅有两间仍有运营空中客车A380客机的航空公司。其德语原名“Lufthansa” 中的Luft意思是“空中”,而名称中的Hansa代表着源自13至15世纪北德地区强大的商业联盟汉萨同盟。\n",
+      "facts": ["机队规模约 274 架,通航约 229 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Lufthansa"
+    },
+    {
+      "id": "kl", "region": "欧洲", "country": "荷兰", "flagCarrier": true, "iata": "KL", "icao": "KLM", "callsign": "KLM", "founded": 1919, "base": "荷兰阿姆斯特丹", "alliance": "天合联盟",
+      "hubs": [["AMS", "阿姆斯特丹史基浦机场"]],
+      "fleet": ["b39e", "b77w", "e190", "b738", "b789", "a21n", "a332", "a333", "a359"],
+      "intro": "荷兰皇家航空,亦称KLM荷兰皇家航空 、荷兰航空,简称荷航,是荷兰的国家航空公司,于1919年创立,今为法荷航集团 的子公司及天合联盟成员。\n",
+      "facts": ["机队规模约 126 架,通航约 171 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/KLM"
+    },
+    {
+      "id": "ib", "region": "欧洲", "country": "西班牙", "flagCarrier": true, "iata": "IB", "icao": "IBE", "callsign": "IBERIA", "founded": 1927, "base": "西班牙马德里", "alliance": "寰宇一家",
+      "hubs": [["MAD", "马德里－巴拉哈斯机场"]],
+      "fleet": ["a319", "a320", "a321", "a20n", "a332", "a333", "a359"],
+      "intro": "西班牙伊比利亚航空有限公司,通称西班牙国家航空、西班牙航空或伊比利亚航空(Iberia),是西班牙的国家航空公司。该航空公司为寰宇一家成员之一,目前与英国航空同属国际航空集团旗下。它拥有一个庞大的国际服务网络,以马德里-巴拉哈斯机场为营运基地。\n",
+      "facts": ["机队规模约 92 架,通航约 130 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Iberia_(airline)"
+    },
+    {
+      "id": "az", "region": "欧洲", "country": "意大利", "flagCarrier": true, "iata": "AZ", "icao": "ITY", "callsign": "ITARROW", "founded": 2020, "base": "意大利罗马", "alliance": "星空联盟",
+      "hubs": [["FCO", "罗马—菲乌米奇诺机场"]],
+      "fleet": ["a221", "a223", "a319", "a320", "a20n", "a332", "a359"],
+      "intro": "ITA航空,法定名称为意大利航空运输公司,是意大利的一间公私合营航空公司,于2021年10月15日起开始营运。 公司由意大利政府辖下的经济财政部及德国汉莎航空合营。该航空公司计划接管原意大利国家航空公司意大利航空的大部分资产。\n",
+      "facts": ["机队规模约 110 架,通航约 74 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/ITA_Airways"
+    },
+    {
+      "id": "lx", "region": "欧洲", "country": "瑞士", "flagCarrier": true, "iata": "LX", "icao": "SWR", "callsign": "SWISS", "founded": 2002, "base": "瑞士巴塞尔", "alliance": "星空联盟",
+      "hubs": [["ZRH", "苏黎世机场"], ["GVA", "日内瓦国际机场"]],
+      "fleet": ["b77w", "a221", "a223", "a320", "a321", "a20n", "a21n", "a333", "a343", "a359"],
+      "intro": "瑞士国际航空,简称瑞航(SWISS)。是瑞士的国家航空公司,总部设于巴塞尔,枢纽机场为苏黎世机场。瑞士国际航空是汉莎航空集团的子公司,并且为星空联盟的成员。\n",
+      "facts": ["机队规模约 83 架,通航约 120 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Swiss_International_Air_Lines"
+    },
+    {
+      "id": "os", "region": "欧洲", "country": "奥地利", "flagCarrier": true, "iata": "OS", "icao": "AUA", "callsign": "AUSTRIAN", "founded": 1923, "base": "奥地利维也纳", "alliance": "星空联盟",
+      "hubs": [["VIE", "维也纳国际机场"]],
+      "fleet": ["b789", "a320", "a321", "a20n", "e190"],
+      "intro": "奥地利航空 是奥地利的国家航空公司,为汉莎航空集团的子公司,亦是星空联盟的成员。总部设于奥地利施韦夏特,枢纽机场为维也纳国际机场。奥地利航空旗下拥有蒂罗林航空(奥地利飞箭航空)及维也纳航空。2019年,奥地利航空的总载客量约1,470万人次。\n",
+      "facts": ["机队规模约 65 架,通航约 121 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Austrian_Airlines"
+    },
+    {
+      "id": "sn", "region": "欧洲", "country": "比利时", "flagCarrier": true, "iata": "SN", "icao": "BEL", "callsign": "BEE-LINE", "founded": 2006, "base": "比利时布鲁塞尔", "alliance": "星空联盟",
+      "hubs": [["BRU", "布鲁塞尔机场"]],
+      "fleet": ["a319", "a320", "a20n", "a332", "a333", "a343", "dh8d"],
+      "intro": "布鲁塞尔航空 是比利时的国家航空公司,总部及枢纽机场设于布鲁塞尔机场,营运航班往欧洲、北美洲和非洲超过100个目的地。同时亦提供包机服务、飞机维修、机组人员训练等服务。布鲁塞尔航空是汉莎航空集团的子公司,并且为星空联盟的成员。\n",
+      "facts": ["机队规模约 48 架,通航约 93 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Brussels_Airlines"
+    },
+    {
+      "id": "ay", "region": "欧洲", "country": "芬兰", "flagCarrier": true, "iata": "AY", "icao": "FIN", "callsign": "FINNAIR", "founded": 1923, "base": "芬兰万塔", "alliance": "寰宇一家",
+      "hubs": [["HEL", "赫尔辛基-万塔机场"]],
+      "fleet": ["a319", "a320", "a321", "a333", "a359", "e190", "at72"],
+      "intro": "芬兰航空,中文简称芬航,是芬兰的国家航空公司。该公司的总部设在该国首都赫尔辛基,并以赫尔辛基-万塔机场作为枢纽。它和其子公司－北欧区域航空支配着芬兰国内和国际航空运输市场,航线网络覆盖一百多个欧洲、二十个亚洲和七个北美城市,芬航也是寰宇一家的成员之一。芬兰航空的主要股东为芬兰政府,占有55.8%股份。截至2017年,芬兰航空共有员工5,918人。\n",
+      "facts": ["机队规模约 77 架,通航约 104 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Finnair"
+    },
+    {
+      "id": "sk", "region": "欧洲", "country": "瑞典", "flagCarrier": true, "iata": "SK", "icao": "SAS", "callsign": "SCANDINAVIAN", "founded": 1946, "base": "瑞典斯德哥尔摩", "alliance": "天合联盟",
+      "hubs": [["CPH", "哥本哈根凯斯楚普机场"], ["OSL", "奥斯陆加勒穆恩机场"], ["ARN", "斯德哥尔摩阿兰达机场"]],
+      "fleet": ["a319", "a320", "a20n", "a333", "a359", "at72"],
+      "intro": "斯堪地纳维亚航空,俗称北欧航空,是斯堪的纳维亚地区丹麦、挪威及瑞典三国的国家航空公司,由SAS集团持有,总部设于瑞典斯德哥尔摩省索尔纳市。北欧航空原是星空联盟的创始成员。其枢纽机场包括哥本哈根机场、奥斯陆国际机场和斯德哥尔摩-阿兰达机场。\n",
+      "facts": ["机队规模约 139 架,通航约 156 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Scandinavian_Airlines"
+    },
+    {
+      "id": "lo", "region": "欧洲", "country": "波兰", "flagCarrier": true, "iata": "LO", "icao": "LOT", "callsign": "LOT", "founded": 1928, "base": "波兰华沙", "alliance": "星空联盟",
+      "hubs": [["WAW", "华沙肖邦机场"], ["KRK", "克拉科夫-巴利采机场"]],
+      "fleet": ["b738", "b763", "b788", "b789", "a221", "a223", "a343", "e145", "e170", "e175", "e190", "at42", "at72", "dh8d", "dc10", "t134", "t154"],
+      "intro": "LOT波兰航空 是波兰的国家航空公司,故中文一般简称波航。该航空公司的总部设在华沙,并以华沙萧邦机场为枢纽。\n",
+      "facts": ["机队规模约 96 架,通航约 102 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/LOT_Polish_Airlines"
+    },
+    {
+      "id": "tp", "region": "欧洲", "country": "葡萄牙", "flagCarrier": true, "iata": "TP", "icao": "TAP", "callsign": "AIR PORTUGAL", "founded": 1945, "base": "葡萄牙里斯本", "alliance": "星空联盟",
+      "hubs": [["LIS", "里斯本机场"], ["OPO", "费尔南多·萨·卡内罗机场"]],
+      "fleet": ["b722", "a310", "a319", "a320", "a321", "a20n", "a21n", "a332", "a333", "a343"],
+      "intro": "葡萄牙航空股份有限公司,国际通称TAP葡萄牙航空,中文简称葡航,是葡萄牙的国家航空公司,以里斯本机场为枢纽及公司总部。TAP葡萄牙航空亦是星空联盟的成员,主要业务是经营葡萄牙国内、欧洲、非洲、美洲、巴西的航线。\n",
+      "facts": ["机队规模约 94 架,通航约 87 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/TAP_Air_Portugal"
+    },
+    {
+      "id": "a3", "region": "欧洲", "country": "希腊", "flagCarrier": true, "iata": "A3", "icao": "AEE", "callsign": "AEGEAN", "founded": 1995, "base": "希腊雅典", "alliance": "星空联盟",
+      "hubs": [["ATH", "雅典埃莱夫塞里奥斯·韦尼泽洛斯国际机场"], ["SKG", "塞萨洛尼基马其顿国际机场"], ["CHQ", "哈尼亚扬尼斯·达斯卡洛伊安尼斯国际机场"], ["HER", "伊拉克利翁尼科斯·卡赞察基斯国际机场"]],
+      "fleet": ["a320", "a321", "a20n", "a21n"],
+      "intro": "爱琴海航空 是希腊的国家航空公司及最大的航空公司(按乘客量计算),提供定期及包机服务由雅典和塞萨洛尼基往其他主要的希腊城市和一些欧洲主要城市及国际的航线。航空公司枢纽机场为雅典国际机场、塞萨洛尼基马其顿国际机场、拉纳卡国际机场和伊拉克利翁尼科斯·卡赞察基斯国际机场。\n",
+      "facts": ["机队规模约 72 架,通航约 118 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Aegean_Airlines"
+    },
+    {
+      "id": "u2", "region": "欧洲", "country": "英国", "flagCarrier": false, "iata": "U2", "icao": "EZY", "callsign": "EASY", "founded": 1995, "base": "英国卢顿", "alliance": "",
+      "hubs": [["ALC", "阿利坎特-埃尔切机场"], ["AMS", "阿姆斯特丹史基浦机场"], ["BCN", "巴塞罗那机场"], ["EAP", "巴塞尔－米卢斯－弗赖堡欧洲机场"]],
+      "fleet": ["a319", "a320", "a20n", "a21n"],
+      "intro": "易捷航空 是一间英国的航空公司,总部位于英国伦敦卢顿机场,营运超过600条的国内、国际航线航线,航点遍布32个国家,载客数首屈一指,是英国最大的航空公司,欧洲第二大低成本航空公司,仅次于瑞安航空。\n",
+      "facts": ["机队规模约 356 架,通航约 163 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/EasyJet"
+    },
+    {
+      "id": "fr", "region": "欧洲", "country": "爱尔兰", "flagCarrier": false, "iata": "FR", "icao": "RYR", "callsign": "RYANAIR", "founded": 1984, "base": "爱尔兰都柏林", "alliance": "",
+      "hubs": [["AGA", "阿加迪尔机场"], ["ALC", "阿利坎特-埃尔切机场"], ["ATH", "雅典埃莱夫塞里奥斯·韦尼泽洛斯国际机场"], ["BCN", "巴塞罗那机场"]],
+      "fleet": ["b738", "a320", "at42"],
+      "intro": "瑞安航空公司 是一家总部设在爱尔兰的航空公司。它是欧洲最大的廉价航空公司,拥有830条航线,遍布欧洲17个国家的165个目的地。\n",
+      "facts": ["机队规模约 651 架,通航约 235 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Ryanair"
+    },
+    {
+      "id": "w6", "region": "欧洲", "country": "匈牙利", "flagCarrier": false, "iata": "W6", "icao": "WZZ", "callsign": "WIZZ AIR", "founded": 2003, "base": "匈牙利布达佩斯", "alliance": "",
+      "hubs": [["BEG", "贝尔格莱德尼古拉·特斯拉机场"], ["GHV", "布拉索夫-金巴夫国际机场"], ["BTS", "布拉迪斯拉发机场"], ["BBU", "布加勒斯特伯尼亚萨－奥雷尔·弗拉伊库国际机场"]],
+      "fleet": ["a320", "a321", "a21n"],
+      "intro": "维兹航空 是匈牙利的低成本航空公司,总部设在该国首都布达佩斯,于2003年成立,提供横跨欧洲、埃及、以色列、土耳其、马尔代夫和阿拉伯联合酋长国等200个航点的航空服务。\n",
+      "facts": ["机队规模约 118 架,通航约 194 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Wizz_Air"
+    },
+    {
+      "id": "dy", "region": "欧洲", "country": "挪威", "flagCarrier": false, "iata": "DY", "icao": "NOZ", "callsign": "NORDIC", "founded": 1993, "base": "挪威贝鲁姆", "alliance": "",
+      "hubs": [["ALC", "阿利坎特-埃尔切机场"], ["BCN", "巴塞罗那机场"], ["BGO", "卑尔根机场"], ["CPH", "哥本哈根凯斯楚普机场"]],
+      "fleet": ["b738"],
+      "intro": "挪威穿梭航空,常见的非正式中文名称为挪威航空及挪威航空快线,中文简称挪航,常见的官方中文名称为挪威人空梭及挪威人航空,是挪威的低成本航空公司。挪威穿梭航空在北欧各国国内提供密集的航班及飞往欧洲、北非、亚洲城市的国际航班。挪威穿梭航空的行政基地位于奥斯陆国际机场,技术基地位于斯塔万格机场。\n",
+      "facts": ["机队规模约 94 架,通航约 105 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Norwegian_Air_Shuttle"
+    },
+    {
+      "id": "ju", "region": "欧洲", "country": "塞尔维亚", "flagCarrier": true, "iata": "JU", "icao": "ASL", "callsign": "AIR SERBIA", "founded": 1927, "base": "塞尔维亚贝尔格莱德", "alliance": "",
+      "hubs": [["BEG", "贝尔格莱德尼古拉·特斯拉机场"]],
+      "fleet": ["a319", "a320", "a332", "at72"],
+      "intro": "塞尔维亚航空 是塞尔维亚的国家航空公司,总部设在该国首都贝尔格莱德,并以贝尔格莱德尼古拉·特斯拉机场作为枢纽。塞尔维亚航空前身为南斯拉夫航空,于2013年进行重组,并于2013年10月26日正式重组为塞尔维亚航空。\n",
+      "facts": ["机队规模约 32 架,通航约 103 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Air_Serbia"
+    },
+    {
+      "id": "fi", "region": "欧洲", "country": "冰岛", "flagCarrier": true, "iata": "FI", "icao": "ICE", "callsign": "ICEAIR", "founded": 1937, "base": "冰岛凯夫拉维克", "alliance": "",
+      "hubs": [["KEF", "凯夫拉维克国际机场"], ["RKV", "雷克雅未克机场"]],
+      "fleet": ["b752", "b753", "b763", "a320", "a321", "a20n", "a21n", "dh8d"],
+      "intro": "冰岛航空(Icelandair),中文简称冰航,是冰岛的国家航空公司,总部设在雷克雅维克。该航空公司现时是冰岛航空集团之控股企业,并开通50多条航线飞往欧洲和北美洲各地。\n",
+      "facts": ["机队规模约 47 架,通航约 60 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Icelandair"
+    },
+    {
+      "id": "vy", "region": "欧洲", "country": "西班牙", "flagCarrier": false, "iata": "VY", "icao": "VLG", "callsign": "VUELING", "founded": 2004, "base": "西班牙巴塞罗那", "alliance": "",
+      "hubs": [["ALC", "阿利坎特-埃尔切机场"], ["AMS", "阿姆斯特丹史基浦机场"], ["BCN", "巴塞罗那机场"], ["BIO", "毕尔巴鄂机场"]],
+      "fleet": ["a319", "a320", "a321", "a20n", "a21n"],
+      "intro": "伏林航空 是一家位于西班牙巴塞罗那的航空公司,成立于2004年,现以廉价机票受到许多欧洲人的欢迎,有许多到欧洲重要城市的航线,也包括了西地中海区域。现时航点包括巴塞罗那、里斯本、米兰、巴黎、罗马等。\n",
+      "facts": ["机队规模约 136 架,通航约 99 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Vueling"
+    },
+    {
+      "id": "vs", "region": "欧洲", "country": "英国", "flagCarrier": false, "iata": "VS", "icao": "VIR", "callsign": "VIRGIN", "founded": 1984, "base": "英国克劳利", "alliance": "天合联盟",
+      "hubs": [["LAP", "希思罗机场"], ["MAN", "曼彻斯特机场"]],
+      "fleet": ["b789", "a333"],
+      "intro": "维珍航空 于1984年成立,是英国一家航空公司,提供来往英国的洲际长途航空服务。达美航空和维珍集团分别拥有49%及51%股权。\n",
+      "facts": ["机队规模约 43 架,通航约 29 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Virgin_Atlantic"
+    },
+    {
+      "id": "bt", "region": "欧洲", "country": "拉脱维亚", "flagCarrier": true, "iata": "BT", "icao": "BTI", "callsign": "AIR BALTIC", "founded": 1995, "base": "拉脱维亚里加", "alliance": "",
+      "hubs": [["RIX", "里加国际机场"], ["TLL", "塔林机场"], ["VNO", "维尔纽斯国际机场"]],
+      "fleet": ["a223"],
+      "intro": "波罗的海航空(airBaltic)是拉脱维亚的低成本航空公司,亦是拉脱维亚的国家航空公司,总部设在拉脱维亚首都里加。该公司主要由拉脱维亚政府持有88.37%的股份。波罗的海航空兼具传统航空公司和廉价航空公司的属性,该公司旗下air-baltic\n-vip支持订票机制,其枢纽机场为里加国际机场和维尔纽斯国际机场。",
+      "facts": ["机队规模约 55 架,通航约 70 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/AirBaltic"
+    },
+    {
+      "id": "aa", "region": "北美", "country": "美国", "flagCarrier": false, "iata": "AA", "icao": "AAL", "callsign": "AMERICAN", "founded": 1930, "base": "美国达拉斯", "alliance": "寰宇一家",
+      "hubs": [["CLT", "夏洛特道格拉斯国际机场"], ["ORD", "奥黑尔国际机场"], ["DFW", "达拉斯－沃思堡国际机场"], ["LAX", "洛杉矶国际机场"]],
+      "fleet": ["b738", "b77w", "b788", "b789", "a319", "a320", "a321", "a21n"],
+      "intro": "美国航空,简称美航,是全世界载客量、客运总里程和机队规模最大的航空公司,总部位于美国德萨斯州的沃斯堡,邻近达拉斯－沃斯堡国际机场,航班遍及整个美国,并从美国飞往加拿大、中南美洲、西欧与亚洲。\n",
+      "facts": [],
+      "source": "https://en.wikipedia.org/wiki/American_Airlines"
+    },
+    {
+      "id": "dl", "region": "北美", "country": "美国", "flagCarrier": false, "iata": "DL", "icao": "DAL", "callsign": "DELTA", "founded": 1925, "base": "美国亚特兰大", "alliance": "天合联盟",
+      "hubs": [["ATL", "哈茨菲尔德－杰克逊亚特兰大国际机场"], ["BOS", "爱德华·劳伦斯·洛根将军国际机场"], ["DTW", "底特律都会韦恩县机场"], ["LAX", "洛杉矶国际机场"]],
+      "fleet": ["b712", "b738", "b39e", "b752", "b753", "b763", "b764", "a221", "a223", "a319", "a320", "a321", "a21n", "a332", "a333", "a359"],
+      "intro": "达美航空 是一家总部位于美国乔治亚州亚特兰大的航空公司,目前是世界上国内客运总里程与客运机队规模第二大的航空公司。达美航空为天合联盟创始成员之一,其在全球六大洲52个国家拥有超过325个航点。达美航空及其子公司拥有超过80,000名员工,每天营运超过5,400班航班。达美航空共有9个枢纽机场,其中以哈茨菲尔德-杰克逊亚特兰大国际机场为最高客量和最高升降量。达美航空亦在财富美国500强中排行第69位。",
+      "facts": ["机队规模约 1005 架,通航约 311 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Delta_Air_Lines"
+    },
+    {
+      "id": "as", "region": "北美", "country": "美国", "flagCarrier": false, "iata": "AS", "icao": "ASA", "callsign": "ALASKA", "founded": 1932, "base": "美国西雅图", "alliance": "寰宇一家",
+      "hubs": [["ANC", "泰德·史蒂文斯安克雷奇国际机场"], ["LAX", "洛杉矶国际机场"], ["PDX", "波特兰国际机场"], ["SAN", "圣迭戈国际机场"]],
+      "fleet": ["b738", "b39e", "b789", "e175"],
+      "intro": "阿拉斯加航空 是一间总部设于美国华盛顿州西塔科的航空公司,主要的营运中心在西雅图-塔科马国际机场、泰德·史蒂文斯安克拉治国际机场、波特兰国际机场和洛杉矶国际机场、旧金山国际机场。若以机队规模、客运流量及航点数量计算,阿拉斯加航空为美国规模第五大的航空公司。\n",
+      "facts": ["机队规模约 351 架,通航约 128 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Alaska_Airlines"
+    },
+    {
+      "id": "wn", "region": "北美", "country": "美国", "flagCarrier": false, "iata": "WN", "icao": "SWA", "callsign": "SOUTHWEST", "founded": 1967, "base": "美国达拉斯", "alliance": "",
+      "hubs": [["ATL", "哈茨菲尔德－杰克逊亚特兰大国际机场"], ["AUS", "奥斯汀-伯格斯特龙国际机场"], ["BWI", "巴尔的摩/华盛顿瑟古德·马歇尔国际机场"], ["MDW", "芝加哥中途国际机场"]],
+      "fleet": ["b738"],
+      "intro": "西南航空 为美国主要航空公司之一,总部位于得克萨斯州达拉斯。它由赫伯·凯莱赫创立于1967年,随后在1971年更名为现在的西南航空。截止2014年12月,这家航空公司拥有46,000名员工,每天运行超过3,800次航班。截至2014年,其国内旅客运载量居美国第一。到2016年1月,西南航空计划通航40个州的97站点,以及波多黎各和其他海外城市。\n",
+      "facts": ["机队规模约 803 架,通航约 117 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Southwest_Airlines"
+    },
+    {
+      "id": "b6", "region": "北美", "country": "美国", "flagCarrier": false, "iata": "B6", "icao": "JBU", "callsign": "JETBLUE", "founded": 1998, "base": "美国纽约", "alliance": "",
+      "hubs": [["BOS", "爱德华·劳伦斯·洛根将军国际机场"], ["FLL", "劳德代尔堡－好莱坞国际机场"], ["LAX", "洛杉矶国际机场"], ["JFK", "约翰·F·肯尼迪国际机场"]],
+      "fleet": ["a223", "a320", "a321", "a21n"],
+      "intro": "捷蓝航空 是美国一家低成本航空公司,由捷蓝航空公司 拥有。主要运营美国内陆航线和来往加勒比海,中美洲,南美洲和欧洲的国际航线。总部设于纽约市皇后区的长岛市,捷蓝航空最大的枢纽亦设于肯尼迪国际机场。在不是三大航空联盟的前提下与多家航司签有代码共享协议,包括寰宇一家、天合联盟和星空联盟成员。\n",
+      "facts": ["机队规模约 279 架,通航约 111 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/JetBlue"
+    },
+    {
+      "id": "ac", "region": "北美", "country": "加拿大", "flagCarrier": true, "iata": "AC", "icao": "ACA", "callsign": "AIR CANADA", "founded": 1937, "base": "加拿大蒙特利尔", "alliance": "星空联盟",
+      "hubs": [["YUL", "蒙特利尔皮埃尔·埃利奥特·特鲁多国际机场"], ["YYZ", "多伦多皮尔逊国际机场"], ["YVR", "温哥华国际机场"]],
+      "fleet": ["b77w", "b788", "b789", "a223", "a320", "a321", "a333"],
+      "intro": "加拿大航空 是加拿大的国家航空公司,故中文一般简称加航。该航空公司是星空联盟的创始成员之一。\n",
+      "facts": ["机队规模约 210 架,通航约 208 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Air_Canada"
+    },
+    {
+      "id": "ws", "region": "北美", "country": "加拿大", "flagCarrier": false, "iata": "WS", "icao": "WJA", "callsign": "WESTJET", "founded": 1994, "base": "加拿大卡尔加里", "alliance": "",
+      "hubs": [["YYC", "卡尔加里国际机场"], ["YYZ", "多伦多皮尔逊国际机场"], ["YVR", "温哥华国际机场"]],
+      "fleet": ["b738", "b789"],
+      "intro": "西捷航空 为一家以加拿大卡加利市作总部的全服务型航空公司,为加拿大第二大航空公司。西捷航空提供客运、货运及包机服务,目的地共有89个,主要在北美洲及墨西哥。目前西捷航是一家拥有7000多名员工及12亿美元市场资本值的公司。\n",
+      "facts": ["机队规模约 169 架,通航约 104 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/WestJet"
+    },
+    {
+      "id": "ha", "region": "北美", "country": "美国", "flagCarrier": false, "iata": "HA", "icao": "ASA", "callsign": "ALASKA", "founded": 1929, "base": "美国檀香山", "alliance": "寰宇一家",
+      "hubs": [["HNL", "丹尼尔·K·井上国际机场"], ["OGG", "卡胡卢伊机场"]],
+      "fleet": ["b712", "a21n", "a332", "a333"],
+      "intro": "夏威夷航空 是总部设立于夏威夷檀香山的美国商业航空公司,也是夏威夷的载旗航空公司和夏威夷地区最大的航空公司。其主要的枢纽设在丹尼尔·井上国际机场,而其次要的枢纽设在茂宜岛上的卡胡卢伊机场。\n",
+      "facts": ["机队规模约 71 架,通航约 31 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Hawaiian_Airlines"
+    },
+    {
+      "id": "pd", "region": "北美", "country": "加拿大", "flagCarrier": false, "iata": "PD", "icao": "PCA", "callsign": "PORTER", "founded": 2006, "base": "加拿大多伦多", "alliance": "",
+      "hubs": [["YHU", "蒙特利尔隆格伊·圣休伯特机场"], ["YUL", "蒙特利尔皮埃尔·埃利奥特·特鲁多国际机场"], ["YOW", "渥太华麦克唐纳－卡蒂埃国际机场"], ["YTZ", "比利·毕晓普多伦多市机场"]],
+      "fleet": ["dh8d"],
+      "intro": "波特航空 是加拿大一家航空公司,总部位于安大略省多伦多。公司于2006年成立,并于同年10月23日开始运营,最初以位于多伦多群岛的比利·毕晓普多伦多市机场为主要基地。\n",
+      "facts": ["机队规模约 85 架,通航约 32 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Porter_Airlines"
+    },
+    {
+      "id": "la", "region": "拉美", "country": "智利", "flagCarrier": false, "iata": "LA", "icao": "LAN", "callsign": "LAN CHILE", "founded": 1929, "base": "智利圣地亚哥", "alliance": "",
+      "hubs": [["SCL", "阿图罗·梅里诺·贝尼特斯准将国际机场"]],
+      "fleet": ["b788", "b789", "b77w", "a359", "a320", "a321", "a20n", "a21n"],
+      "intro": "",
+      "facts": [],
+      "source": "https://en.wikipedia.org/wiki/LATAM_Airlines_Chile"
+    },
+    {
+      "id": "g3", "region": "拉美", "country": "巴西", "flagCarrier": false, "iata": "G3", "icao": "GLO", "callsign": "GOL", "founded": 2000, "base": "巴西里约热内卢", "alliance": "",
+      "hubs": [["BSB", "巴西利亚－儒塞利诺·库比契克总统国际机场"], ["GIG", "里约热内卢/加利昂－安东尼奥·卡洛斯·若宾国际机场"], ["CGH", "孔戈尼亚斯/圣保罗机场"], ["GRU", "圣保罗/瓜鲁柳斯－安德烈·弗朗哥·蒙托罗州长国际机场"]],
+      "fleet": ["b738"],
+      "intro": "高尔航空 总部设在巴西里约热内卢,目前为巴西第二大航空公司,国内市场市占率38.6%、国际市场市占率12.2%,在巴西仅次于巴西南美航空,略为超越蓝色巴西航空。高尔航空于2007年3月28日购并前巴西国家航空公司——巴西航空(VARIG)。\n",
+      "facts": ["机队规模约 145 架,通航约 79 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Gol_Linhas_Aéreas"
+    },
+    {
+      "id": "av", "region": "拉美", "country": "哥伦比亚", "flagCarrier": true, "iata": "AV", "icao": "AVA", "callsign": "AVIANCA", "founded": 1919, "base": "哥伦比亚波哥大", "alliance": "星空联盟",
+      "hubs": [["BOG", "埃尔多拉多国际机场"], ["CLO", "阿方索·博尼利亚阿拉贡国际机场"], ["CTG", "卡塔赫纳国际机场"], ["MDE", "何塞·玛丽亚·科尔多瓦国际机场"]],
+      "fleet": ["b788", "a319", "a320", "a20n", "a332", "a333"],
+      "intro": "美洲大陆航空有限公司 又称为哥伦比亚航空、阿维安卡航空(Avianca),是哥伦比亚的国家航空公司。该航空公司的总部设在波哥大,并以波哥大的埃尔多拉多国际机场作为中心枢纽,第二枢纽设于圣保罗瓜鲁柳斯国际机场及瓜亚基尔国际机场。哥伦比亚航空业务包括客运及货运服务,目前是哥伦比亚第一大航空公司及南美洲第二大航空公司(仅次于智利南美航空),亦是全球历史第二悠久的航空公司(仅次于荷兰皇家航空)。2019年12月,哥航庆祝其成立100周年。\n",
+      "facts": ["机队规模约 102 架,通航约 74 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Avianca"
+    },
+    {
+      "id": "cm", "region": "拉美", "country": "巴拿马", "flagCarrier": true, "iata": "CM", "icao": "CMP", "callsign": "COPA", "founded": 1944, "base": "巴拿马巴拿马城", "alliance": "星空联盟",
+      "hubs": [["PTY", "托库门国际机场"]],
+      "fleet": ["b738", "e170"],
+      "intro": "巴拿马航空 是巴拿马的国家航空公司,以巴拿马托库门国际机场为基地,为星空联盟成员。\n",
+      "facts": ["机队规模约 107 架,通航约 89 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Copa_Airlines"
+    },
+    {
+      "id": "am", "region": "拉美", "country": "墨西哥", "flagCarrier": true, "iata": "AM", "icao": "AMX", "callsign": "AEROMEXICO", "founded": 1934, "base": "墨西哥墨西哥城", "alliance": "天合联盟",
+      "hubs": [["MEX", "墨西哥城贝尼托·胡亚雷斯国际机场"], ["GDL", "瓜达拉哈拉国际机场"], ["MTY", "蒙特雷国际机场"]],
+      "fleet": ["b738", "b788", "b789"],
+      "intro": "墨西哥航空 又被称为墨西哥国际航空,是一家墨西哥的主要航空公司,也是该国的国家航空公司之一。成立于1934年,其前身为Aeronaves de México。1988年,为了对公司的业务进行整合,公司更名为Aerovias de México, S.A. de C.V.,同时保留商业名称Aeroméxico。墨西哥航空公司是墨西哥处于领先地位的一家航空公司,是天合联盟成员,提供全球性航班服务。\n",
+      "facts": ["机队规模约 135 架,通航约 100 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Aeroméxico"
+    },
+    {
+      "id": "y4", "region": "拉美", "country": "墨西哥", "flagCarrier": false, "iata": "Y4", "icao": "VOI", "callsign": "VOLARIS", "founded": 2005, "base": "墨西哥墨西哥城", "alliance": "",
+      "hubs": [["CUN", "坎昆国际机场"], ["CUL", "库利亚坎国际机场"], ["GDL", "瓜达拉哈拉国际机场"], ["BJX", "德尔巴乔国际机场"]],
+      "fleet": ["a320", "a321", "a20n", "a21n"],
+      "intro": "沃拉里斯航空 是一家墨西哥的低成本航空公司,总部设在墨西哥首都墨西哥城,以蒂华纳国际机场为主要枢纽机场,主要经营国内定期航线及北美洲、加勒比海、中美洲等国际航线。\n",
+      "facts": ["机队规模约 145 架,通航约 69 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Volaris"
+    },
+    {
+      "id": "ar", "region": "拉美", "country": "阿根廷", "flagCarrier": true, "iata": "AR", "icao": "ARG", "callsign": "ARGENTINA", "founded": 1949, "base": "阿根廷布宜诺斯艾利斯", "alliance": "天合联盟",
+      "hubs": [["AEP", "乔治·纽伯里机场"], ["EZE", "皮斯塔里尼部长国际机场"]],
+      "fleet": ["b738", "a332", "a343", "e190"],
+      "intro": "阿根廷航空,法律上以阿根廷航空股份有限公司 名义注册,是阿根廷的国家航空公司,总部设在布宜诺斯艾利斯。该航空公司现时共有两个枢纽机场,分别是乔治·纽伯里机场(负责国内及南美线)及埃塞萨皮斯塔里尼部长国际机场(负责国际线)。\n",
+      "facts": [],
+      "source": "https://en.wikipedia.org/wiki/Aerolíneas_Argentinas"
+    },
+    {
+      "id": "ms", "region": "非洲", "country": "埃及", "flagCarrier": true, "iata": "MS", "icao": "MSR", "callsign": "EGYPTAIR", "founded": 1932, "base": "埃及开罗", "alliance": "星空联盟",
+      "hubs": [["CAI", "开罗国际机场"]],
+      "fleet": ["b738", "b77w", "b789", "a20n", "a21n", "a332", "a333", "a359"],
+      "intro": "埃及航空 是埃及的国家航空公司,故中文一般简称埃航。该航空公司的总部设在开罗,并以开罗国际机场为枢纽。公司由埃及政府全资拥有,经营定期航班服务至超过50个目的地,包括欧洲、非洲、中东、东南亚,东亚、美国及国内航线,过往曾开办来往澳洲之航线。\n",
+      "facts": ["机队规模约 73 架,通航约 93 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/EgyptAir"
+    },
+    {
+      "id": "et", "region": "非洲", "country": "埃塞俄比亚", "flagCarrier": true, "iata": "ET", "icao": "ETH", "callsign": "ETHIOPIAN", "founded": 1945, "base": "埃塞俄比亚亚的斯亚贝巴", "alliance": "星空联盟",
+      "hubs": [["ADD", "博莱国际机场"], ["LGG", "列日机场"], ["LLW", "利隆圭国际机场"], ["LFW", "纳辛贝·埃亚德马国际机场"]],
+      "fleet": ["b738", "b77w", "b788", "b789", "a359", "dh8d"],
+      "intro": "埃塞俄比亚航空 是埃塞俄比亚的国营航空公司,亦为其载旗航空公司。埃塞俄比亚航空成立于1945年12月21日,并于1946年4月8日正式开始运营,于1951年把航线扩展至国际。该公司于1965年成为有限公司,并将其英文名称从Ethiopian Air Lines更名为Ethiopian Airlines。埃塞俄比亚航空在1959年开始成为国际航空运输协会成员,从1968年开始为非洲航空协会成员。与埃及航空、南非航空并列为非洲三大航空公司。\n",
+      "facts": ["机队规模约 147 架,通航约 161 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Ethiopian_Airlines"
+    },
+    {
+      "id": "kq", "region": "非洲", "country": "肯尼亚", "flagCarrier": true, "iata": "KQ", "icao": "KQA", "callsign": "KENYA", "founded": 1977, "base": "肯尼亚内罗毕", "alliance": "天合联盟",
+      "hubs": [["NBO", "乔莫·肯雅塔国际机场"]],
+      "fleet": ["b738", "b77w", "b788", "e190"],
+      "intro": "肯尼亚航空 是肯尼亚的一家航空公司。为该国的国家航空公司和最大的航空公司,也是非洲第四大航空公司以及少数全年获利的航空公司,成立于1977年2月4日,总部位于首都内罗毕,基地为乔莫·肯雅塔国际机场。公司经营多条定期客、货运航班,也有密集的国内航线及非洲境内航线网络,公司也同步发展客、货运包机及常态包机的业务。除了自己飞行外,也和部分外籍航空有代码共享的服务,也利用天合联盟扩张自己在非洲内部的势力与规模。",
+      "facts": ["机队规模约 37 架,通航约 44 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Kenya_Airways"
+    },
+    {
+      "id": "sa", "region": "非洲", "country": "南非", "flagCarrier": true, "iata": "SA", "icao": "SAA", "callsign": "SPRINGBOK", "founded": 1929, "base": "南非约翰内斯堡", "alliance": "星空联盟",
+      "hubs": [["JNB", "奥利弗·坦博国际机场"], ["CPT", "开普敦国际机场"]],
+      "fleet": ["a320", "a333", "a343"],
+      "intro": "南非航空,是南非最大的国际航空公司。以约翰内斯堡为枢纽。在1995年以前机上常见南非语名缩写SAL,但现在在飞机上只会出现South African涂装字样。截至2026年,南非航空旗下有19架客机,开辟了17条航线。\n",
+      "facts": ["机队规模约 19 架,通航约 18 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/South_African_Airways"
+    },
+    {
+      "id": "at", "region": "非洲", "country": "摩洛哥", "flagCarrier": true, "iata": "AT", "icao": "RAM", "callsign": "ROYAL AIR MAROC", "founded": 1953, "base": "摩洛哥卡萨布兰卡", "alliance": "寰宇一家",
+      "hubs": [["CMN", "穆罕默德五世国际机场"], ["TNG", "丹吉尔伊本·巴托塔机场"]],
+      "fleet": ["b722", "b738", "b752", "b763", "b788", "b789", "a310", "a321", "a332", "e190", "at42", "f100"],
+      "intro": "摩洛哥皇家航空 是摩洛哥的国家航空公司,总部设在卡萨布兰卡。该公司以穆罕默德五世国际机场为枢纽,经营国内航线以及前往非洲、亚洲、欧洲及北美洲等地的国际航线。摩洛哥皇家航空是阿拉伯航空运输组织及寰宇一家的成员。\n",
+      "facts": ["机队规模约 61 架,通航约 108 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Royal_Air_Maroc"
+    },
+    {
+      "id": "wb", "region": "非洲", "country": "卢旺达", "flagCarrier": true, "iata": "WB", "icao": "RWD", "callsign": "RWANDAIR", "founded": 2002, "base": "卢旺达基加利", "alliance": "",
+      "hubs": [["KGL", "基加利国际机场"], ["COO", "柯多努国际机场"], ["ACC", "科托卡国际机场"]],
+      "fleet": ["b738", "a332", "a333", "dh8d"],
+      "intro": "卢旺达航空 是一家以卢旺达吉佳利为基地的国家航空公司,成立于2002年,于2003年4月27日正式营运,主要经营国内航线及东非、中非、南非与中东等地的国际航线,近年也开始飞航欧洲地区的航线,其枢纽为吉佳利国际机场。\n",
+      "facts": ["机队规模约 17 架,通航约 25 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/RwandAir"
+    },
+    {
+      "id": "ah", "region": "非洲", "country": "阿尔及利亚", "flagCarrier": true, "iata": "AH", "icao": "DAH", "callsign": "AIR ALGERIE", "founded": 1947, "base": "阿尔及利亚阿尔及尔", "alliance": "",
+      "hubs": [["ALG", "阿尔及尔胡阿里·布迈丁机场"]],
+      "fleet": ["b738", "a332", "at72"],
+      "intro": "阿尔及利亚航空 是阿尔及利亚的国家航空公司,总部设在该国首都阿尔及尔。\n",
+      "facts": ["机队规模约 56 架,通航约 78 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Air_Algérie"
+    },
+    {
+      "id": "tu", "region": "非洲", "country": "突尼斯", "flagCarrier": true, "iata": "TU", "icao": "TAR", "callsign": "TUNAIR", "founded": 1948, "base": "突尼斯突尼斯城", "alliance": "",
+      "hubs": [["TUN", "突尼斯－迦太基国际机场"]],
+      "fleet": ["a319", "a320", "a20n", "a332"],
+      "intro": "突尼斯航空 是突尼斯的国家航空公司,成立于1948年,总部设在突尼斯首都突尼斯市。该公司以突尼斯—迦太基国际机场为枢纽,经营国内航线以及前往非洲、亚洲及欧洲一些城市的国际航线。突尼斯航空是阿拉伯航空运输组织的成员。\n",
+      "facts": ["机队规模约 30 架,通航约 44 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Tunisair"
+    },
+    {
+      "id": "qf", "region": "大洋洲", "country": "澳大利亚", "flagCarrier": true, "iata": "QF", "icao": "QFA", "callsign": "QANTAS", "founded": 1920, "base": "澳大利亚悉尼", "alliance": "寰宇一家",
+      "hubs": [["BNE", "布里斯班机场"], ["MEL", "墨尔本机场"], ["PER", "珀斯机场"], ["SYD", "悉尼机场"]],
+      "fleet": ["b738", "b789", "a321", "a21n", "a332", "a333", "a388"],
+      "intro": "澳洲航空 是澳大利亚的国家航空公司,昵称为“飞行袋鼠”。以机队规模、旅客量和航点数计算,澳洲航空是澳大利亚和大洋洲最大的航空公司。作为寰宇一家的创始成员,澳航是全世界唯一飞往全部七大洲的航空公司,运营从其枢纽悉尼、墨尔本、布里斯班和珀斯飞往非洲、亚洲、欧洲、北美洲、南美洲和南极洲的航班。澳大利亚同时在澳大利亚国内飞往超过60个航点。\n",
+      "facts": ["机队规模约 132 架,通航约 104 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Qantas"
+    },
+    {
+      "id": "va", "region": "大洋洲", "country": "澳大利亚", "flagCarrier": false, "iata": "VA", "icao": "VOZ", "callsign": "VELOCITY", "founded": 2000, "base": "澳大利亚布里斯班", "alliance": "",
+      "hubs": [["BNE", "布里斯班机场"], ["MEL", "墨尔本机场"], ["SYD", "悉尼机场"], ["ADL", "阿德莱德机场"]],
+      "fleet": ["b738"],
+      "intro": "维珍澳大利亚航空 是一间澳大利亚的航空公司,也是该国第二大的航空公司。维珍澳大利亚航空由英国商人理查德·布兰森的维珍集团所创立,如今已是维珍集团中拥有最庞大机队的航空公司。\n",
+      "facts": ["机队规模约 109 架,通航约 36 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Virgin_Australia"
+    },
+    {
+      "id": "jq", "region": "大洋洲", "country": "澳大利亚", "flagCarrier": false, "iata": "JQ", "icao": "JST", "callsign": "JETSTAR", "founded": 2003, "base": "澳大利亚墨尔本", "alliance": "",
+      "hubs": [["ADL", "阿德莱德机场"], ["AKL", "奥克兰机场"], ["BNE", "布里斯班机场"], ["CNS", "凯恩斯机场"]],
+      "fleet": ["b788", "a320", "a321", "a20n", "a21n"],
+      "intro": "捷星航空,是澳大利亚航空旗下的一家全资子公司,创立于2003年,总部设于澳大利亚墨尔本,提供多条澳大利亚国内与国际的航班服务。\n",
+      "facts": ["机队规模约 99 架,通航约 41 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Jetstar"
+    },
+    {
+      "id": "nz", "region": "大洋洲", "country": "新西兰", "flagCarrier": true, "iata": "NZ", "icao": "ANZ", "callsign": "NEW ZEALAND", "founded": 1940, "base": "新西兰奥克兰", "alliance": "星空联盟",
+      "hubs": [["AKL", "奥克兰机场"], ["CHC", "克赖斯特彻奇国际机场"], ["WLG", "惠灵顿国际机场"]],
+      "fleet": ["b77w", "b789", "a320", "a20n", "a21n", "at72"],
+      "intro": "新西兰航空 是新西兰的国家航空公司,总部设在奥克兰,经营定期客运航班往20个新西兰国内及32个国际航点共20个国家。新西兰航空的航线网络主要集中在新西兰、澳大利亚及南太平洋地区,并经营长途航班前往东亚、美洲及英国。新西兰航空是星空联盟的成员。\n",
+      "facts": ["机队规模约 115 架,通航约 48 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Air_New_Zealand"
+    },
+    {
+      "id": "fj", "region": "大洋洲", "country": "斐济", "flagCarrier": true, "iata": "FJ", "icao": "FJI", "callsign": "FIJI", "founded": 1947, "base": "斐济楠迪", "alliance": "寰宇一家",
+      "hubs": [["NAN", "楠迪国际机场"], ["SUV", "瑙索里国际机场"]],
+      "fleet": ["b738", "a332", "a333", "a359"],
+      "intro": "斐济航空,前身为太平洋航空,由Air Pacific Limited营运,是一间以斐济纳迪为基地的国家航空公司,主要提供往来于太平洋岛国地区、澳纽地区、北美洲、新加坡和香港的航班。\n",
+      "facts": ["机队规模约 14 架,通航约 28 个目的地。"],
+      "source": "https://en.wikipedia.org/wiki/Fiji_Airways"
     }
   ]
 }

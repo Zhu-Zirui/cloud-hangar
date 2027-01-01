@@ -6,6 +6,7 @@
  * 键盘:↑↓ 选择、Enter 跳转、Esc 关闭;点击条目同样跳转。
  * 由 main.js 启动时调用 initSearchPalette(),header 的 #header-search 按钮同开面板。
  */
+import { t } from '../core/i18n.js';
 
 let panel = null;        // 面板根元素(懒建)
 let indexPromise = null; // 索引构建 Promise(缓存)
@@ -21,7 +22,9 @@ const PAGES = [
 async function buildIndex() {
   const [aircraft, airports, wiki, engines, airlines, lv] = await Promise.all([
     import('../engine/aircraft.js').then((m) => m.loadAllVariants()),
-    fetch(new URL('../../data/airports.json', import.meta.url)).then((r) => r.json()),
+    /* 机场:国内 + 亚洲其他国家两份数据(P17) */
+    Promise.all(['airports.json', 'airports-asia.json'].map((f) => fetch(new URL('../../data/' + f, import.meta.url))
+      .then((r) => (r.ok ? r.json() : { airports: [] })))).then((ds) => ({ airports: ds.flatMap((d) => d.airports || []) })),
     fetch(new URL('../../data/wiki.json', import.meta.url)).then((r) => r.json()),
     /* P16 扩展:这三路各自失败不影响其余索引 */
     import('./engineMap.js').then((m) => m.loadEngines()).catch(() => []),
@@ -40,10 +43,11 @@ async function buildIndex() {
   }
   const apId = (a) => a.iata || a.icao || encodeURIComponent(a.cn);
   for (const a of airports.airports) {
+    const place = a.province || a.country || '';
     items.push({
       type: '机场', icon: '🏢',
-      title: a.cn, sub: `${a.iata || a.icao} · ${a.city}${a.province ? ` · ${a.province}` : ''}`,
-      hay: `${a.cn} ${a.en || ''} ${a.iata || ''} ${a.icao} ${a.city} ${a.province || ''}`.toLowerCase(),
+      title: a.cn, sub: `${a.iata || a.icao} · ${t(a.city)}${place ? ` · ${t(place)}` : ''}`,   // 副标题整段是一个文本节点,拼串时用 t() 逐段翻译
+      hay: `${a.cn} ${a.en || ''} ${a.iata || ''} ${a.icao} ${a.city} ${place}`.toLowerCase(),
       href: `#/airports/${apId(a)}`, weight: 1,
     });
   }

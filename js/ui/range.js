@@ -10,7 +10,7 @@ import { GLB_IDS } from '../engine/glbVariants.js';
 import { gcKm, ringPoints, pathPoints, cruiseKmh, apKey } from './geo.js';
 import { mapShell, linePoints } from './chinaMap.js';
 import { toXY, PROV_ORDER } from './airports.js';
-import { pickName } from '../core/i18n.js';
+import { pickName, t } from '../core/i18n.js';
 
 const REAL = new Set(GLB_IDS);
 const DEFAULT_VIEW = '0 0 560 570';
@@ -188,11 +188,13 @@ export function render(container) {
   /* 数据 */
   Promise.all([
     fetch(new URL('../../data/aircraft-catalog.json', import.meta.url)).then((r) => r.json()),
-    fetch(new URL('../../data/airports.json', import.meta.url)).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }),
-  ]).then(([cat, apData]) => {
+    /* 机场:国内 + 亚洲其他国家两份数据(P17),后者在下拉里单独成组 */
+    Promise.all(['airports.json', 'airports-asia.json'].map((f) => fetch(new URL('../../data/' + f, import.meta.url))
+      .then((r) => (r.ok ? r.json() : { airports: [] })))),
+  ]).then(([cat, apList]) => {
     if (disposed) return;
     catalog = cat.aircraft || [];
-    airports = apData.airports || [];
+    airports = apList.flatMap((d) => d.airports || []);
     byKey = new Map(airports.map((a) => [apKey(a), a]));
 
     /* 机型下拉:按厂商分组 */
@@ -208,11 +210,13 @@ export function render(container) {
     selA.value = aId;
     selB.value = bId;
 
-    /* 机场下拉:按省份分组 */
-    const airportHtml = PROV_ORDER.map((p) => {
-      const items = airports.filter((a) => a.province === p && Array.isArray(a.coord)).sort(byPinyin);
-      return items.length ? `<optgroup label="${p}">${items.map((a) => `<option value="${apKey(a)}">${pickName(a.cn)}${a.iata ? ` ${a.iata}` : ''}</option>`).join('')}</optgroup>` : '';
-    }).join('');
+    /* 机场下拉:按省份分组,其后是亚洲其他国家(按分区 → 国家;下拉分组名是属性,拼串时用 t() 逐段翻译) */
+    const opt = (a) => `<option value="${apKey(a)}">${pickName(a.cn)}${a.iata ? ` ${a.iata}` : ''}</option>`;
+    const group = (label, items) => (items.length ? `<optgroup label="${label}">${items.map(opt).join('')}</optgroup>` : '');
+    const foreign = airports.filter((a) => a.subregion && Array.isArray(a.coord));
+    const fk = (a) => `${t(a.subregion)} · ${t(a.country)}`;
+    const airportHtml = PROV_ORDER.map((p) => group(p, airports.filter((a) => a.province === p && Array.isArray(a.coord)).sort(byPinyin))).join('')
+      + [...new Set(foreign.map(fk))].map((k) => group(k, foreign.filter((a) => fk(a) === k).sort(byPinyin))).join('');
     selDep.innerHTML = airportHtml;
     selArr.innerHTML = '<option value="">不做航线检查</option>' + airportHtml;
     selDep.value = byKey.has(dep) ? dep : (airports[0] && apKey(airports[0]));

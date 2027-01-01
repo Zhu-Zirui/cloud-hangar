@@ -1,0 +1,3794 @@
+{
+ "note": "亚洲其他国家的较大机场(2027-01-01 新增):代码 / 通航年份 / 海拔 / 跑道 / 吞吐量取自英文维基百科条目(source 字段),IATA 另与维基数据、名册核对,中文名与简介取自中文维基百科,坐标取自维基百科条目坐标;所属国家 / 城市 / 时区为人工维护的名册。pax 为年旅客吞吐量(万人次)、cargo 为年货邮吞吐量(万吨),统计年份见 paxYear。",
+ "updated": "2027-01-01",
+ "airports": [
+  {
+   "iata": "HND",
+   "icao": "RJTT",
+   "cn": "东京国际机场",
+   "en": "Haneda Airport",
+   "city": "东京",
+   "country": "日本",
+   "subregion": "东亚",
+   "timezone": "UTC+9",
+   "opened": 1931,
+   "elevationM": 6,
+   "coord": [
+    139.78111111,
+    35.55333333
+   ],
+   "paxYear": 2024,
+   "pax": 8590.6,
+   "cargo": 70.5,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "16R/34L",
+     "length": 3000
+    },
+    {
+     "id": "16L/34R",
+     "length": 3360
+    },
+    {
+     "id": "04/22",
+     "length": 2500
+    },
+    {
+     "id": "05/23",
+     "length": 2500
+    }
+   ],
+   "facts": [
+    "东京国际机场 是位于日本东京都大田区的机场,因座落于羽田地区而通称为羽田机场,启用于1931年8月25日,与成田机场并列为东京两大联外机场,亦为日本国内航线枢纽。根据日本《空港法》,该机场被分类为据点机场。"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Haneda_Airport"
+  },
+  {
+   "iata": "NRT",
+   "icao": "RJAA",
+   "cn": "东京成田国际机场",
+   "en": "Narita International Airport",
+   "city": "东京",
+   "country": "日本",
+   "subregion": "东亚",
+   "timezone": "UTC+9",
+   "opened": 1978,
+   "elevationM": 41,
+   "coord": [
+    140.38555556,
+    35.76527778
+   ],
+   "paxYear": 2025,
+   "pax": 4225.5,
+   "cargo": 204.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "16R/34L",
+     "length": 4000
+    },
+    {
+     "id": "16L/34R",
+     "length": 2500
+    },
+    {
+     "id": "Runway C",
+     "length": 3500
+    }
+   ],
+   "facts": [
+    "成田国际机场,通称成田机场,原名新东京国际机场,是位于日本千叶县成田市的国际机场,启用于1978年,与羽田机场并列为东京两大联外机场。占地1,111公顷,拥有3座客运航站楼,客运流量居日本第二位,货运吞吐量则居日本第一、全球第九。根据日本机场分类法,其划分为据点机场。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Narita_International_Airport"
+  },
+  {
+   "iata": "KIX",
+   "icao": "RJBB",
+   "cn": "大阪关西国际机场",
+   "en": "Kansai International Airport",
+   "city": "大阪",
+   "country": "日本",
+   "subregion": "东亚",
+   "timezone": "UTC+9",
+   "opened": 1994,
+   "elevationM": 5,
+   "coord": [
+    135.23027778,
+    34.43055556
+   ],
+   "paxYear": 2025,
+   "pax": 3410.3,
+   "cargo": 78.7,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "06R/24L",
+     "length": 3500
+    },
+    {
+     "id": "06L/24R",
+     "length": 4000
+    }
+   ],
+   "facts": [
+    "关西国际机场,常通称为关西机场、大阪关西机场或关空,是位于日本大阪府的机场,坐落于大阪湾东南部的和泉近海离岸5公里的人工岛上,面积约1,067.7公顷,行政区划横跨大阪府的泉佐野市(北)、田尻町(中)以及泉南市(南)。"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kansai_International_Airport"
+  },
+  {
+   "iata": "ITM",
+   "icao": "RJOO",
+   "cn": "大阪国际机场",
+   "en": "Itami Airport",
+   "city": "大阪",
+   "country": "日本",
+   "subregion": "东亚",
+   "timezone": "UTC+9",
+   "opened": 1939,
+   "elevationM": 12,
+   "coord": [
+    135.43916667,
+    34.78444444
+   ],
+   "paxYear": 2024,
+   "pax": 1515.8,
+   "cargo": 9.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "14R/32L",
+     "length": 3000
+    },
+    {
+     "id": "14L/32R",
+     "length": 1800
+    }
+   ],
+   "facts": [
+    "大阪国际机场,通称伊丹机场,座落于日本兵库县伊丹市、大阪府丰中市、以及大阪府池田市之间,启用于1939年。与关西国际机场、神户机场并列为关西地方三大机场,并由关西机场公司营运。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Itami_Airport"
+  },
+  {
+   "iata": "NGO",
+   "icao": "RJGG",
+   "cn": "名古屋中部国际机场",
+   "en": "Chubu Centrair International Airport",
+   "city": "名古屋",
+   "country": "日本",
+   "subregion": "东亚",
+   "timezone": "UTC+9",
+   "opened": 2005,
+   "elevationM": 4,
+   "coord": [
+    136.80527778,
+    34.85833333
+   ],
+   "paxYear": 2024,
+   "pax": 1103.9,
+   "cargo": 13.9,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "18/36",
+     "length": 3500
+    }
+   ],
+   "facts": [
+    "中部国际机场,日语昵称“セントレア”(新特丽亚／CENTRAIR),是位于日本爱知县常滑市的国际机场,2005年2月17日正式启用,为名古屋及中部地方主要的联外机场,亦是日本政府指定的据点机场之一,由官民合资成立的特殊会社“中部国际机场公司”经营。"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chubu_Centrair_International_Airport"
+  },
+  {
+   "iata": "FUK",
+   "icao": "RJFF",
+   "cn": "福冈机场",
+   "en": "Fukuoka Airport",
+   "city": "福冈",
+   "country": "日本",
+   "subregion": "东亚",
+   "timezone": "UTC+9",
+   "opened": 1944,
+   "elevationM": 9,
+   "coord": [
+    130.45166667,
+    33.58444444
+   ],
+   "paxYear": 2024,
+   "pax": 2676.6,
+   "cargo": 15.3,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "16L/34R",
+     "length": 2800
+    },
+    {
+     "id": "16R/34L",
+     "length": 2500
+    }
+   ],
+   "facts": [
+    "福冈机场 是一个位于日本福冈县福冈市博多区的国际与国内机场。因该机场曾为美国空军所驻扎之板付基地,所以又曾称为板付机场 ;而在私有化后,福冈国际机场公司将之冠名为福冈国际机场,并于所有来往此机场的航班广播中使用,但正式名称仍未更改。另外,此机场亦附设航空自卫队春日基地的飞机库(板付地区),因此为军民合用机场。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Fukuoka_Airport"
+  },
+  {
+   "iata": "CTS",
+   "icao": "RJCC",
+   "cn": "札幌新千岁机场",
+   "en": "New Chitose Airport",
+   "city": "札幌",
+   "country": "日本",
+   "subregion": "东亚",
+   "timezone": "UTC+9",
+   "opened": 1988,
+   "elevationM": 21,
+   "coord": [
+    141.6925,
+    42.77527778
+   ],
+   "paxYear": 2024,
+   "pax": 2396.8,
+   "cargo": 14.4,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "01R/19L",
+     "length": 3000
+    },
+    {
+     "id": "01L/19R",
+     "length": 3000
+    },
+    {
+     "id": "18R/36L",
+     "length": 2700
+    },
+    {
+     "id": "18L/36R",
+     "length": 4000
+    }
+   ],
+   "facts": [
+    "新千岁机场 位于日本北海道千岁市与苫小牧市交界,是札幌市的主机场,于1988年启用,替代了其于航空自卫队千岁基地附近建设的旧千岁机场。千岁基地位于新机场主场站的西北方,装备F-15鹰式战斗机及日本国政府专用机,和目前的民用机场独立运作,但由多条滑行道联系。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/New_Chitose_Airport"
+  },
+  {
+   "iata": "OKA",
+   "icao": "ROAH",
+   "cn": "那霸机场",
+   "en": "Naha Airport",
+   "city": "那霸",
+   "country": "日本",
+   "subregion": "东亚",
+   "timezone": "UTC+9",
+   "opened": 1933,
+   "elevationM": 3,
+   "coord": [
+    127.64583333,
+    26.19583333
+   ],
+   "paxYear": 2024,
+   "pax": 2170.5,
+   "cargo": 18.1,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "18L/36R",
+     "length": 3000
+    },
+    {
+     "id": "18R/36L",
+     "length": 2700
+    }
+   ],
+   "facts": [
+    "那霸机场 是一座位于日本冲绳县那霸市的第二种机场,第二次世界大战后被美军接管,该设施成为美国太平洋空军(PACAF)运营控制下的基地,称为那霸空军基地。随着东京和冲绳之间恢复民用航空服务,该设施于1954年成为军民合用的机场。"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Naha_Airport"
+  },
+  {
+   "iata": "ICN",
+   "icao": "RKSI",
+   "cn": "首尔仁川国际机场",
+   "en": "Incheon International Airport",
+   "city": "首尔",
+   "country": "韩国",
+   "subregion": "东亚",
+   "timezone": "UTC+9",
+   "opened": 2001,
+   "elevationM": 7,
+   "coord": [
+    126.44,
+    37.46333333
+   ],
+   "paxYear": 2024,
+   "pax": 7115.7,
+   "cargo": 294.7,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "15R/33L",
+     "length": 3750
+    },
+    {
+     "id": "15L/33R",
+     "length": 3750
+    },
+    {
+     "id": "16L/34R",
+     "length": 4000
+    },
+    {
+     "id": "16R/34L",
+     "length": 3750
+    }
+   ],
+   "facts": [
+    "仁川国际机场 是韩国乃至世界主要的国际机场,是世界最大、旅客量最多的国际机场之一,韩国国际客运及货运的航空枢纽,也是韩国最大的民用机场,距离首都首尔特别市中心约30公里,与金浦国际机场并列为首都首尔特别市联外的两大机场,在2001年3月29日启用。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Incheon_International_Airport"
+  },
+  {
+   "iata": "GMP",
+   "icao": "RKSS",
+   "cn": "首尔金浦国际机场",
+   "en": "Gimpo International Airport",
+   "city": "首尔",
+   "country": "韩国",
+   "subregion": "东亚",
+   "timezone": "UTC+9",
+   "opened": 1958,
+   "elevationM": 18,
+   "coord": [
+    126.79055556,
+    37.55805556
+   ],
+   "paxYear": 2019,
+   "pax": 2544.8,
+   "cargo": 25.3,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "14R/32L",
+     "length": 3200
+    },
+    {
+     "id": "14L/32R",
+     "length": 3600
+    }
+   ],
+   "facts": [
+    "金浦国际机场 是一座位于韩国首尔江西区的机场,与仁川国际机场并列为首尔联外的两大机场。坐落于首尔汉江南岸。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gimpo_International_Airport"
+  },
+  {
+   "iata": "PUS",
+   "icao": "RKPK",
+   "cn": "釜山金海国际机场",
+   "en": "Gimhae International Airport",
+   "city": "釜山",
+   "country": "韩国",
+   "subregion": "东亚",
+   "timezone": "UTC+9",
+   "opened": 1976,
+   "elevationM": 2,
+   "coord": [
+    128.93833,
+    35.17944
+   ],
+   "paxYear": 2024,
+   "pax": 1575.2,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "18L/36R",
+     "length": 2743
+    },
+    {
+     "id": "18R/36L",
+     "length": 3200
+    }
+   ],
+   "facts": [
+    "金海国际机场 是韩国主要的国际机场,位于釜山广域市。金海国际机场是釜山航空的枢纽机场,也是大韩航空的重点机场之一。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gimhae_International_Airport"
+  },
+  {
+   "iata": "CJU",
+   "icao": "RKPC",
+   "cn": "济州国际机场",
+   "en": "Jeju International Airport",
+   "city": "济州",
+   "country": "韩国",
+   "subregion": "东亚",
+   "timezone": "UTC+9",
+   "opened": 1968,
+   "elevationM": 36,
+   "coord": [
+    126.49306,
+    33.51139
+   ],
+   "paxYear": 2019,
+   "pax": 3131.6,
+   "cargo": 25.9,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "07/25",
+     "length": 3180
+    },
+    {
+     "id": "13/31",
+     "length": 1910
+    }
+   ],
+   "facts": [
+    "济州国际机场,位于韩国济州岛济州市,建于1968年。近年因国际旅客不断增加,2019年接待旅客达到31,316,394人次,是韩国第二大机场,仅次于首尔的仁川机场。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Jeju_International_Airport"
+  },
+  {
+   "iata": "FNJ",
+   "icao": "ZKPY",
+   "cn": "平壤国际机场",
+   "en": "Pyongyang International Airport",
+   "city": "平壤",
+   "country": "朝鲜",
+   "subregion": "东亚",
+   "timezone": "UTC+9",
+   "opened": null,
+   "elevationM": 34,
+   "coord": [
+    125.67,
+    39.22388889
+   ],
+   "terminals": [],
+   "runways": [
+    {
+     "id": "01/19",
+     "length": 4000
+    },
+    {
+     "id": "17/35",
+     "length": 3425
+    }
+   ],
+   "facts": [
+    "平壤国际机场,又称平壤顺安国际机场,是位于朝鲜民主主义人民共和国(朝鲜)平壤市顺安区域的一座机场。机场于2020年因2019冠状病毒病疫情停航,2023年随高丽航空恢复北京航线重开。截至2024年10月29日,平壤国际机场于每周五执飞一次往返于俄罗斯海参崴的航班。\n"
+   ],
+   "approx": [
+    "opened",
+    "pax",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pyongyang_International_Airport"
+  },
+  {
+   "iata": "UBN",
+   "icao": "ZMCK",
+   "cn": "乌兰巴托成吉思汗国际机场",
+   "en": "Chinggis Khaan International Airport",
+   "city": "乌兰巴托",
+   "country": "蒙古",
+   "subregion": "东亚",
+   "timezone": "UTC+8",
+   "opened": 2021,
+   "elevationM": 1366,
+   "coord": [
+    106.82138889,
+    47.65138889
+   ],
+   "terminals": [],
+   "runways": [
+    {
+     "id": "11/29",
+     "length": 3600
+    }
+   ],
+   "facts": [
+    "成吉思汗国际机场,是一座位于蒙古国中央省的国际机场,该机场距离服务城市,蒙古国首都乌兰巴托52公里。本机场于2021年7月4日启用,并被冠以“成吉思汗国际机场”之名,而原本使用的“成吉思汗国际机场”将恢复使用“布颜特·乌卡哈国际机场”的名字。\n"
+   ],
+   "approx": [
+    "pax",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chinggis_Khaan_International_Airport"
+  },
+  {
+   "iata": "SIN",
+   "icao": "WSSS",
+   "cn": "新加坡樟宜机场",
+   "en": "Changi Airport",
+   "city": "新加坡",
+   "country": "新加坡",
+   "subregion": "东南亚",
+   "timezone": "UTC+8",
+   "opened": 1981,
+   "elevationM": 7,
+   "coord": [
+    103.98944444,
+    1.35916667
+   ],
+   "paxYear": 2025,
+   "pax": 6998.0,
+   "cargo": 208.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "02L/20R",
+     "length": 4000
+    },
+    {
+     "id": "02C/20C",
+     "length": 4000
+    },
+    {
+     "id": "02R/20L",
+     "length": 4000
+    }
+   ],
+   "facts": [
+    "新加坡樟宜机场 是新加坡的一座军民两用机场,也是新加坡最大的国际机场,座落于新加坡东区樟宜,占地13平方公里,距市中心约17.2公里。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Changi_Airport"
+  },
+  {
+   "iata": "KUL",
+   "icao": "WMKK",
+   "cn": "吉隆坡国际机场",
+   "en": "Kuala Lumpur International Airport",
+   "city": "吉隆坡",
+   "country": "马来西亚",
+   "subregion": "东南亚",
+   "timezone": "UTC+8",
+   "opened": 1998,
+   "elevationM": 21,
+   "coord": [
+    101.69805556,
+    2.74333333
+   ],
+   "paxYear": 2025,
+   "pax": 6312.2,
+   "cargo": 63.9,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "14L/32R",
+     "length": 4019
+    },
+    {
+     "id": "14R/32L",
+     "length": 4000
+    },
+    {
+     "id": "15/33",
+     "length": 3960
+    }
+   ],
+   "facts": [
+    "吉隆坡国际机场 是马来西亚最主要的国际机场之一和规模最大的机场,也是全球最繁忙机场之一。荣获Skytrax评价全球仅30间四星级机场之一的荣誉。机场位于雪兰莪州南部的雪邦,离吉隆坡约50公里。机场由马来西亚机场控股集团经营,其由马来西亚政府所持有的国库控股公司控股60%,旗下拥有包括吉隆坡机场在内的41个机场。"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport"
+  },
+  {
+   "iata": "PEN",
+   "icao": "WMKP",
+   "cn": "槟城国际机场",
+   "en": "Penang International Airport",
+   "city": "槟城",
+   "country": "马来西亚",
+   "subregion": "东南亚",
+   "timezone": "UTC+8",
+   "opened": 1935,
+   "elevationM": 3,
+   "coord": [
+    100.27686389,
+    5.29713889
+   ],
+   "paxYear": 2025,
+   "pax": 827.0,
+   "cargo": 10.3,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "04/22",
+     "length": 3354
+    }
+   ],
+   "facts": [
+    "槟城国际机场,又称槟城机场,是一座位于马来西亚槟城峇六拜的国际机场,距首府乔治市约16公里。该机场于1935年以“峇六拜国际机场”名称启用,1979年修建后改为现名,而后进行扩建工程于2012年12月31日竣工。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Penang_International_Airport"
+  },
+  {
+   "iata": "BKI",
+   "icao": "WBKK",
+   "cn": "亚庇国际机场",
+   "en": "Kota Kinabalu International Airport",
+   "city": "亚庇",
+   "country": "马来西亚",
+   "subregion": "东南亚",
+   "timezone": "UTC+8",
+   "opened": null,
+   "elevationM": 3,
+   "coord": [
+    116.04916667,
+    5.9325
+   ],
+   "paxYear": 2024,
+   "pax": 795.4,
+   "cargo": 5.4,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "02/20",
+     "length": 3780
+    }
+   ],
+   "facts": [
+    "亚庇国际机场,简称亚庇机场,位于马来西亚沙巴州亚庇市丹绒亚路甘拜园路,距离亚庇市区约为8公里。2013年旅客量达690万,是东马最繁忙的民用机场,也是马来西亚第二繁忙的机场。\n"
+   ],
+   "approx": [
+    "opened"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kota_Kinabalu_International_Airport"
+  },
+  {
+   "iata": "KCH",
+   "icao": "WBGG",
+   "cn": "古晋国际机场",
+   "en": "Kuching International Airport",
+   "city": "古晋",
+   "country": "马来西亚",
+   "subregion": "东南亚",
+   "timezone": "UTC+8",
+   "opened": 1950,
+   "elevationM": 27,
+   "coord": [
+    110.34191667,
+    1.48708333
+   ],
+   "paxYear": 2025,
+   "pax": 576.3,
+   "cargo": 4.8,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "07/25",
+     "length": 3780
+    }
+   ],
+   "facts": [
+    "古晋国际机场 是马来西亚联邦最主要的国际机场之一。位于婆罗洲砂拉越,离古晋约10公里。它是马来西亚皇家空军的基地。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kuching_International_Airport"
+  },
+  {
+   "iata": "BKK",
+   "icao": "VTBS",
+   "cn": "曼谷素万那普机场",
+   "en": "Suvarnabhumi Airport",
+   "city": "曼谷",
+   "country": "泰国",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": 2006,
+   "elevationM": 2,
+   "coord": [
+    100.75,
+    13.6925
+   ],
+   "paxYear": 2025,
+   "pax": 6290.2,
+   "cargo": 152.9,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "02R/20L",
+     "length": 3700
+    },
+    {
+     "id": "01/19",
+     "length": 4000
+    },
+    {
+     "id": "02L/20R",
+     "length": 4000
+    }
+   ],
+   "facts": [
+    "素万那普国际机场,是一座位于泰国首都曼谷以东25公里北榄府挽披县 的国际机场,占地面积约32平方公里。素万那普机场由时任泰国国王拉玛九世(普密蓬)所赐名,梵语原意为“黄金大地”。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Suvarnabhumi_Airport"
+  },
+  {
+   "iata": "DMK",
+   "icao": "VTBD",
+   "cn": "曼谷廊曼国际机场",
+   "en": "Don Mueang International Airport",
+   "city": "曼谷",
+   "country": "泰国",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": 1914,
+   "elevationM": 3,
+   "coord": [
+    100.60666667,
+    13.9125
+   ],
+   "paxYear": 2025,
+   "pax": 3165.1,
+   "cargo": 5.6,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "03L/21R",
+     "length": 3700
+    },
+    {
+     "id": "03R/21L",
+     "length": 3500
+    }
+   ],
+   "facts": [
+    "廊曼国际机场,旧名曼谷机场,是位于泰国曼谷的国际机场,于1914年3月27日启用(机场部分区域早于这个日期前启用),是东南亚的主要国际机场之一,也是泰国亚洲航空的主要机场。在素万那普机场启用之前,该机场使用的国际航空运输协会机场代码是BKK,名称为“Don Muang”。"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Don_Mueang_International_Airport"
+  },
+  {
+   "iata": "HKT",
+   "icao": "VTSP",
+   "cn": "普吉国际机场",
+   "en": "Phuket International Airport",
+   "city": "普吉",
+   "country": "泰国",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": null,
+   "elevationM": 25,
+   "coord": [
+    98.31666667,
+    8.11305556
+   ],
+   "paxYear": 2025,
+   "pax": 1747.4,
+   "cargo": 5.8,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "09/27",
+     "length": 3000
+    }
+   ],
+   "facts": [
+    "普吉国际机场 是一位于泰国普吉岛北部的机场。由于使用该机场至普吉岛度假旅游的人数众多,使得普吉国际机场的旅客吞吐量仅次于首都曼谷的素万那普机场,居全泰国第二,每年有大约1500万的旅客在此进出。普吉国际机场同时也是泰国国际航空的主机场之一。\n"
+   ],
+   "approx": [
+    "opened"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Phuket_International_Airport"
+  },
+  {
+   "iata": "CNX",
+   "icao": "VTCC",
+   "cn": "清迈国际机场",
+   "en": "Chiang Mai International Airport",
+   "city": "清迈",
+   "country": "泰国",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": 1924,
+   "elevationM": 316,
+   "coord": [
+    98.9625,
+    18.76666667
+   ],
+   "paxYear": 2025,
+   "pax": 951.7,
+   "cargo": 0.5,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "18/36",
+     "length": 3400
+    }
+   ],
+   "facts": [
+    "清迈国际机场 是一座位于泰国清迈的民用机场,是旅客前往泰国北部的重要机场,在2013年客运量超过530万人次,处理超过43,000次航班和18,000吨货物。机场对国际航班旅客征收700泰铢、国内航班旅客征收100泰铢作机场建设费。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chiang_Mai_International_Airport"
+  },
+  {
+   "iata": "SGN",
+   "icao": "VVTS",
+   "cn": "胡志明市新山一国际机场",
+   "en": "Tan Son Nhat International Airport",
+   "city": "胡志明市",
+   "country": "越南",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": null,
+   "elevationM": 10,
+   "coord": [
+    106.65194444,
+    10.81888889
+   ],
+   "paxYear": 2024,
+   "pax": 3985.9,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "07L/25R",
+     "length": 3050
+    },
+    {
+     "id": "07R/25L",
+     "length": 3828
+    }
+   ],
+   "facts": [
+    "新山一国际机场 是一个位于越南胡志明市的机场,为目前越南境内最大的机场。该机场建于法属印度支那时期,在越南战争时期曾被驻越美军改建为新山一空军基地。该机场设计年旅客吞吐量为2,500万人次。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tan_Son_Nhat_International_Airport"
+  },
+  {
+   "iata": "HAN",
+   "icao": "VVNB",
+   "cn": "河内内排国际机场",
+   "en": "Noi Bai International Airport",
+   "city": "河内",
+   "country": "越南",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": 1978,
+   "elevationM": 12,
+   "coord": [
+    105.80305556,
+    21.21388889
+   ],
+   "paxYear": 2019,
+   "pax": 2930.5,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "11L/29R",
+     "length": 3200
+    },
+    {
+     "id": "11R/29L",
+     "length": 3800
+    }
+   ],
+   "facts": [
+    "内排国际机场 是一座位于越南首都河内市内排社的国际机场,该国际机场为越南北部之最大机场,也是仅次于新山一机场越南第二繁忙的机场。其距离河内市中心约45公里,车程约35至40分钟。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Noi_Bai_International_Airport"
+  },
+  {
+   "iata": "DAD",
+   "icao": "VVDN",
+   "cn": "岘港国际机场",
+   "en": "Da Nang International Airport",
+   "city": "岘港",
+   "country": "越南",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": null,
+   "elevationM": 10,
+   "coord": [
+    108.19944,
+    16.04389
+   ],
+   "paxYear": 2019,
+   "pax": 1554.4,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "17L/35R",
+     "length": 3500
+    },
+    {
+     "id": "17R/35L",
+     "length": 3048
+    }
+   ],
+   "facts": [
+    "岘港国际机场 是在岘港市和强坊的国际机场,是越南第三大的机场。2016年此机场服务旅次达8,783,428人。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Da_Nang_International_Airport"
+  },
+  {
+   "iata": "CXR",
+   "icao": "VVCR",
+   "cn": "芽庄金兰国际机场",
+   "en": "Cam Ranh International Airport",
+   "city": "芽庄",
+   "country": "越南",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": 2004,
+   "elevationM": 12,
+   "coord": [
+    109.21944444,
+    11.99805556
+   ],
+   "paxYear": 2019,
+   "pax": 974.7,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "02L/20R",
+     "length": 3048
+    },
+    {
+     "id": "02R/20L",
+     "length": 3048
+    }
+   ],
+   "facts": [
+    "金兰国际机场 是一座位于越南庆和省金兰市的国际机场,乃越南第五大的机场。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cam_Ranh_International_Airport"
+  },
+  {
+   "iata": "MNL",
+   "icao": "RPLL",
+   "cn": "马尼拉尼诺伊·阿基诺国际机场",
+   "en": "Ninoy Aquino International Airport",
+   "city": "马尼拉",
+   "country": "菲律宾",
+   "subregion": "东南亚",
+   "timezone": "UTC+8",
+   "opened": 1948,
+   "elevationM": 23,
+   "coord": [
+    121.01972222,
+    14.50833333
+   ],
+   "paxYear": 2024,
+   "pax": 5035.6,
+   "cargo": 61.6,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "06/24",
+     "length": 3514
+    },
+    {
+     "id": "13/31",
+     "length": 2249
+    }
+   ],
+   "facts": [
+    "尼诺伊·阿基诺国际机场 是菲律宾最主要的国际机场,服务马尼拉及其周边地区。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ninoy_Aquino_International_Airport"
+  },
+  {
+   "iata": "CEB",
+   "icao": "RPVM",
+   "cn": "麦克坦-宿务国际机场",
+   "en": "Mactan–Cebu International Airport",
+   "city": "宿务",
+   "country": "菲律宾",
+   "subregion": "东南亚",
+   "timezone": "UTC+8",
+   "opened": 1966,
+   "elevationM": 9,
+   "coord": [
+    123.97888889,
+    10.30722222
+   ],
+   "paxYear": 2025,
+   "pax": 1160.4,
+   "cargo": 7.7,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "04R/22L",
+     "length": 3310
+    },
+    {
+     "id": "04L/22R",
+     "length": 2560
+    }
+   ],
+   "facts": [
+    "麦克坦-宿务国际机场 是菲律宾米沙鄢群岛中一个主要的国际机场。机场占地797公顷,客运大楼可客纳450万名旅客。机场的流量正不断上升,现时每星期有602班航班,每日运送10,223名旅客。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mactan–Cebu_International_Airport"
+  },
+  {
+   "iata": "CRK",
+   "icao": "RPLC",
+   "cn": "克拉克国际机场",
+   "en": "Clark International Airport",
+   "city": "克拉克",
+   "country": "菲律宾",
+   "subregion": "东南亚",
+   "timezone": "UTC+8",
+   "opened": 1996,
+   "elevationM": 148,
+   "coord": [
+    120.55972222,
+    15.18583333
+   ],
+   "paxYear": 2024,
+   "pax": 240.0,
+   "cargo": 5.8,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "02/20",
+     "length": 3200
+    }
+   ],
+   "facts": [
+    "克拉克国际机场,又称马嘉柏臬国际机场,是一位于菲律宾邦板牙省安赫莱斯市克拉克自由港区的机场,距离马尼拉约85公里。在1991年之前,该机场曾是美国空军的海外基地之一。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Clark_International_Airport"
+  },
+  {
+   "iata": "CGK",
+   "icao": "WIII",
+   "cn": "雅加达苏加诺-哈达国际机场",
+   "en": "Soekarno–Hatta International Airport",
+   "city": "雅加达",
+   "country": "印度尼西亚",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": 1985,
+   "elevationM": 10,
+   "coord": [
+    106.65583333,
+    -6.12555556
+   ],
+   "paxYear": 2023,
+   "pax": 4908.1,
+   "cargo": 57.9,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "07R/25L",
+     "length": 3660
+    },
+    {
+     "id": "07L/25R",
+     "length": 3600
+    },
+    {
+     "id": "06/24",
+     "length": 3000
+    }
+   ],
+   "facts": [
+    "苏加诺-哈达国际机场 位于印尼雅加达以西20公里,于1985年5月1日开始营运,名字来源于印尼开国总统苏加诺和副总统哈达。机场建筑以印尼王宫为范本。印尼鹰航公司以该机场作为营运枢纽,该机场有许多国际航空在此设站,也成为亚洲交通枢纽之一。2008年被列为全世界第8个最有特色的机场,2013年被列为全世界第10个繁忙机场。"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Soekarno–Hatta_International_Airport"
+  },
+  {
+   "iata": "DPS",
+   "icao": "WADD",
+   "cn": "登巴萨伍拉·赖国际机场",
+   "en": "Ngurah Rai International Airport",
+   "city": "登巴萨",
+   "country": "印度尼西亚",
+   "subregion": "东南亚",
+   "timezone": "UTC+8",
+   "opened": 1931,
+   "elevationM": 4,
+   "coord": [
+    115.1675,
+    -8.74805556
+   ],
+   "paxYear": 2024,
+   "pax": 2393.1,
+   "cargo": 7.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "09/27",
+     "length": 3000
+    }
+   ],
+   "facts": [
+    "伍拉·赖国际机场 是位于印尼巴厘岛南部的机场,为巴厘岛唯一的国际机场,休闲胜地库塔就位在其北方2.5公里处,距离巴厘岛首府登巴萨则约13公里。始建于1931年,1968年以纪念印尼国家英雄伍拉·赖命名至今。该机场是印尼第三繁忙的国际机场,前二为首都雅加达的苏加诺－哈达国际机场和泗水的朱安达国际机场。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ngurah_Rai_International_Airport"
+  },
+  {
+   "iata": "SUB",
+   "icao": "WARR",
+   "cn": "泗水朱安达国际机场",
+   "en": "Juanda International Airport",
+   "city": "泗水",
+   "country": "印度尼西亚",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": 1964,
+   "elevationM": 3,
+   "coord": [
+    112.78694444,
+    -7.37972222
+   ],
+   "paxYear": 2024,
+   "pax": 1403.3,
+   "cargo": 8.1,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "10/28",
+     "length": 3000
+    }
+   ],
+   "facts": [
+    "朱安达国际机场 位于印度尼西亚泗水附近的诗都阿佐,是该国第二大机场,以该国最后一任专职总理朱安达的名字命名。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Juanda_International_Airport"
+  },
+  {
+   "iata": "KNO",
+   "icao": "WIMM",
+   "cn": "棉兰瓜拉纳穆国际机场",
+   "en": "Kualanamu International Airport",
+   "city": "棉兰",
+   "country": "印度尼西亚",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": 2013,
+   "elevationM": 7,
+   "coord": [
+    98.88527778,
+    3.64222222
+   ],
+   "paxYear": 2025,
+   "pax": 697.7,
+   "cargo": 6.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "05/23",
+     "length": 3750
+    }
+   ],
+   "facts": [
+    "瓜拉纳穆国际机场 位于印尼北苏门答腊省瓜拉纳穆的国际机场,离棉兰市39公里,以取代棉兰波洛尼亚国际机场。机场地点前身是油椰子种植场。这机场是继雅加达苏加诺－哈达国际机场后印尼第二大机场,期望成为印尼西部和苏门答腊新的国际转运中心。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kualanamu_International_Airport"
+  },
+  {
+   "iata": "UPG",
+   "icao": "WAAA",
+   "cn": "望加锡苏丹哈山努丁国际机场",
+   "en": "Sultan Hasanuddin International Airport",
+   "city": "望加锡",
+   "country": "印度尼西亚",
+   "subregion": "东南亚",
+   "timezone": "UTC+8",
+   "opened": 1937,
+   "elevationM": 14,
+   "coord": [
+    119.55417,
+    -5.06167
+   ],
+   "paxYear": 2024,
+   "pax": 971.3,
+   "cargo": 9.6,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "13/31",
+     "length": 2500
+    },
+    {
+     "id": "03/21",
+     "length": 3202
+    }
+   ],
+   "facts": [
+    "苏丹哈山努丁国际机场 是印度尼西亚南苏拉威西省省会望加锡市的一座国际机场,坐落距望加锡市中心东北20公里的马罗斯县曼代镇境内,印尼机场管理局第一机场经营公司负责机场的运营和管理。苏丹哈山努丁国际机场是进出印度尼西亚东部地区的主要空中门户,也是印尼东部地区的枢纽机场。"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sultan_Hasanuddin_International_Airport"
+  },
+  {
+   "iata": "PNH",
+   "icao": "VDPP",
+   "cn": "金边国际机场",
+   "en": "Phnom Penh International Airport",
+   "city": "金边",
+   "country": "柬埔寨",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": 1959,
+   "elevationM": 12,
+   "coord": [
+    104.84388889,
+    11.54638889
+   ],
+   "paxYear": 2024,
+   "pax": 474.6,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "05/23",
+     "length": 3000
+    }
+   ],
+   "facts": [
+    "金边国际机场,原名为波成东飞行场,是柬埔寨首都金边一座已关闭的民用机场,亦曾是柬埔寨主要国际机场,于1924年启用,2025年9月9日起被新建的德崇国际机场取代。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Phnom_Penh_International_Airport"
+  },
+  {
+   "iata": "SAI",
+   "icao": "VDSA",
+   "cn": "暹粒吴哥国际机场",
+   "en": "Siem Reap–Angkor International Airport",
+   "city": "暹粒",
+   "country": "柬埔寨",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": 2023,
+   "elevationM": null,
+   "coord": [
+    104.22083333,
+    13.37527778
+   ],
+   "terminals": [],
+   "runways": [
+    {
+     "id": "05/23",
+     "length": 3605
+    }
+   ],
+   "facts": [
+    "暹粒吴哥国际机场 是柬埔寨暹粒省索尼贡县的一个国际机场。机场位于Damdek东北约18公里,吴哥窟以东约40公里及暹粒以东向50公里。该机场也是柬埔寨第二大的机场。暹粒吴哥国际机场总面积达到700公顷,并设有3600米长的跑道。"
+   ],
+   "approx": [
+    "elevationM",
+    "pax",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Siem_Reap–Angkor_International_Airport"
+  },
+  {
+   "iata": "VTE",
+   "icao": "VLVT",
+   "cn": "万象瓦岱国际机场",
+   "en": "Wattay International Airport",
+   "city": "万象",
+   "country": "老挝",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": 1930,
+   "elevationM": 172,
+   "coord": [
+    102.56333333,
+    17.98833333
+   ],
+   "terminals": [],
+   "runways": [
+    {
+     "id": "13/31",
+     "length": 3000
+    }
+   ],
+   "facts": [
+    "瓦岱国际机场 是位于老挝首都万象的一座国际机场。瓦岱国际机场为军民合用机场,由老挝军方拥有并由外援的日本公司兴建,而老挝民航局亦于机场内办公。老挝航空驻场于该机场。\n"
+   ],
+   "approx": [
+    "pax",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Wattay_International_Airport"
+  },
+  {
+   "iata": "LPQ",
+   "icao": "VLLB",
+   "cn": "琅勃拉邦国际机场",
+   "en": "Luang Prabang International Airport",
+   "city": "琅勃拉邦",
+   "country": "老挝",
+   "subregion": "东南亚",
+   "timezone": "UTC+7",
+   "opened": null,
+   "elevationM": 291,
+   "coord": [
+    102.16083333,
+    19.89722222
+   ],
+   "terminals": [],
+   "runways": [
+    {
+     "id": "05/23",
+     "length": 2500
+    }
+   ],
+   "facts": [
+    "琅勃拉邦国际机场 是老挝第四大城市琅勃拉邦的一座民用机场,也是老挝第二大国际机场。\n"
+   ],
+   "approx": [
+    "opened",
+    "pax",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Luang_Prabang_International_Airport"
+  },
+  {
+   "iata": "RGN",
+   "icao": "VYYY",
+   "cn": "仰光国际机场",
+   "en": "Yangon International Airport",
+   "city": "仰光",
+   "country": "缅甸",
+   "subregion": "东南亚",
+   "timezone": "UTC+6:30",
+   "opened": 1947,
+   "elevationM": 33,
+   "coord": [
+    96.13305556,
+    16.90722222
+   ],
+   "paxYear": 2018,
+   "pax": 610.5,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "03/21",
+     "length": 3414
+    }
+   ],
+   "facts": [
+    "仰光国际机场 位于仰光,是缅甸主要和最繁忙的国际机场。机场位于仰光市中心以北15公里的明加拉顿镇区。目前机场拥有三座航厦,其中第一航厦、第二航厦为国际线航厦;第三航厦为国内线航厦。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Yangon_International_Airport"
+  },
+  {
+   "iata": "BWN",
+   "icao": "WBSB",
+   "cn": "文莱国际机场",
+   "en": "Brunei International Airport",
+   "city": "斯里巴加湾市",
+   "country": "文莱",
+   "subregion": "东南亚",
+   "timezone": "UTC+8",
+   "opened": 1974,
+   "elevationM": 22,
+   "coord": [
+    114.93361111,
+    4.94527778
+   ],
+   "terminals": [],
+   "runways": [
+    {
+     "id": "03/21",
+     "length": 3685
+    }
+   ],
+   "facts": [
+    "文莱国际机场 是一座位于文莱的民用国际机场,是全国最主要的机场。该机场是文莱皇家航空的枢纽机场,而文莱皇家空军的基地林巴空军基地 也在该机场区域内。该机场的主要航线来往于亚洲和大洋洲之间。\n"
+   ],
+   "approx": [
+    "pax",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Brunei_International_Airport"
+  },
+  {
+   "iata": "DIL",
+   "icao": "WPDL",
+   "cn": "帝力尼古劳·洛巴托总统国际机场",
+   "en": "Presidente Nicolau Lobato International Airport",
+   "city": "帝力",
+   "country": "东帝汶",
+   "subregion": "东南亚",
+   "timezone": "UTC+9",
+   "opened": null,
+   "elevationM": 8,
+   "coord": [
+    125.52472222,
+    -8.54638889
+   ],
+   "terminals": [],
+   "runways": [
+    {
+     "id": "08/26",
+     "length": 1850
+    }
+   ],
+   "facts": [
+    "尼古劳·洛巴托总统国际机场,之前称科摩罗国际机场,机场位于东帝汶帝力,以东帝汶国家英雄尼古劳·洛巴托命名,除此之外帝力部分道路与总统府也使用其名字做为纪念。\n"
+   ],
+   "approx": [
+    "opened",
+    "pax",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Presidente_Nicolau_Lobato_International_Airport"
+  },
+  {
+   "iata": "SVO",
+   "icao": "UUEE",
+   "cn": "莫斯科谢列梅捷沃国际机场",
+   "en": "Sheremetyevo International Airport",
+   "city": "莫斯科",
+   "country": "俄罗斯",
+   "subregion": "北亚",
+   "timezone": "UTC+3",
+   "opened": 1959,
+   "elevationM": 192,
+   "coord": [
+    37.41472222,
+    55.97277778
+   ],
+   "paxYear": 2025,
+   "pax": 4350.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "06R/24L",
+     "length": 3700
+    },
+    {
+     "id": "06C/24C",
+     "length": 3550
+    },
+    {
+     "id": "06L/24R",
+     "length": 3200
+    }
+   ],
+   "facts": [
+    "谢列梅捷沃普希金国际机场 是服务俄国首都莫斯科的民用机场,位于莫斯科州希姆基,距离莫斯科市中心西北方29公里(18英里),为俄罗斯航空的枢纽机场,也是俄罗斯第二大机场,仅次于多莫杰多沃国际机场。此机场在2010年共服务了约1,933万名乘客及184,488起降架次。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sheremetyevo_International_Airport"
+  },
+  {
+   "iata": "DME",
+   "icao": "UUDD",
+   "cn": "莫斯科多莫杰多沃机场",
+   "en": "Moscow Domodedovo Airport",
+   "city": "莫斯科",
+   "country": "俄罗斯",
+   "subregion": "北亚",
+   "timezone": "UTC+3",
+   "opened": 1962,
+   "elevationM": 179,
+   "coord": [
+    37.90611111,
+    55.40861111
+   ],
+   "terminals": [],
+   "runways": [
+    {
+     "id": "14L/32R",
+     "length": 3800
+    },
+    {
+     "id": "14C/32C",
+     "length": 3794
+    },
+    {
+     "id": "14R/32L",
+     "length": 3500
+    }
+   ],
+   "facts": [
+    "多莫杰多沃国际机场,正式名称为罗蒙诺索夫多莫杰多沃国际机场,是一坐位于俄罗斯莫斯科的民用国际机场。本机场是俄罗斯最大的机场,也是S7航空公司及VIM航空的枢杻港。在三个莫斯科机场中,多莫杰多沃机场为最重要的机场,其余两个机场为谢列梅捷沃国际机场和伏努科沃国际机场。\n"
+   ],
+   "approx": [
+    "pax",
+    "cargo",
+    "paxYear"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Moscow_Domodedovo_Airport"
+  },
+  {
+   "iata": "LED",
+   "icao": "ULLI",
+   "cn": "圣彼得堡普尔科沃机场",
+   "en": "Pulkovo Airport",
+   "city": "圣彼得堡",
+   "country": "俄罗斯",
+   "subregion": "北亚",
+   "timezone": "UTC+3",
+   "opened": null,
+   "elevationM": 24,
+   "coord": [
+    30.2625,
+    59.80027778
+   ],
+   "paxYear": 2022,
+   "pax": 1814.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "10R/28L",
+     "length": 3780
+    },
+    {
+     "id": "10L/28R",
+     "length": 3397
+    }
+   ],
+   "facts": [
+    "普尔科沃机场 是服务俄罗斯圣彼得堡的国际机场,原本由两座分别服务国内航线和国际航线的航站楼组成,2014新航站楼建成后,两座旧航站楼全部关闭。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pulkovo_Airport"
+  },
+  {
+   "iata": "OVB",
+   "icao": "UNNT",
+   "cn": "新西伯利亚托尔马切沃机场",
+   "en": "Tolmachevo Airport",
+   "city": "新西伯利亚",
+   "country": "俄罗斯",
+   "subregion": "北亚",
+   "timezone": "UTC+7",
+   "opened": null,
+   "elevationM": 111,
+   "coord": [
+    82.65055556,
+    55.0125
+   ],
+   "paxYear": 2020,
+   "pax": 463.4,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "07/25",
+     "length": 3600
+    },
+    {
+     "id": "16/34",
+     "length": 3600
+    }
+   ],
+   "facts": [
+    "托尔马切沃机场 座落于俄罗斯鄂毕,距离该国第三大城市、西伯利亚的工业及科技中心新西伯利亚约16公里,是西伯利亚航空的枢纽机场。机场于1957年7月12日启用,首个载客飞行航班由图-154飞往莫斯科。1992年以前,该机场一直由托尔马切沃联合航空企业和苏联民用航空局所管理。"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tolmachevo_Airport"
+  },
+  {
+   "iata": "SVX",
+   "icao": "USSS",
+   "cn": "叶卡捷琳堡科利佐沃国际机场",
+   "en": "Koltsovo International Airport",
+   "city": "叶卡捷琳堡",
+   "country": "俄罗斯",
+   "subregion": "北亚",
+   "timezone": "UTC+5",
+   "opened": null,
+   "elevationM": 233,
+   "coord": [
+    60.80361111,
+    56.74138889
+   ],
+   "paxYear": 2018,
+   "pax": 595.4,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "08R/26L",
+     "length": 3026
+    },
+    {
+     "id": "08L/26R",
+     "length": 3004
+    }
+   ],
+   "facts": [
+    "科利佐沃国际机场 是一座位于俄罗斯联邦斯维尔德洛夫斯克州首府叶卡捷琳堡东南方16公里处的国际机场。该机场为俄线航空、乌拉尔航空的枢纽所在。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Koltsovo_International_Airport"
+  },
+  {
+   "iata": "VVO",
+   "icao": "UHWW",
+   "cn": "符拉迪沃斯托克国际机场",
+   "en": "Vladivostok International Airport",
+   "city": "符拉迪沃斯托克",
+   "country": "俄罗斯",
+   "subregion": "北亚",
+   "timezone": "UTC+10",
+   "opened": 1932,
+   "elevationM": 14,
+   "coord": [
+    132.15138889,
+    43.39916667
+   ],
+   "paxYear": 2018,
+   "pax": 263.4,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "06/24",
+     "length": 973
+    },
+    {
+     "id": "07R/25L",
+     "length": 3500
+    },
+    {
+     "id": "07L/25R",
+     "length": 3500
+    },
+    {
+     "id": "16/34",
+     "length": 602
+    }
+   ],
+   "facts": [
+    "符拉迪沃斯托克国际机场,中文通称海参崴国际机场,是一座位于俄罗斯远东城市海参崴(“符拉迪沃斯托克”)郊外的民用机场,于1930年代初启用。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Vladivostok_International_Airport"
+  },
+  {
+   "iata": "KHV",
+   "icao": "UHHH",
+   "cn": "哈巴罗夫斯克机场",
+   "en": "Khabarovsk Novy Airport",
+   "city": "哈巴罗夫斯克",
+   "country": "俄罗斯",
+   "subregion": "北亚",
+   "timezone": "UTC+10",
+   "opened": null,
+   "elevationM": 74,
+   "coord": [
+    135.18833333,
+    48.52805556
+   ],
+   "paxYear": 2018,
+   "pax": 213.4,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "05R/23L",
+     "length": 4000
+    },
+    {
+     "id": "05L/23R",
+     "length": 3500
+    }
+   ],
+   "facts": [
+    "新哈巴罗夫斯克涅韦尔斯科伊国际机场,简称“哈巴罗夫斯克新机场”或“哈巴罗夫斯克诺维机场”(Хабаровск-Новый),中文通称伯力机场,是一座位于俄罗斯远东哈巴罗夫斯克边疆区首府哈巴罗夫斯克(伯力)的机场,现址始建于1953年,客运大楼亦于1954年竣工,1970年开办首条国际包机航线。"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Khabarovsk_Novy_Airport"
+  },
+  {
+   "iata": "UUS",
+   "icao": "UHSS",
+   "cn": "南萨哈林斯克机场",
+   "en": "Yuzhno-Sakhalinsk Airport",
+   "city": "南萨哈林斯克",
+   "country": "俄罗斯",
+   "subregion": "北亚",
+   "timezone": "UTC+11",
+   "opened": null,
+   "elevationM": 18,
+   "coord": [
+    142.72194444,
+    46.88694444
+   ],
+   "paxYear": 2021,
+   "pax": 107.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "01/19",
+     "length": 3400
+    }
+   ],
+   "facts": [
+    "南萨哈林斯克机场 是一座位于俄罗斯库页岛南萨哈林斯克的国际机场,为萨哈林地区最大的机场。在1945年建成,当时是一座空军基地(名为“大泽机场”)。机场内有一条长3,400米的跑道、一座客运大楼、两个货运站和16个停机坪。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Yuzhno-Sakhalinsk_Airport"
+  },
+  {
+   "iata": "IKT",
+   "icao": "UIII",
+   "cn": "伊尔库茨克国际机场",
+   "en": "International Airport Irkutsk",
+   "city": "伊尔库茨克",
+   "country": "俄罗斯",
+   "subregion": "北亚",
+   "timezone": "UTC+8",
+   "opened": null,
+   "elevationM": 511,
+   "coord": [
+    104.38888889,
+    52.26805556
+   ],
+   "paxYear": 2018,
+   "pax": 221.3,
+   "cargo": 3.2,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "12/30",
+     "length": 3564
+    }
+   ],
+   "facts": [
+    "伊尔库茨克国际机场 是俄罗斯伊尔库茨克的一座国际机场,位于伊尔库茨克市中心以东约4公里处,是俄罗斯重要的区域性枢纽机场。该机场全新的国际及国内航站楼分别于2006年和2009年竣工。在此之前,国际和国内出发的旅客均使用一座建于20世纪60年代的航站楼,而国内抵达的旅客则使用在一旁的拱棚建筑。\n"
+   ],
+   "approx": [
+    "opened"
+   ],
+   "source": "https://en.wikipedia.org/wiki/International_Airport_Irkutsk"
+  },
+  {
+   "iata": "KJA",
+   "icao": "UNKL",
+   "cn": "克拉斯诺亚尔斯克国际机场",
+   "en": "Krasnoyarsk International Airport",
+   "city": "克拉斯诺亚尔斯克",
+   "country": "俄罗斯",
+   "subregion": "北亚",
+   "timezone": "UTC+7",
+   "opened": null,
+   "elevationM": 287,
+   "coord": [
+    92.49333333,
+    56.17166667
+   ],
+   "paxYear": 2018,
+   "pax": 258.8,
+   "cargo": 1.7,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "11/29",
+     "length": 3700
+    }
+   ],
+   "facts": [
+    "克拉斯诺亚尔斯克赫沃罗斯托夫斯基国际机场,旧称叶梅利亚诺沃国际机场,是一座位于俄罗斯西伯利亚克拉斯诺亚尔斯克边疆区叶梅利亚诺沃区的国际机场,以歌剧唱家德米特里·赫沃罗斯托夫斯基命名,服务该边疆区首府克拉斯诺亚尔斯克。\n"
+   ],
+   "approx": [
+    "opened"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Krasnoyarsk_International_Airport"
+  },
+  {
+   "iata": "UUD",
+   "icao": "UIUU",
+   "cn": "乌兰乌德贝加尔国际机场",
+   "en": "Baikal International Airport",
+   "city": "乌兰乌德",
+   "country": "俄罗斯",
+   "subregion": "北亚",
+   "timezone": "UTC+8",
+   "opened": null,
+   "elevationM": null,
+   "coord": [
+    107.44027778,
+    51.8075
+   ],
+   "terminals": [],
+   "runways": [
+    {
+     "id": "08/26",
+     "length": 3400
+    }
+   ],
+   "facts": [
+    "贝加尔国际机场,旧名乌兰乌德机场,IATA代码:UUD;ICAO代码:UIUU,是一座位于俄罗斯布里亚特共和国乌兰乌德以西12千米(7.5英里)的国际机场。该机场有两座航厦,设有海关及边检设施,每小时可接待400名旅客。该机场2021年的客流量有54万人次,营运飞往20多个俄罗斯国内及国际目的地的定期航班。"
+   ],
+   "approx": [
+    "opened",
+    "elevationM",
+    "pax",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Baikal_International_Airport"
+  },
+  {
+   "iata": "ALA",
+   "icao": "UAAA",
+   "cn": "阿拉木图国际机场",
+   "en": "Almaty International Airport",
+   "city": "阿拉木图",
+   "country": "哈萨克斯坦",
+   "subregion": "中亚",
+   "timezone": "UTC+5",
+   "opened": null,
+   "elevationM": 681,
+   "coord": [
+    77.04472222,
+    43.35527778
+   ],
+   "paxYear": 2024,
+   "pax": 1142.7,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "05R/23L",
+     "length": 4400
+    },
+    {
+     "id": "05L/23R",
+     "length": 4500
+    }
+   ],
+   "facts": [
+    "阿拉木图国际机场 位于哈萨克斯坦最大城市阿拉木图,是该国最大的机场。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Almaty_International_Airport"
+  },
+  {
+   "iata": "NQZ",
+   "icao": "UACC",
+   "cn": "阿斯塔纳努尔苏丹·纳扎尔巴耶夫国际机场",
+   "en": "Nursultan Nazarbayev International Airport",
+   "city": "阿斯塔纳",
+   "country": "哈萨克斯坦",
+   "subregion": "中亚",
+   "timezone": "UTC+5",
+   "opened": 1931,
+   "elevationM": 355,
+   "coord": [
+    71.46694444,
+    51.02194444
+   ],
+   "paxYear": 2024,
+   "pax": 831.5,
+   "cargo": 4.1,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "04/22",
+     "length": 3500
+    }
+   ],
+   "facts": [
+    "努尔苏丹·纳扎尔巴耶夫国际机场 是哈萨克斯坦共和国首都阿斯塔纳东南16.7千米(10.4英里)的国际机场。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev_International_Airport"
+  },
+  {
+   "iata": "TAS",
+   "icao": "UZTT",
+   "cn": "塔什干国际机场",
+   "en": "Tashkent International Airport",
+   "city": "塔什干",
+   "country": "乌兹别克斯坦",
+   "subregion": "中亚",
+   "timezone": "UTC+5",
+   "opened": null,
+   "elevationM": 432,
+   "coord": [
+    69.28111111,
+    41.25777778
+   ],
+   "paxYear": 2025,
+   "pax": 998.6,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "08L/26R",
+     "length": 4000
+    },
+    {
+     "id": "08R/26L",
+     "length": 3905
+    }
+   ],
+   "facts": [
+    "塔什干国际机场 是一座位于中亚国家乌兹别克首都塔什干的国际机场。该机场是乌兹别克最重要的航空港,以及中亚最繁忙的航空港。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tashkent_International_Airport"
+  },
+  {
+   "iata": "SKD",
+   "icao": "UZSS",
+   "cn": "撒马尔罕国际机场",
+   "en": "Samarkand International Airport",
+   "city": "撒马尔罕",
+   "country": "乌兹别克斯坦",
+   "subregion": "中亚",
+   "timezone": "UTC+5",
+   "opened": 1967,
+   "elevationM": 678,
+   "coord": [
+    66.98388889,
+    39.70055556
+   ],
+   "paxYear": 2025,
+   "pax": 152.1,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "09/27",
+     "length": 3100
+    }
+   ],
+   "facts": [
+    "撒马尔罕国际机场 (IATA代码:SKD;ICAO代码:UZSS) 是一个位于乌兹别克撒马尔罕的国际机场,其民航业务为乌兹别克境内国内线,以及独联体之间的区域性国际线。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Samarkand_International_Airport"
+  },
+  {
+   "iata": "FRU",
+   "icao": "UCFM",
+   "cn": "比什凯克玛纳斯国际机场",
+   "en": "Manas International Airport",
+   "city": "比什凯克",
+   "country": "吉尔吉斯斯坦",
+   "subregion": "中亚",
+   "timezone": "UTC+6",
+   "opened": null,
+   "elevationM": 637,
+   "coord": [
+    74.47638889,
+    43.06111111
+   ],
+   "paxYear": 2017,
+   "pax": 358.6,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "07/25",
+     "length": 4204
+    }
+   ],
+   "facts": [
+    "玛纳斯国际机场,是一座位于吉尔吉斯斯坦首都比什凯克西北25公里处的国际机场,以柯尔克孜族(吉尔吉斯族)的史诗英雄玛纳斯命名。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Manas_International_Airport"
+  },
+  {
+   "iata": "DYU",
+   "icao": "UTDD",
+   "cn": "杜尚别国际机场",
+   "en": "Dushanbe International Airport",
+   "city": "杜尚别",
+   "country": "塔吉克斯坦",
+   "subregion": "中亚",
+   "timezone": "UTC+5",
+   "opened": null,
+   "elevationM": 785,
+   "coord": [
+    68.81806,
+    38.535
+   ],
+   "paxYear": 2025,
+   "pax": 216.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "09/27",
+     "length": 3112
+    }
+   ],
+   "facts": [
+    "杜尚别国际机场 是塔吉克斯坦规模最大的一座国际机场,位于该国首都杜尚别,在1929年11月正式建成通航。塔吉克航空和索蒙航空的枢纽机场设于此,塔吉克斯坦航空的总部亦设于此。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dushanbe_International_Airport"
+  },
+  {
+   "iata": "ASB",
+   "icao": "UTAA",
+   "cn": "阿什哈巴德国际机场",
+   "en": "Ashgabat International Airport",
+   "city": "阿什哈巴德",
+   "country": "土库曼斯坦",
+   "subregion": "中亚",
+   "timezone": "UTC+5",
+   "opened": null,
+   "elevationM": 211,
+   "coord": [
+    58.36083333,
+    37.98694444
+   ],
+   "paxYear": 2016,
+   "pax": 130.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "11L/29R",
+     "length": 3800
+    },
+    {
+     "id": "11R/29L",
+     "length": 3800
+    }
+   ],
+   "facts": [
+    "阿什哈巴德机场,前称萨帕尔穆拉特·土库曼巴希国际机场,是土库曼斯坦三个国际机场之一,位于首都阿什哈巴德西北部约10公里。新航厦于2016年9月17日启用。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ashgabat_International_Airport"
+  },
+  {
+   "iata": "IST",
+   "icao": "LTFM",
+   "cn": "伊斯坦布尔机场",
+   "en": "Istanbul Airport",
+   "city": "伊斯坦布尔",
+   "country": "土耳其",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": 2018,
+   "elevationM": 99,
+   "coord": [
+    28.72777778,
+    41.26222222
+   ],
+   "paxYear": 2025,
+   "pax": 9000.0,
+   "cargo": 208.6,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "16L/34R",
+     "length": 3750
+    },
+    {
+     "id": "16R/34L",
+     "length": 3750
+    },
+    {
+     "id": "17L/35R",
+     "length": 4100
+    },
+    {
+     "id": "17R/35L",
+     "length": 4100
+    },
+    {
+     "id": "18/36",
+     "length": 3060
+    },
+    {
+     "id": "09/27",
+     "length": 2819
+    }
+   ],
+   "facts": [
+    "伊斯坦布尔机场,原称伊斯坦布尔新机场,是土耳其最大城市伊斯坦布尔主要的联外国际机场,亦是来往欧洲、亚洲及非州的重要航空中转站之一,位于伊斯坦布尔欧洲一方中北部的阿尔纳武特柯伊(Arnavutköy),于2018年10月29日土耳其国庆日局部启用。"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Istanbul_Airport"
+  },
+  {
+   "iata": "SAW",
+   "icao": "LTFJ",
+   "cn": "伊斯坦布尔萨比哈·格克琴国际机场",
+   "en": "Sabiha Gökçen International Airport",
+   "city": "伊斯坦布尔",
+   "country": "土耳其",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": 2001,
+   "elevationM": 95,
+   "coord": [
+    29.30916667,
+    40.89833333
+   ],
+   "paxYear": 2025,
+   "pax": 4600.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "06L/24R",
+     "length": 3000
+    },
+    {
+     "id": "06R/24L",
+     "length": 3500
+    }
+   ],
+   "facts": [
+    "伊斯坦布尔萨比哈·格克琴国际机场 是土耳其最大城市伊斯坦布尔的第二座国际机场,由于位于欧洲侧的阿塔图尔克国际机场不敷使用,土耳其政府才兴建了这座位于亚洲侧安纳托利亚的机场,以作为阿塔图尔克机场的辅助机场,以该国出生的世界上第一位女性飞行员萨比哈·格克琴的名字命名。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sabiha_Gökçen_International_Airport"
+  },
+  {
+   "iata": "ESB",
+   "icao": "LTAC",
+   "cn": "安卡拉埃森博阿国际机场",
+   "en": "Ankara Esenboğa Airport",
+   "city": "安卡拉",
+   "country": "土耳其",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": 1955,
+   "elevationM": 953,
+   "coord": [
+    32.995,
+    40.12805556
+   ],
+   "paxYear": 2025,
+   "pax": 3000.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "03C/21C",
+     "length": 3750
+    },
+    {
+     "id": "03L/21R",
+     "length": 3400
+    },
+    {
+     "id": "03R/21L",
+     "length": null
+    }
+   ],
+   "facts": [
+    "埃森博阿国际机场 是土耳其共和国首都安卡拉的国际机场,位于埃森博阿村。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ankara_Esenboğa_Airport"
+  },
+  {
+   "iata": "AYT",
+   "icao": "LTAI",
+   "cn": "安塔利亚机场",
+   "en": "Antalya Airport",
+   "city": "安塔利亚",
+   "country": "土耳其",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": 1960,
+   "elevationM": 54,
+   "coord": [
+    30.79277778,
+    36.90027778
+   ],
+   "paxYear": 2025,
+   "pax": 8200.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "18L/36R",
+     "length": 3400
+    },
+    {
+     "id": "18C/36C",
+     "length": 3400
+    },
+    {
+     "id": "18R/36L",
+     "length": 2990
+    }
+   ],
+   "facts": [
+    "安塔利亚机场 是土耳其地中海沿岸主要旅游胜地安塔利亚的一座大型的现代化国际机场,位于安塔利亚东北,距离市中心约13公里(8.1英里)。 机场的落成可以满足每年夏天数以百万计的到土耳其地中海海滩观光度假的游客,2008年机场共接待了近1900万旅客,其中超过1600万是国际旅客。"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Antalya_Airport"
+  },
+  {
+   "iata": "DXB",
+   "icao": "OMDB",
+   "cn": "迪拜国际机场",
+   "en": "Dubai International Airport",
+   "city": "迪拜",
+   "country": "阿联酋",
+   "subregion": "西亚",
+   "timezone": "UTC+4",
+   "opened": 1960,
+   "elevationM": 19,
+   "coord": [
+    55.36444444,
+    25.25277778
+   ],
+   "paxYear": 2025,
+   "pax": 9520.0,
+   "cargo": 220.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "12L/30R",
+     "length": 4351
+    },
+    {
+     "id": "12R/30L",
+     "length": 4447
+    }
+   ],
+   "facts": [
+    "迪拜国际机场 双跑道,4F级,是阿拉伯联合酋长国迪拜的主要机场,为阿联酋航空的枢纽港。可起降目前所有的机型,是西亚地区重要的航空中途站之一,许多来往于亚洲其他国家、欧洲及非洲间的飞机中停于此。机场内拥有众多的商店,因此它成了在阿联酋购买免税商品的主要场所。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dubai_International_Airport"
+  },
+  {
+   "iata": "DWC",
+   "icao": "OMDW",
+   "cn": "迪拜阿勒马克图姆国际机场",
+   "en": "Al Maktoum International Airport",
+   "city": "迪拜",
+   "country": "阿联酋",
+   "subregion": "西亚",
+   "timezone": "UTC+4",
+   "opened": 2010,
+   "elevationM": 52,
+   "coord": [
+    55.16037778,
+    24.88827778
+   ],
+   "terminals": [],
+   "runways": [
+    {
+     "id": "12/30",
+     "length": 4500
+    },
+    {
+     "id": "13/31",
+     "length": 1838
+    }
+   ],
+   "facts": [
+    "阿勒马克图姆国际机场 是位于阿拉伯联合酋长国迪拜杰贝阿里的一个主要机场的正式名称,2010年6月27日竣工,是迪拜世界中心的一部分,为4F级国际机场。\n"
+   ],
+   "approx": [
+    "pax",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Al_Maktoum_International_Airport"
+  },
+  {
+   "iata": "AUH",
+   "icao": "OMAA",
+   "cn": "阿布扎比扎耶德国际机场",
+   "en": "Zayed International Airport",
+   "city": "阿布扎比",
+   "country": "阿联酋",
+   "subregion": "西亚",
+   "timezone": "UTC+4",
+   "opened": 1982,
+   "elevationM": 27,
+   "coord": [
+    54.65111111,
+    24.43305556
+   ],
+   "paxYear": 2024,
+   "pax": 2947.4,
+   "cargo": 67.9,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "13R/31L",
+     "length": 4205
+    },
+    {
+     "id": "13L/31R",
+     "length": 4205
+    }
+   ],
+   "facts": [
+    "阿布扎比国际机场,又称扎耶德国际机场 双跑道,4F级,是一座位于阿拉伯联合酋长国首都阿布扎比以东32公里的国际机场,是阿联酋第二大的机场(仅次于迪拜国际机场)。机场占地大约3,400公顷(8,500英亩),拥有两条平行跑道、三个航站楼及一个在建设中的航站楼。阿联酋第二大航空公司阿提哈德航空在该机场设立枢纽。"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Zayed_International_Airport"
+  },
+  {
+   "iata": "SHJ",
+   "icao": "OMSJ",
+   "cn": "沙迦国际机场",
+   "en": "Sharjah International Airport",
+   "city": "沙迦",
+   "country": "阿联酋",
+   "subregion": "西亚",
+   "timezone": "UTC+4",
+   "opened": null,
+   "elevationM": 35,
+   "coord": [
+    55.51611111,
+    25.32916667
+   ],
+   "paxYear": 2024,
+   "pax": 1710.2,
+   "cargo": 31.9,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "12/30",
+     "length": 4060
+    }
+   ],
+   "facts": [
+    "沙迦国际机场 是位于阿拉伯联合酋长国沙迦的机场,也是阿拉伯航空的主要枢纽机场。\n"
+   ],
+   "approx": [
+    "opened"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sharjah_International_Airport"
+  },
+  {
+   "iata": "DOH",
+   "icao": "OTHH",
+   "cn": "多哈哈马德国际机场",
+   "en": "Hamad International Airport",
+   "city": "多哈",
+   "country": "卡塔尔",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": 2014,
+   "elevationM": 4,
+   "coord": [
+    51.60805556,
+    25.27305556
+   ],
+   "paxYear": 2025,
+   "pax": 5430.0,
+   "cargo": 259.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "16L/34R",
+     "length": 4850
+    },
+    {
+     "id": "16R/34L",
+     "length": 4250
+    }
+   ],
+   "facts": [
+    "哈马德国际机场,原名为新多哈国际机场,是一座位于中东国家卡塔尔首都多哈的国际机场,以取代与卡塔尔高速成长之航空业不相适应的多哈国际机场,新机场已于2014年4月30日完工。所有航班于2014年5月27日起移到本机场降落。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+  },
+  {
+   "iata": "RUH",
+   "icao": "OERK",
+   "cn": "利雅得哈立德国王国际机场",
+   "en": "King Khalid International Airport",
+   "city": "利雅得",
+   "country": "沙特阿拉伯",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": 1983,
+   "elevationM": 625,
+   "coord": [
+    46.69888889,
+    24.95777778
+   ],
+   "paxYear": 2025,
+   "pax": 4080.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "15R/33L",
+     "length": 4205
+    },
+    {
+     "id": "15L/33R",
+     "length": 4205
+    }
+   ],
+   "facts": [
+    "哈立德国王国际机场,是沙特阿拉伯首都利雅得的一座机场,以已故沙特阿拉伯国王哈立德·本·阿卜杜勒-阿齐兹·阿勒沙特命名。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/King_Khalid_International_Airport"
+  },
+  {
+   "iata": "JED",
+   "icao": "OEJN",
+   "cn": "吉达阿卜杜勒-阿齐兹国王国际机场",
+   "en": "King Abdulaziz International Airport",
+   "city": "吉达",
+   "country": "沙特阿拉伯",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": 1981,
+   "elevationM": 15,
+   "coord": [
+    39.15666667,
+    21.67944444
+   ],
+   "paxYear": 2023,
+   "pax": 5340.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "16L/34R",
+     "length": 4000
+    },
+    {
+     "id": "16C/34C",
+     "length": 4000
+    },
+    {
+     "id": "16R/34L",
+     "length": 3800
+    }
+   ],
+   "facts": [
+    "阿卜杜勒-阿齐兹国王国际机场,或称吉达国际机场,是一个位于沙特阿拉伯第二大城市吉达以北19公里的国际机场,是该国最繁忙的机场。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/King_Abdulaziz_International_Airport"
+  },
+  {
+   "iata": "DMM",
+   "icao": "OEDF",
+   "cn": "达曼法赫德国王国际机场",
+   "en": "King Fahd International Airport",
+   "city": "达曼",
+   "country": "沙特阿拉伯",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": 1999,
+   "elevationM": 22,
+   "coord": [
+    49.79858333,
+    26.47119444
+   ],
+   "paxYear": 2023,
+   "pax": 1090.0,
+   "cargo": 13.9,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "16R/34L",
+     "length": 4000
+    },
+    {
+     "id": "16L/34R",
+     "length": 4000
+    }
+   ],
+   "facts": [
+    "法赫德国王国际机场 是位于沙特阿拉伯王国第三大城市、东部省省会达曼西北方向15公里的一座巨型国际机场,以已故沙特阿拉伯国王、两圣地监护人法赫德·本·阿卜杜勒-阿齐兹·阿勒沙特命名,占地面积780平方公里,是全世界占地面积最大的机场。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/King_Fahd_International_Airport"
+  },
+  {
+   "iata": "MED",
+   "icao": "OEMA",
+   "cn": "麦地那穆罕默德·本·阿卜杜勒-阿齐兹亲王国际机场",
+   "en": "Prince Mohammad bin Abdulaziz International Airport",
+   "city": "麦地那",
+   "country": "沙特阿拉伯",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": 1950,
+   "elevationM": 656,
+   "coord": [
+    39.705,
+    24.55333333
+   ],
+   "paxYear": 2018,
+   "pax": 814.5,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "17/35",
+     "length": 4335
+    },
+    {
+     "id": "18/36",
+     "length": 3050
+    }
+   ],
+   "facts": [
+    "穆罕默德·本·阿卜杜勒-阿齐兹亲王国际机场 是沙特阿拉伯麦地那的国际机场,是该国次于吉达的阿卜杜勒-阿齐兹国王国际机场、利雅得的哈立德国王国际机场和达曼的法赫德国王国际机场的第四大机场,以已故穆罕默德·本·阿卜杜勒-阿齐兹·阿勒沙特亲王命名。"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Prince_Mohammad_bin_Abdulaziz_International_Airport"
+  },
+  {
+   "iata": "MCT",
+   "icao": "OOMS",
+   "cn": "马斯喀特国际机场",
+   "en": "Muscat International Airport",
+   "city": "马斯喀特",
+   "country": "阿曼",
+   "subregion": "西亚",
+   "timezone": "UTC+4",
+   "opened": 1929,
+   "elevationM": 15,
+   "coord": [
+    58.28444444,
+    23.59333333
+   ],
+   "paxYear": 2025,
+   "pax": 1320.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "08R/26L",
+     "length": 4080
+    },
+    {
+     "id": "08L/26R",
+     "length": 4000
+    }
+   ],
+   "facts": [
+    "马斯喀特国际机场 是在阿曼马斯喀特中一个主要机场。这个机场是阿曼航空的枢纽机场。距离旧马斯喀特30公里和主要住宅区15公里。这个机场正在扩展中和现代化。这个机场会由处理1200万旅客人次增加至4800万人次。于2008年2月1日,这个机场改名为马斯喀特国际机场。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Muscat_International_Airport"
+  },
+  {
+   "iata": "KWI",
+   "icao": "OKKK",
+   "cn": "科威特国际机场",
+   "en": "Kuwait International Airport",
+   "city": "科威特城",
+   "country": "科威特",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": null,
+   "elevationM": 63,
+   "coord": [
+    47.98,
+    29.22666667
+   ],
+   "paxYear": 2023,
+   "pax": 1561.7,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "15R/33L",
+     "length": 3400
+    },
+    {
+     "id": "15L/33R",
+     "length": 3500
+    },
+    {
+     "id": "16/34",
+     "length": 4580
+    }
+   ],
+   "facts": [
+    "科威特国际机场 位于科威特费尔瓦尼耶省,距离科威特市以南10公里,为科威特航空的枢纽机场。机场部分地方为穆巴拉克空军基地,其中包括科威特空军总部及科威特空军博物馆。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kuwait_International_Airport"
+  },
+  {
+   "iata": "BAH",
+   "icao": "OBBI",
+   "cn": "穆哈拉格巴林国际机场",
+   "en": "Bahrain International Airport",
+   "city": "穆哈拉格",
+   "country": "巴林",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": 1927,
+   "elevationM": 2,
+   "coord": [
+    50.63361111,
+    26.27083333
+   ],
+   "paxYear": 2023,
+   "pax": 935.1,
+   "paxYearLabel": "2023 – 2024",
+   "cargo": 39.3,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "12L/30R",
+     "length": 3964
+    },
+    {
+     "id": "12R/30L",
+     "length": 2530
+    }
+   ],
+   "facts": [
+    "巴林国际机场,是巴林王国全国唯一的民用机场,位于该国首都麦纳麦东北方向约7公里处的穆哈拉格岛上。它是海湾航空主要的枢纽机场,也是海湾地区第一座国际机场。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bahrain_International_Airport"
+  },
+  {
+   "iata": "TLV",
+   "icao": "LLBG",
+   "cn": "特拉维夫本-古里安国际机场",
+   "en": "Ben Gurion Airport",
+   "city": "特拉维夫",
+   "country": "以色列",
+   "subregion": "西亚",
+   "timezone": "UTC+2",
+   "opened": null,
+   "elevationM": 41,
+   "coord": [
+    34.88277778,
+    32.00944444
+   ],
+   "paxYear": 2025,
+   "pax": 1916.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "03/21",
+     "length": 2772
+    },
+    {
+     "id": "08/26",
+     "length": 4062
+    },
+    {
+     "id": "12/30",
+     "length": 3112
+    }
+   ],
+   "facts": [
+    "本-古里安国际机场 始建于1936年,位于以色列特拉维夫东南15公里的卢德,是该国最大的机场。机场原称“卢德国际机场”,1973年为了纪念以色列首任总理大卫·本-古里安而改为此名至今。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ben_Gurion_Airport"
+  },
+  {
+   "iata": "AMM",
+   "icao": "OJAI",
+   "cn": "安曼阿勒娅王后国际机场",
+   "en": "Queen Alia International Airport",
+   "city": "安曼",
+   "country": "约旦",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": null,
+   "elevationM": 730,
+   "coord": [
+    35.99333,
+    31.7225
+   ],
+   "paxYear": 2022,
+   "pax": 783.8,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "08R/26L",
+     "length": 3660
+    },
+    {
+     "id": "08L/26R",
+     "length": 3660
+    }
+   ],
+   "facts": [
+    "阿勒娅王后国际机场 是位于约旦哈希姆王国首都安曼以南32公里处的一座国际机场,始建于1983年,以已故约旦国王侯赛因·本·塔拉勒的第三位王后阿勒娅·巴哈丁·图康命名。该机场是约旦全国最大的机场,是皇家约旦航空最主要的枢纽机场,也是半岛航空、阿联酋航空、海湾航空和约旦民航的主要枢纽机场。"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Queen_Alia_International_Airport"
+  },
+  {
+   "iata": "BEY",
+   "icao": "OLBA",
+   "cn": "贝鲁特-拉菲克·哈里里国际机场",
+   "en": "Beirut–Rafic Hariri International Airport",
+   "city": "贝鲁特",
+   "country": "黎巴嫩",
+   "subregion": "西亚",
+   "timezone": "UTC+2",
+   "opened": 1954,
+   "elevationM": 27,
+   "coord": [
+    35.48833333,
+    33.82111111
+   ],
+   "paxYear": 2025,
+   "pax": 701.1,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "03/21",
+     "length": 3800
+    },
+    {
+     "id": "16/34",
+     "length": 3395
+    },
+    {
+     "id": "17/35",
+     "length": 3250
+    }
+   ],
+   "facts": [
+    "贝鲁特-拉菲克·哈里里国际机场 是位于黎巴嫩共和国首都贝鲁特市中心以南9公里处的一座国际机场,原名贝鲁特国际机场,后为了纪念遇刺身亡的前总理拉菲克·哈里里而改今名。该机场是中东航空的枢纽机场,也是黎巴嫩全国唯一的国际机场。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Beirut–Rafic_Hariri_International_Airport"
+  },
+  {
+   "iata": "LCA",
+   "icao": "LCLK",
+   "cn": "拉纳卡国际机场",
+   "en": "Larnaca International Airport",
+   "city": "拉纳卡",
+   "country": "塞浦路斯",
+   "subregion": "西亚",
+   "timezone": "UTC+2",
+   "opened": 1975,
+   "elevationM": 3,
+   "coord": [
+    33.63027778,
+    34.87888889
+   ],
+   "paxYear": 2025,
+   "pax": 991.4,
+   "cargo": 3.5,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "04/22",
+     "length": 3000
+    }
+   ],
+   "facts": [
+    "拉纳卡国际机场 是位于塞浦路斯共和国拉纳卡的国际机场,是该国最大的机场,也是图斯航空的枢纽机场。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Larnaca_International_Airport"
+  },
+  {
+   "iata": "IKA",
+   "icao": "OIIE",
+   "cn": "德黑兰伊玛目霍梅尼国际机场",
+   "en": "Imam Khomeini International Airport",
+   "city": "德黑兰",
+   "country": "伊朗",
+   "subregion": "西亚",
+   "timezone": "UTC+3:30",
+   "opened": 2005,
+   "elevationM": 1007,
+   "coord": [
+    51.15222222,
+    35.41611111
+   ],
+   "paxYear": 2018,
+   "pax": 727.0,
+   "cargo": 14.2,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "11L/29R",
+     "length": 4198
+    },
+    {
+     "id": "11R/29L",
+     "length": 4092
+    }
+   ],
+   "facts": [
+    "伊玛目霍梅尼国际机场 是位于伊朗伊斯兰共和国首都德黑兰市中心以南30公里处艾哈迈达巴德的一座国际机场,以已故伊朗最高领袖鲁霍拉·穆萨维·霍梅尼(尊称伊玛目霍梅尼)命名。这座机场建成后取代了德黑兰西郊的梅赫拉巴德国际机场,成为伊朗全国最大的机场。该机场的第二座航厦将于2028年开工建造。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Imam_Khomeini_International_Airport"
+  },
+  {
+   "iata": "THR",
+   "icao": "OIII",
+   "cn": "德黑兰梅赫拉巴德国际机场",
+   "en": "Mehrabad International Airport",
+   "city": "德黑兰",
+   "country": "伊朗",
+   "subregion": "西亚",
+   "timezone": "UTC+3:30",
+   "opened": 1938,
+   "elevationM": 1208,
+   "coord": [
+    51.31361111,
+    35.68916667
+   ],
+   "paxYear": 2017,
+   "pax": 1746.4,
+   "cargo": 12.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "11L/29R",
+     "length": 3989
+    },
+    {
+     "id": "11R/29L",
+     "length": 4041
+    }
+   ],
+   "facts": [
+    "梅赫拉巴德国际机场 原为伊朗首都德黑兰的主要机场,靠近市区中心,2004年后被新落成的伊玛目霍梅尼国际机场所取代。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mehrabad_International_Airport"
+  },
+  {
+   "iata": "TBS",
+   "icao": "UGTB",
+   "cn": "第比利斯国际机场",
+   "en": "Tbilisi International Airport",
+   "city": "第比利斯",
+   "country": "格鲁吉亚",
+   "subregion": "西亚",
+   "timezone": "UTC+4",
+   "opened": null,
+   "elevationM": 495,
+   "coord": [
+    44.95472222,
+    41.66916667
+   ],
+   "paxYear": 2024,
+   "pax": 475.1,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "13R/31L",
+     "length": 3000
+    },
+    {
+     "id": "13L/31R (closed)",
+     "length": 2500
+    }
+   ],
+   "facts": [
+    "第比利斯国际机场 是格鲁吉亚首都第比利斯的国际机场,是该国最主要的机场。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tbilisi_International_Airport"
+  },
+  {
+   "iata": "EVN",
+   "icao": "UDYZ",
+   "cn": "埃里温兹瓦尔特诺茨国际机场",
+   "en": "Zvartnots International Airport",
+   "city": "埃里温",
+   "country": "亚美尼亚",
+   "subregion": "西亚",
+   "timezone": "UTC+4",
+   "opened": 1961,
+   "elevationM": 865,
+   "coord": [
+    44.39583,
+    40.14722
+   ],
+   "paxYear": 2025,
+   "pax": 561.6,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "08/26",
+     "length": 3850
+    }
+   ],
+   "facts": [
+    "兹瓦尔特诺茨国际机场 是位于兹瓦尔特诺茨,距离亚美尼亚首都埃里温西方12公里的国际机场。在1961年建成。为全国和高加索地区最繁忙的机场。"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Zvartnots_International_Airport"
+  },
+  {
+   "iata": "GYD",
+   "icao": "UBBB",
+   "cn": "巴库盖达尔·阿利耶夫国际机场",
+   "en": "Heydar Aliyev International Airport",
+   "city": "巴库",
+   "country": "阿塞拜疆",
+   "subregion": "西亚",
+   "timezone": "UTC+4",
+   "opened": 1933,
+   "elevationM": 3,
+   "coord": [
+    50.04667,
+    40.4675
+   ],
+   "paxYear": 2024,
+   "pax": 753.7,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "16/34",
+     "length": 4000
+    },
+    {
+     "id": "17/35",
+     "length": 3200
+    }
+   ],
+   "facts": [
+    "盖达尔·阿利耶夫国际机场,前称比纳国际机场,是一座位于阿塞拜疆首都巴库东北方20千米(12英里)的国际机场。阿塞拜疆国家航空公司,阿塞拜疆航空作此为基地。在2004年3月10日,机场改名为盖达尔·阿利耶夫国际机场,以阿塞拜疆总统盖达尔·阿利耶夫而命名,IATA代码也改变了(以前是BAK)。"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Heydar_Aliyev_International_Airport"
+  },
+  {
+   "iata": "BGW",
+   "icao": "ORBI",
+   "cn": "巴格达国际机场",
+   "en": "Baghdad International Airport",
+   "city": "巴格达",
+   "country": "伊拉克",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": 1970,
+   "elevationM": 35,
+   "coord": [
+    44.23444444,
+    33.2625
+   ],
+   "paxYear": 2022,
+   "pax": 264.6,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "15R/33L",
+     "length": 3301
+    },
+    {
+     "id": "15L/33R",
+     "length": 4000
+    }
+   ],
+   "facts": [
+    "巴格达国际机场 是伊拉克最大的机场,位于距巴格达市中心以西16公里的市郊。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Baghdad_International_Airport"
+  },
+  {
+   "iata": "EBL",
+   "icao": "ORER",
+   "cn": "埃尔比勒国际机场",
+   "en": "Erbil International Airport",
+   "city": "埃尔比勒",
+   "country": "伊拉克",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": null,
+   "elevationM": 415,
+   "coord": [
+    43.96305556,
+    36.2375
+   ],
+   "paxYear": 2024,
+   "pax": 212.9,
+   "cargo": 1.9,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "18/36",
+     "length": 4800
+    }
+   ],
+   "facts": [
+    "埃尔比勒国际机场 是位在伊拉克库尔德斯坦埃尔比勒的机场。由库尔德自治政府营运。\n"
+   ],
+   "approx": [
+    "opened"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Erbil_International_Airport"
+  },
+  {
+   "iata": "DAM",
+   "icao": "OSDI",
+   "cn": "大马士革国际机场",
+   "en": "Damascus International Airport",
+   "city": "大马士革",
+   "country": "叙利亚",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": 1973,
+   "elevationM": 616,
+   "coord": [
+    36.51555556,
+    33.41138889
+   ],
+   "paxYear": 2025,
+   "pax": 139.3,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "05R/23L",
+     "length": 3600
+    },
+    {
+     "id": "05L/23R",
+     "length": 3598
+    }
+   ],
+   "facts": [
+    "大马士革国际机场 是阿拉伯叙利亚共和国首都大马士革的国际机场,是该国最繁忙的机场。机场于1970年代中期正式运营。2010年大约有550万人次乘客使用该机场,这比2004年增加了50%以上。机场海拔616米,拥有两条沥青跑道。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Damascus_International_Airport"
+  },
+  {
+   "iata": "SAH",
+   "icao": "OYSN",
+   "cn": "萨那国际机场",
+   "en": "Sanaa International Airport",
+   "city": "萨那",
+   "country": "也门",
+   "subregion": "西亚",
+   "timezone": "UTC+3",
+   "opened": 1964,
+   "elevationM": 2199,
+   "coord": [
+    44.21972222,
+    15.47638889
+   ],
+   "terminals": [],
+   "runways": [
+    {
+     "id": "18/36",
+     "length": 3252
+    }
+   ],
+   "facts": [
+    "萨那国际机场 是位于也门的前首都萨那的机场。\n"
+   ],
+   "approx": [
+    "pax",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sanaa_International_Airport"
+  },
+  {
+   "iata": "KBL",
+   "icao": "OAKB",
+   "cn": "喀布尔国际机场",
+   "en": "Kabul International Airport",
+   "city": "喀布尔",
+   "country": "阿富汗",
+   "subregion": "西亚",
+   "timezone": "UTC+4:30",
+   "opened": null,
+   "elevationM": 1791,
+   "coord": [
+    69.21305556,
+    34.56583333
+   ],
+   "terminals": [],
+   "runways": [
+    {
+     "id": "11/29",
+     "length": 3511
+    }
+   ],
+   "facts": [
+    "喀布尔国际机场,是距离阿富汗喀布尔市区5千米(3.1英里)的国际机场。该机场是阿富汗最主要的国际机场之一,也是全国最大的军事基地之一。2014年10月至2021年间,该机场曾以前总统哈米德·卡尔扎伊的名字命名。\n"
+   ],
+   "approx": [
+    "opened",
+    "pax",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kabul_International_Airport"
+  },
+  {
+   "iata": "DEL",
+   "icao": "VIDP",
+   "cn": "德里英迪拉·甘地国际机场",
+   "en": "Indira Gandhi International Airport",
+   "city": "德里",
+   "country": "印度",
+   "subregion": "南亚",
+   "timezone": "UTC+5:30",
+   "opened": 1962,
+   "elevationM": 237,
+   "coord": [
+    77.11222222,
+    28.56861111
+   ],
+   "paxYear": 2025,
+   "pax": 7870.2,
+   "paxYearLabel": "April 2025 – March 2026",
+   "cargo": 114.8,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "09/27",
+     "length": 2816
+    },
+    {
+     "id": "10/28",
+     "length": 3813
+    },
+    {
+     "id": "11R/29L",
+     "length": 4430
+    },
+    {
+     "id": "11L/29R",
+     "length": 4400
+    }
+   ],
+   "facts": [
+    "英迪拉·甘地国际机场 是一座位于印度德里的机场。它坐落于首都新德里市区西南方16公里处,以印度前总理英迪拉·甘地的名字命名,是印度最繁忙的机场。随着第三航站楼的建成,英迪拉·甘地国际机场已经成为印度甚至整个南亚最大并且最为重要的空港。"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport"
+  },
+  {
+   "iata": "BOM",
+   "icao": "VABB",
+   "cn": "孟买贾特拉帕蒂·希瓦吉·马哈拉杰国际机场",
+   "en": "Chhatrapati Shivaji Maharaj International Airport",
+   "city": "孟买",
+   "country": "印度",
+   "subregion": "南亚",
+   "timezone": "UTC+5:30",
+   "opened": 1942,
+   "elevationM": 12,
+   "coord": [
+    72.86805556,
+    19.08861111
+   ],
+   "paxYear": 2025,
+   "pax": 5529.0,
+   "paxYearLabel": "April 2025 – March 2026",
+   "cargo": 92.7,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "14/32",
+     "length": 2871
+    },
+    {
+     "id": "09",
+     "length": 3188
+    },
+    {
+     "id": "27",
+     "length": 3448
+    }
+   ],
+   "facts": [
+    "贾特拉帕蒂·希瓦吉·马哈拉杰国际机场 是印度共和国马哈拉施特拉邦首府孟买的国际机场,也是孟买大都会区的两座机场之一,另一座是新孟买国际机场。它是以马拉地帝国开国君主贾特拉帕蒂·希瓦吉命名。第一航厦Santa Cruz营运国内线,第二航厦Sahar营运国际线。为印度航空的主要枢纽。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Maharaj_International_Airport"
+  },
+  {
+   "iata": "BLR",
+   "icao": "VOBL",
+   "cn": "班加罗尔肯佩高达国际机场",
+   "en": "Kempegowda International Airport",
+   "city": "班加罗尔",
+   "country": "印度",
+   "subregion": "南亚",
+   "timezone": "UTC+5:30",
+   "opened": 2008,
+   "elevationM": 915,
+   "coord": [
+    77.70555556,
+    13.19888889
+   ],
+   "paxYear": 2025,
+   "pax": 4447.0,
+   "paxYearLabel": "April 2025 - March 2026",
+   "cargo": 53.2,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "09L/27R",
+     "length": 4000
+    },
+    {
+     "id": "09R/27L",
+     "length": 4000
+    }
+   ],
+   "facts": [
+    "班加罗尔坎皮高达国际机场 是服务印度共和国卡纳塔克邦首府班加罗尔的国际机场,取代了原来的旧班加罗尔国际机场,现在是该国仅次于孟买贾特拉帕蒂·希瓦吉国际机场、德里英迪拉·甘地国际机场和钦奈国际机场的第四大最繁忙机场,曾为翠鸟航空的主要枢纽。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kempegowda_International_Airport"
+  },
+  {
+   "iata": "MAA",
+   "icao": "VOMM",
+   "cn": "金奈国际机场",
+   "en": "Chennai International Airport",
+   "city": "金奈",
+   "country": "印度",
+   "subregion": "南亚",
+   "timezone": "UTC+5:30",
+   "opened": 1930,
+   "elevationM": 16,
+   "coord": [
+    80.16361111,
+    12.98222222
+   ],
+   "paxYear": 2025,
+   "pax": 2301.7,
+   "paxYearLabel": "April 2025 – March 2026",
+   "cargo": 42.3,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "07/25",
+     "length": 3661
+    },
+    {
+     "id": "12/30",
+     "length": 2890
+    }
+   ],
+   "facts": [
+    "金奈国际机场 是位于印度共和国第四大城市、泰米尔纳德邦首府金奈以南7公里处的一座国际机场,是该国仅次于孟买贾特拉帕蒂·希瓦吉国际机场和德里英迪拉·甘地国际机场的第三大最繁忙的机场,也是印度南部主要的枢纽机场。为捷达航空的次要枢纽。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chennai_International_Airport"
+  },
+  {
+   "iata": "HYD",
+   "icao": "VOHS",
+   "cn": "海得拉巴拉吉夫·甘地国际机场",
+   "en": "Rajiv Gandhi International Airport",
+   "city": "海得拉巴",
+   "country": "印度",
+   "subregion": "南亚",
+   "timezone": "UTC+5:30",
+   "opened": 2008,
+   "elevationM": 619,
+   "coord": [
+    78.43194444,
+    17.23
+   ],
+   "paxYear": 2025,
+   "pax": 3048.4,
+   "paxYearLabel": "April 2025 – March 2026",
+   "cargo": 18.2,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "09L/27R",
+     "length": 3707
+    },
+    {
+     "id": "09R/27L",
+     "length": 4260
+    }
+   ],
+   "facts": [
+    "拉吉夫·甘地国际机场 是印度共和国泰伦加纳邦首府海得拉巴的国际机场,本名海得拉巴国际机场,后为了纪念遇刺身亡的该国前总理拉吉夫·甘地而改今名。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Rajiv_Gandhi_International_Airport"
+  },
+  {
+   "iata": "CCU",
+   "icao": "VECC",
+   "cn": "加尔各答内塔吉·苏巴斯·钱德拉·鲍斯国际机场",
+   "en": "Netaji Subhas Chandra Bose International Airport",
+   "city": "加尔各答",
+   "country": "印度",
+   "subregion": "南亚",
+   "timezone": "UTC+5:30",
+   "opened": 1924,
+   "elevationM": 5,
+   "coord": [
+    88.44666667,
+    22.65472222
+   ],
+   "paxYear": 2025,
+   "pax": 2110.3,
+   "paxYearLabel": "April 2025 - March 2026",
+   "cargo": 16.8,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "01L/19R",
+     "length": 2832
+    },
+    {
+     "id": "01R/19L",
+     "length": 3633
+    }
+   ],
+   "facts": [
+    "内塔吉·苏巴斯·钱德拉·鲍斯国际机场 是位于印度共和国西孟加拉邦首府加尔各答近郊德姆德姆的一座国际机场,距加尔各答市中心17公里,原名德姆德姆机场,俗称加尔各答机场,后为了纪念印度独立运动领袖苏巴斯·钱德拉·鲍斯(即“内塔吉”)而改今名。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Netaji_Subhas_Chandra_Bose_International_Airport"
+  },
+  {
+   "iata": "COK",
+   "icao": "VOCI",
+   "cn": "科钦国际机场",
+   "en": "Cochin International Airport",
+   "city": "科钦",
+   "country": "印度",
+   "subregion": "南亚",
+   "timezone": "UTC+5:30",
+   "opened": 1999,
+   "elevationM": 9,
+   "coord": [
+    76.38816389,
+    10.15333333
+   ],
+   "paxYear": 2025,
+   "pax": 1130.3,
+   "paxYearLabel": "April 2025 - March 2026",
+   "cargo": 6.8,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "09/27",
+     "length": 3445
+    }
+   ],
+   "facts": [
+    "科钦国际机场,也称内杜姆巴塞里机场 是位于印度喀拉拉邦第二大城市科契北方内杜姆巴塞里村的一座国际机场,是该邦最繁忙的机场。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cochin_International_Airport"
+  },
+  {
+   "iata": "AMD",
+   "icao": "VAAH",
+   "cn": "艾哈迈达巴德萨达尔·瓦拉巴伊·帕特尔国际机场",
+   "en": "Ahmedabad Airport",
+   "city": "艾哈迈达巴德",
+   "country": "印度",
+   "subregion": "南亚",
+   "timezone": "UTC+5:30",
+   "opened": 1937,
+   "elevationM": 58,
+   "coord": [
+    72.63472222,
+    23.07722222
+   ],
+   "paxYear": 2025,
+   "pax": 1382.2,
+   "paxYearLabel": "April 2025 - March 2026",
+   "cargo": 13.6,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "05/23",
+     "length": 3505
+    }
+   ],
+   "facts": [
+    "萨达尔·瓦拉巴伊·帕特尔国际机场,又称艾哈迈达巴德机场 是印度共和国古吉拉特邦的艾哈迈达巴德和甘地讷格尔两市服务的国际机场,以在该邦出生的印度独立运动领袖萨达尔·瓦拉巴伊·帕特尔命名。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ahmedabad_Airport"
+  },
+  {
+   "iata": "LHE",
+   "icao": "OPLA",
+   "cn": "拉合尔阿拉马·伊克巴勒国际机场",
+   "en": "Allama Iqbal International Airport",
+   "city": "拉合尔",
+   "country": "巴基斯坦",
+   "subregion": "南亚",
+   "timezone": "UTC+5",
+   "opened": 1962,
+   "elevationM": 213,
+   "coord": [
+    74.40333333,
+    31.52138889
+   ],
+   "paxYear": 2024,
+   "pax": 604.9,
+   "paxYearLabel": "July 2024 – June 2025",
+   "cargo": 11.5,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "18R/36L",
+     "length": 2743
+    },
+    {
+     "id": "18L/36R",
+     "length": 3360
+    }
+   ],
+   "facts": [
+    "阿拉马·伊克巴勒国际机场,通称拉合尔国际机场 是巴基斯坦第二大城市、旁遮普省省会拉合尔的国际机场,以在该城逝世的著名诗人穆罕默德·伊克巴勒 的名字命名,也是该国仅次于卡拉奇真纳国际机场的第二大机场,距离拉合尔市中心约15公里。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Allama_Iqbal_International_Airport"
+  },
+  {
+   "iata": "ISB",
+   "icao": "OPIS",
+   "cn": "伊斯兰堡国际机场",
+   "en": "Islamabad International Airport",
+   "city": "伊斯兰堡",
+   "country": "巴基斯坦",
+   "subregion": "南亚",
+   "timezone": "UTC+5",
+   "opened": 2018,
+   "elevationM": 537,
+   "coord": [
+    72.82565,
+    33.54908333
+   ],
+   "paxYear": 2024,
+   "pax": 680.4,
+   "paxYearLabel": "July 2024 – June 2025",
+   "cargo": 7.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "10R/28L",
+     "length": 3658
+    },
+    {
+     "id": "10L/28R",
+     "length": 3658
+    }
+   ],
+   "facts": [
+    "伊斯兰马巴德国际机场 或称犍陀罗国际机场,是一座位于南亚巴基斯坦旁遮普省的国际机场,其主要为伊斯兰马巴德、拉瓦尔品第的对外国际新门户。取代日渐饱和的伊斯兰堡贝娜齐尔·布托国际机场。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Islamabad_International_Airport"
+  },
+  {
+   "iata": "KHI",
+   "icao": "OPKC",
+   "cn": "卡拉奇真纳国际机场",
+   "en": "Jinnah International Airport",
+   "city": "卡拉奇",
+   "country": "巴基斯坦",
+   "subregion": "南亚",
+   "timezone": "UTC+5",
+   "opened": 1929,
+   "elevationM": 30,
+   "coord": [
+    67.16083333,
+    24.90666667
+   ],
+   "paxYear": 2024,
+   "pax": 671.1,
+   "paxYearLabel": "July 2024 – June 2025",
+   "cargo": 10.4,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "07R/25L",
+     "length": 3400
+    },
+    {
+     "id": "07L/25R",
+     "length": 3500
+    }
+   ],
+   "facts": [
+    "真纳国际机场 是巴基斯坦伊斯兰共和国最大城市和旧都、信德省省会卡拉奇的国际机场,是该国最大的机场,以巴基斯坦国父穆罕默德·阿里·真纳的名字命名。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Jinnah_International_Airport"
+  },
+  {
+   "iata": "DAC",
+   "icao": "VGHS",
+   "cn": "达卡沙阿贾拉勒国际机场",
+   "en": "Hazrat Shahjalal International Airport",
+   "city": "达卡",
+   "country": "孟加拉国",
+   "subregion": "南亚",
+   "timezone": "UTC+6",
+   "opened": 1981,
+   "elevationM": 8,
+   "coord": [
+    90.40055556,
+    23.84277778
+   ],
+   "paxYear": 2025,
+   "pax": 1272.0,
+   "cargo": 51.8,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "14/32",
+     "length": 3505
+    }
+   ],
+   "facts": [
+    "沙阿贾拉勒国际机场,原名齐亚国际机场,是位于孟加拉达卡的民用机场,也是孟加拉航空的枢纽机场。2006年共服务380万名旅客。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hazrat_Shahjalal_International_Airport"
+  },
+  {
+   "iata": "CGP",
+   "icao": "VGEG",
+   "cn": "吉大港沙赫阿马纳国际机场",
+   "en": "Shah Amanat International Airport",
+   "city": "吉大港",
+   "country": "孟加拉国",
+   "subregion": "南亚",
+   "timezone": "UTC+6",
+   "opened": null,
+   "elevationM": 4,
+   "coord": [
+    91.81333333,
+    22.24972222
+   ],
+   "paxYear": 2019,
+   "pax": 301.9,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "05/23",
+     "length": 2940
+    }
+   ],
+   "facts": [
+    "沙赫阿马纳国际机场 是一座位于孟加拉东部城市吉大港的国际机场。是全孟加拉第二大的机场,位居于达卡沙阿贾拉勒国际机场之后。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Shah_Amanat_International_Airport"
+  },
+  {
+   "iata": "CMB",
+   "icao": "VCBI",
+   "cn": "科伦坡班达拉奈克国际机场",
+   "en": "Bandaranaike International Airport",
+   "city": "科伦坡",
+   "country": "斯里兰卡",
+   "subregion": "南亚",
+   "timezone": "UTC+5:30",
+   "opened": 1967,
+   "elevationM": 8,
+   "coord": [
+    79.88361111,
+    7.18111111
+   ],
+   "paxYear": 2024,
+   "pax": 880.4,
+   "cargo": 19.5,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "04/22",
+     "length": 3350
+    },
+    {
+     "id": "04L/22R (planned)",
+     "length": 4000
+    }
+   ],
+   "facts": [
+    "班达拉奈克国际机场 位于斯里兰卡最大城市科伦坡以北35公里处,是该国第一国际机场。\n"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bandaranaike_International_Airport"
+  },
+  {
+   "iata": "KTM",
+   "icao": "VNKT",
+   "cn": "加德满都特里布万国际机场",
+   "en": "Tribhuvan International Airport",
+   "city": "加德满都",
+   "country": "尼泊尔",
+   "subregion": "南亚",
+   "timezone": "UTC+5:45",
+   "opened": 1949,
+   "elevationM": 1338,
+   "coord": [
+    85.35888889,
+    27.69638889
+   ],
+   "paxYear": 2023,
+   "pax": 899.2,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "02/20",
+     "length": 3350
+    }
+   ],
+   "facts": [
+    "特里布万国际机场 是位于尼泊尔首都加德满都的国际机场,以已故尼泊尔国王特里布万命名。此机场是尼泊尔三座国际机场之一,拥有一座国际航站楼及国内航站楼,距离加德满都市中心约6公里。\n"
+   ],
+   "approx": [
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tribhuvan_International_Airport"
+  },
+  {
+   "iata": "PHH",
+   "icao": "VNPR",
+   "cn": "博卡拉国际机场",
+   "en": "Pokhara International Airport",
+   "city": "博卡拉",
+   "country": "尼泊尔",
+   "subregion": "南亚",
+   "timezone": "UTC+5:45",
+   "opened": 2023,
+   "elevationM": 800,
+   "coord": [
+    84.014893,
+    28.18969
+   ],
+   "terminals": [],
+   "runways": [
+    {
+     "id": "12/30",
+     "length": 2500
+    }
+   ],
+   "facts": [
+    "博克拉国际机场 是位于尼泊尔甘达基省博克拉的一座国际机场。它取代了位于机场以西3公里的旧博克拉机场。该机场于2023年1月1日正式开始运营,成为尼泊尔第三座国际机场。\n"
+   ],
+   "approx": [
+    "pax",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pokhara_International_Airport"
+  },
+  {
+   "iata": "PBH",
+   "icao": "VQPR",
+   "cn": "帕罗机场",
+   "en": "Paro International Airport",
+   "city": "帕罗",
+   "country": "不丹",
+   "subregion": "南亚",
+   "timezone": "UTC+6",
+   "opened": null,
+   "elevationM": 2235,
+   "coord": [
+    89.42055556,
+    27.40888889
+   ],
+   "paxYear": 2023,
+   "pax": 19.0,
+   "terminals": [],
+   "runways": [
+    {
+     "id": "15/33",
+     "length": 2265
+    }
+   ],
+   "facts": [
+    "帕罗机场 或称帕罗国际机场,是不丹唯一一座国际机场,离帕罗市中心约6千米(3.7英里),位于帕罗河岸边的深谷中,四周被高达5,480米(17,980英尺)的高山包围着,地势险要,起降难度极具挑战性。\n"
+   ],
+   "approx": [
+    "opened",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Paro_International_Airport"
+  },
+  {
+   "iata": "MLE",
+   "icao": "VRMM",
+   "cn": "马累维拉纳国际机场",
+   "en": "Velana International Airport",
+   "city": "马累",
+   "country": "马尔代夫",
+   "subregion": "南亚",
+   "timezone": "UTC+5",
+   "opened": 1966,
+   "elevationM": 2,
+   "coord": [
+    73.52888889,
+    4.19166667
+   ],
+   "terminals": [],
+   "runways": [
+    {
+     "id": "18/36",
+     "length": 3400
+    },
+    {
+     "id": "NR/SL",
+     "length": 1190
+    },
+    {
+     "id": "NC/SC",
+     "length": 1100
+    },
+    {
+     "id": "NL/SR",
+     "length": 1000
+    },
+    {
+     "id": "E/W",
+     "length": 800
+    }
+   ],
+   "facts": [
+    "维拉纳国际机场,前称马累国际机场、易卜拉欣‧纳西尔国际机场,是马尔代夫的一个国际机场,位于马累岛东北部2千米处的瑚湖尔岛上,是进入马尔代夫的大门。1981年11月11日,维拉纳国际机场在马尔代夫总统穆蒙·阿卜杜勒·加尧姆的主持下举行开幕典礼。维拉纳国际机场在马尔代夫的旅游业中发挥了重要作用。\n"
+   ],
+   "approx": [
+    "pax",
+    "cargo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Velana_International_Airport"
+  }
+ ]
+}

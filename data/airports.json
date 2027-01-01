@@ -1,6 +1,6 @@
 {
  "note": "中国主要民用机场数据 · P5 扩容至 287 座(覆盖全国各省区市支线及以上主要机场 + 港澳台离岛(第三轮扩容))。字段 approx:true 表示近似值,待核对;coord 为 [经度,纬度](机场基准点近似)。跑道数据以 meters 计;跑道编号多为近似标注,以官方 AIP 为准。province 字段用于图鉴分组。",
- "updated": "2026-10-31",
+ "updated": "2026-12-26",
  "airports": [
   {
    "iata": "PEK",
@@ -62,7 +62,11 @@
     116.6,
     40.08
    ],
-   "province": "北京"
+   "province": "北京",
+   "paxYear": 2025,
+   "pax": 7074.3,
+   "cargo": 155.1,
+   "rank": 3
   },
   {
    "iata": "PKX",
@@ -130,7 +134,11 @@
     116.41,
     39.51
    ],
-   "province": "北京"
+   "province": "北京",
+   "paxYear": 2025,
+   "pax": 5361.9,
+   "cargo": 36.9,
+   "rank": 6
   },
   {
    "iata": "SHA",
@@ -195,7 +203,11 @@
     121.34,
     31.19
    ],
-   "province": "上海"
+   "province": "上海",
+   "paxYear": 2025,
+   "pax": 5015.1,
+   "cargo": 44.5,
+   "rank": 8
   },
   {
    "iata": "PVG",
@@ -280,7 +292,11 @@
     121.8,
     31.14
    ],
-   "province": "上海"
+   "province": "上海",
+   "paxYear": 2025,
+   "pax": 8499.5,
+   "cargo": 409.2,
+   "rank": 1
   },
   {
    "iata": "CAN",
@@ -347,7 +363,11 @@
     113.3,
     23.39
    ],
-   "province": "广东"
+   "province": "广东",
+   "paxYear": 2025,
+   "pax": 8358.3,
+   "cargo": 243.9,
+   "rank": 2
   },
   {
    "iata": "SZX",
@@ -399,7 +419,11 @@
     113.81,
     22.63
    ],
-   "province": "广东"
+   "province": "广东",
+   "paxYear": 2025,
+   "pax": 6648.5,
+   "cargo": 205.1,
+   "rank": 4
   },
   {
    "iata": "TFU",
@@ -460,7 +484,11 @@
     104.44,
     30.31
    ],
-   "province": "四川"
+   "province": "四川",
+   "paxYear": 2025,
+   "pax": 5668.7,
+   "cargo": 43.5,
+   "rank": 5
   },
   {
    "iata": "CTU",
@@ -522,7 +550,11 @@
     103.95,
     30.58
    ],
-   "province": "四川"
+   "province": "四川",
+   "paxYear": 2025,
+   "pax": 3351.9,
+   "cargo": 73.6,
+   "rank": 12
   },
   {
    "iata": "CKG",
@@ -598,7 +630,11 @@
     106.64,
     29.72
    ],
-   "province": "重庆"
+   "province": "重庆",
+   "paxYear": 2025,
+   "pax": 5009.5,
+   "cargo": 54.8,
+   "rank": 9
   },
   {
    "iata": "KMG",
@@ -653,7 +689,11 @@
     102.93,
     25.1
    ],
-   "province": "云南"
+   "province": "云南",
+   "paxYear": 2025,
+   "pax": 4970.6,
+   "cargo": 41.3,
+   "rank": 10
   },
   {
    "iata": "XIY",
@@ -717,7 +757,11 @@
     108.75,
     34.44
    ],
-   "province": "陕西"
+   "province": "陕西",
+   "paxYear": 2025,
+   "pax": 4853.6,
+   "cargo": 33.5,
+   "rank": 11
   },
   {
    "iata": "HGH",
@@ -776,7 +820,11 @@
     120.43,
     30.23
    ],
-   "province": "浙江"
+   "province": "浙江",
+   "paxYear": 2025,
+   "pax": 5045.9,
+   "cargo": 79.3,
+   "rank": 7
   },
   {
    "iata": "URC",
@@ -830,7 +878,11 @@
     87.47,
     43.91
    ],
-   "province": "新疆"
+   "province": "新疆",
+   "paxYear": 2025,
+   "pax": 2918.0,
+   "cargo": 33.2,
+   "rank": 18
   },
   {
    "iata": "WUH",
@@ -882,7 +934,11 @@
     114.21,
     30.78
    ],
-   "province": "湖北"
+   "province": "湖北",
+   "paxYear": 2025,
+   "pax": 3133.9,
+   "cargo": 18.0,
+   "rank": 14
   },
   {
    "iata": "NKG",
@@ -939,7 +995,11 @@
     118.86,
     31.74
    ],
-   "province": "江苏"
+   "province": "江苏",
+   "paxYear": 2025,
+   "pax": 3137.8,
+   "cargo": 47.7,
+   "rank": 13
   },
   {
    "iata": "CSX",
@@ -993,7 +1053,11 @@
     113.22,
     28.19
    ],
-   "province": "湖南"
+   "province": "湖南",
+   "paxYear": 2025,
+   "pax": 3025.4,
+   "cargo": 16.7,
+   "rank": 15
   },
   {
    "iata": "XMN",
@@ -1044,7 +1108,11 @@
     118.13,
     24.54
    ],
-   "province": "福建"
+   "province": "福建",
+   "paxYear": 2025,
+   "pax": 2919.4,
+   "cargo": 37.7,
+   "rank": 16
   },
   {
    "iata": "FOC",
@@ -1098,7 +1166,11 @@
     119.66,
     25.94
    ],
-   "province": "福建"
+   "province": "福建",
+   "paxYear": 2025,
+   "pax": 1611.7,
+   "cargo": 12.2,
+   "rank": 31
   },
   {
    "iata": "TAO",
@@ -1154,7 +1226,11 @@
     120.37,
     36.36
    ],
-   "province": "山东"
+   "province": "山东",
+   "paxYear": 2025,
+   "pax": 2689.7,
+   "cargo": 22.7,
+   "rank": 19
   },
   {
    "iata": "TNA",
@@ -1198,7 +1274,11 @@
     117.22,
     36.7
    ],
-   "province": "山东"
+   "province": "山东",
+   "paxYear": 2025,
+   "pax": 2033.0,
+   "cargo": 17.4,
+   "rank": 25
   },
   {
    "iata": "YNT",
@@ -1248,7 +1328,11 @@
     120.97,
     37.65
    ],
-   "province": "山东"
+   "province": "山东",
+   "paxYear": 2025,
+   "pax": 803.7,
+   "cargo": 7.3,
+   "rank": 45
   },
   {
    "iata": "DLC",
@@ -1305,7 +1389,11 @@
     121.54,
     38.97
    ],
-   "province": "辽宁"
+   "province": "辽宁",
+   "paxYear": 2025,
+   "pax": 1978.8,
+   "cargo": 17.2,
+   "rank": 27
   },
   {
    "iata": "SHE",
@@ -1360,7 +1448,11 @@
     123.49,
     41.64
    ],
-   "province": "辽宁"
+   "province": "辽宁",
+   "paxYear": 2025,
+   "pax": 2493.8,
+   "cargo": 21.1,
+   "rank": 21
   },
   {
    "iata": "HRB",
@@ -1418,7 +1510,11 @@
     126.25,
     45.62
    ],
-   "province": "黑龙江"
+   "province": "黑龙江",
+   "paxYear": 2025,
+   "pax": 2465.1,
+   "cargo": 14.9,
+   "rank": 22
   },
   {
    "iata": "CGQ",
@@ -1468,7 +1564,11 @@
     125.69,
     44.0
    ],
-   "province": "吉林"
+   "province": "吉林",
+   "paxYear": 2025,
+   "pax": 1775.9,
+   "cargo": 10.7,
+   "rank": 28
   },
   {
    "iata": "TSN",
@@ -1530,7 +1630,11 @@
     117.35,
     39.13
    ],
-   "province": "天津"
+   "province": "天津",
+   "paxYear": 2025,
+   "pax": 1986.2,
+   "cargo": 13.3,
+   "rank": 26
   },
   {
    "iata": "SJW",
@@ -1584,7 +1688,11 @@
     114.7,
     38.28
    ],
-   "province": "河北"
+   "province": "河北",
+   "paxYear": 2025,
+   "pax": 1201.4,
+   "cargo": 6.6,
+   "rank": 38
   },
   {
    "iata": "TYN",
@@ -1634,7 +1742,11 @@
     112.63,
     37.75
    ],
-   "province": "山西"
+   "province": "山西",
+   "paxYear": 2025,
+   "pax": 1457.4,
+   "cargo": 7.6,
+   "rank": 32
   },
   {
    "iata": "HFE",
@@ -1678,7 +1790,11 @@
     116.99,
     31.98
    ],
-   "province": "安徽"
+   "province": "安徽",
+   "paxYear": 2025,
+   "pax": 1264.5,
+   "cargo": 13.6,
+   "rank": 37
   },
   {
    "iata": "KHN",
@@ -1728,7 +1844,11 @@
     115.9,
     28.86
    ],
-   "province": "江西"
+   "province": "江西",
+   "paxYear": 2025,
+   "pax": 1193.6,
+   "cargo": 4.2,
+   "rank": 39
   },
   {
    "iata": "NGB",
@@ -1774,7 +1894,11 @@
     121.47,
     29.83
    ],
-   "province": "浙江"
+   "province": "浙江",
+   "paxYear": 2025,
+   "pax": 1612.5,
+   "cargo": 16.0,
+   "rank": 30
   },
   {
    "iata": "WNZ",
@@ -1821,7 +1945,11 @@
     120.85,
     27.91
    ],
-   "province": "浙江"
+   "province": "浙江",
+   "paxYear": 2025,
+   "pax": 1305.9,
+   "cargo": 12.9,
+   "rank": 35
   },
   {
    "iata": "WUX",
@@ -1870,7 +1998,11 @@
     120.43,
     31.5
    ],
-   "province": "江苏"
+   "province": "江苏",
+   "paxYear": 2025,
+   "pax": 1096.8,
+   "cargo": 19.7,
+   "rank": 40
   },
   {
    "iata": "NTG",
@@ -1925,7 +2057,11 @@
     120.98,
     31.98
    ],
-   "province": "江苏"
+   "province": "江苏",
+   "paxYear": 2025,
+   "pax": 416.2,
+   "cargo": 7.1,
+   "rank": 53
   },
   {
    "iata": "HAK",
@@ -1987,7 +2123,11 @@
     110.46,
     19.94
    ],
-   "province": "海南"
+   "province": "海南",
+   "paxYear": 2025,
+   "pax": 2685.1,
+   "cargo": 21.6,
+   "rank": 20
   },
   {
    "iata": "SYX",
@@ -2054,7 +2194,11 @@
     109.51,
     18.3
    ],
-   "province": "海南"
+   "province": "海南",
+   "paxYear": 2025,
+   "pax": 2268.6,
+   "cargo": 11.7,
+   "rank": 24
   },
   {
    "iata": "NNG",
@@ -2105,7 +2249,11 @@
     108.17,
     22.61
    ],
-   "province": "广西"
+   "province": "广西",
+   "paxYear": 2025,
+   "pax": 1350.2,
+   "cargo": 18.7,
+   "rank": 33
   },
   {
    "iata": "KWL",
@@ -2149,7 +2297,11 @@
     110.04,
     25.22
    ],
-   "province": "广西"
+   "province": "广西",
+   "paxYear": 2025,
+   "pax": 650.4,
+   "cargo": 1.4,
+   "rank": 48
   },
   {
    "iata": "KWE",
@@ -2217,7 +2369,11 @@
     106.8,
     26.54
    ],
-   "province": "贵州"
+   "province": "贵州",
+   "paxYear": 2025,
+   "pax": 2273.2,
+   "cargo": 11.9,
+   "rank": 23
   },
   {
    "iata": "ZUH",
@@ -2256,7 +2412,11 @@
     113.38,
     22.01
    ],
-   "province": "广东"
+   "province": "广东",
+   "paxYear": 2025,
+   "pax": 1325.3,
+   "cargo": 4.0,
+   "rank": 34
   },
   {
    "iata": "SWA",
@@ -2296,7 +2456,11 @@
     116.51,
     23.43
    ],
-   "province": "广东"
+   "province": "广东",
+   "paxYear": 2025,
+   "pax": 1022.9,
+   "cargo": 3.9,
+   "rank": 41
   },
   {
    "iata": "LHW",
@@ -2367,7 +2531,11 @@
     103.62,
     36.51
    ],
-   "province": "甘肃"
+   "province": "甘肃",
+   "paxYear": 2025,
+   "pax": 1773.5,
+   "cargo": 8.6,
+   "rank": 29
   },
   {
    "iata": "INC",
@@ -2417,7 +2585,11 @@
     106.0,
     38.32
    ],
-   "province": "宁夏"
+   "province": "宁夏",
+   "paxYear": 2025,
+   "pax": 986.1,
+   "cargo": 5.0,
+   "rank": 42
   },
   {
    "iata": "XNN",
@@ -2469,7 +2641,11 @@
     102.04,
     36.53
    ],
-   "province": "青海"
+   "province": "青海",
+   "paxYear": 2025,
+   "pax": 787.8,
+   "cargo": 4.0,
+   "rank": 46
   },
   {
    "iata": "LXA",
@@ -2536,7 +2712,11 @@
     90.91,
     29.3
    ],
-   "province": "西藏"
+   "province": "西藏",
+   "paxYear": 2025,
+   "pax": 628.5,
+   "cargo": 5.0,
+   "rank": 49
   },
   {
    "iata": "KHG",
@@ -2581,7 +2761,11 @@
     75.98,
     39.54
    ],
-   "province": "新疆"
+   "province": "新疆",
+   "paxYear": 2025,
+   "pax": 523.3,
+   "cargo": 2.5,
+   "rank": 50
   },
   {
    "iata": "HET",
@@ -2642,7 +2826,11 @@
     111.82,
     40.85
    ],
-   "province": "内蒙古"
+   "province": "内蒙古",
+   "paxYear": 2025,
+   "pax": 1272.3,
+   "cargo": 6.0,
+   "rank": 36
   },
   {
    "iata": "JJN",
@@ -2682,7 +2870,11 @@
     118.59,
     24.8
    ],
-   "province": "福建"
+   "province": "福建",
+   "paxYear": 2025,
+   "pax": 885.2,
+   "cargo": 7.4,
+   "rank": 43
   },
   {
    "iata": "JHG",
@@ -2737,7 +2929,11 @@
     100.76,
     21.98
    ],
-   "province": "云南"
+   "province": "云南",
+   "paxYear": 2025,
+   "pax": 771.2,
+   "cargo": 2.6,
+   "rank": 47
   },
   {
    "iata": "LJG",
@@ -2782,7 +2978,11 @@
     100.25,
     26.68
    ],
-   "province": "云南"
+   "province": "云南",
+   "paxYear": 2025,
+   "pax": 863.1,
+   "cargo": 1.7,
+   "rank": 44
   },
   {
    "iata": "JZH",
@@ -2826,7 +3026,11 @@
     103.68,
     32.85
    ],
-   "province": "四川"
+   "province": "四川",
+   "paxYear": 2025,
+   "pax": 3.2,
+   "cargo": 0.0,
+   "rank": 246
   },
   {
    "iata": "YIN",
@@ -2866,7 +3070,11 @@
     81.33,
     43.95
    ],
-   "province": "新疆"
+   "province": "新疆",
+   "paxYear": 2025,
+   "pax": 345.5,
+   "cargo": 1.0,
+   "rank": 57
   },
   {
    "iata": "CGO",
@@ -2922,7 +3130,11 @@
    "coord": [
     113.84,
     34.52
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 2919.2,
+   "cargo": 103.3,
+   "rank": 17
   },
   {
    "iata": "LYA",
@@ -2960,7 +3172,11 @@
    "coord": [
     112.46,
     34.68
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 95.5,
+   "cargo": 0.1,
+   "rank": 112
   },
   {
    "iata": "NNY",
@@ -3000,7 +3216,11 @@
    "coord": [
     112.61,
     32.97
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 103.7,
+   "cargo": 0.1,
+   "rank": 107
   },
   {
    "iata": "ANY",
@@ -3038,7 +3258,11 @@
    "coord": [
     114.42,
     36.05
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 19.3,
+   "cargo": 0.0,
+   "rank": 197
   },
   {
    "iata": "KRL",
@@ -3076,7 +3300,11 @@
    "coord": [
     86.17,
     41.7
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 295.9,
+   "cargo": 0.9,
+   "rank": 66
   },
   {
    "iata": "AKU",
@@ -3120,7 +3348,11 @@
    "coord": [
     80.29,
     41.15
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 277.9,
+   "cargo": 1.1,
+   "rank": 71
   },
   {
    "iata": "HTN",
@@ -3159,7 +3391,11 @@
    "coord": [
     79.85,
     37.04
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 193.9,
+   "cargo": 1.0,
+   "rank": 82
   },
   {
    "iata": "KRY",
@@ -3198,7 +3434,11 @@
    "coord": [
     85.02,
     45.34
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 72.2,
+   "cargo": 0.1,
+   "rank": 130
   },
   {
    "iata": "HMI",
@@ -3237,7 +3477,11 @@
    "coord": [
     93.64,
     42.83
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 108.6,
+   "cargo": 0.1,
+   "rank": 105
   },
   {
    "iata": "KCA",
@@ -3275,7 +3519,11 @@
    "coord": [
     82.85,
     41.26
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 91.3,
+   "cargo": 0.1,
+   "rank": 115
   },
   {
    "iata": "BPX",
@@ -3330,7 +3578,11 @@
    "coord": [
     97.1,
     30.55
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 46.9,
+   "cargo": 0.1,
+   "rank": 151
   },
   {
    "iata": "LZY",
@@ -3377,7 +3629,11 @@
    "coord": [
     94.33,
     29.3
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 96.8,
+   "cargo": 0.4,
+   "rank": 110
   },
   {
    "iata": "NGQ",
@@ -3420,7 +3676,11 @@
    "coord": [
     80.06,
     32.1
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 19.2,
+   "cargo": 0.0,
+   "rank": 198
   },
   {
    "iata": "DDR",
@@ -3463,7 +3723,11 @@
    "coord": [
     89.29,
     29.4
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 12.6,
+   "cargo": 0.0,
+   "rank": 212
   },
   {
    "iata": "GOQ",
@@ -3501,7 +3765,11 @@
    "coord": [
     94.77,
     36.42
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 36.2,
+   "cargo": 0.1,
+   "rank": 163
   },
   {
    "iata": "YUS",
@@ -3540,7 +3808,11 @@
    "coord": [
     97.03,
     32.85
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 40.6,
+   "cargo": 0.1,
+   "rank": 158
   },
   {
    "iata": "DNH",
@@ -3586,7 +3858,11 @@
    "coord": [
     94.81,
     40.19
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 128.5,
+   "cargo": 0.2,
+   "rank": 94
   },
   {
    "iata": "JGN",
@@ -3624,7 +3900,11 @@
    "coord": [
     98.35,
     39.83
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 128.1,
+   "cargo": 0.3,
+   "rank": 95
   },
   {
    "iata": "IQN",
@@ -3663,7 +3943,11 @@
    "coord": [
     107.64,
     35.78
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 60.7,
+   "cargo": 0.0,
+   "rank": 136
   },
   {
    "iata": "HZG",
@@ -3701,7 +3985,11 @@
    "coord": [
     107.24,
     33.14
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 54.6,
+   "cargo": 0.1,
+   "rank": 143
   },
   {
    "iata": "ENY",
@@ -3739,7 +4027,11 @@
    "coord": [
     109.6,
     36.5
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 64.5,
+   "cargo": 0.0,
+   "rank": 132
   },
   {
    "iata": "UYN",
@@ -3784,7 +4076,11 @@
    "coord": [
     109.74,
     38.27
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 310.6,
+   "cargo": 1.7,
+   "rank": 64
   },
   {
    "iata": "ZHY",
@@ -3822,7 +4118,11 @@
    "coord": [
     105.65,
     37.52
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 33.0,
+   "cargo": 0.2,
+   "rank": 169
   },
   {
    "iata": "GYU",
@@ -3860,7 +4160,11 @@
    "coord": [
     106.24,
     36.02
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 12.8,
+   "cargo": 0.0,
+   "rank": 209
   },
   {
    "iata": "BAV",
@@ -3906,7 +4210,11 @@
    "coord": [
     110.01,
     40.56
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 196.5,
+   "cargo": 0.4,
+   "rank": 80
   },
   {
    "iata": "DSN",
@@ -3945,7 +4253,11 @@
    "coord": [
     109.87,
     39.5
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 320.1,
+   "cargo": 1.3,
+   "rank": 62
   },
   {
    "iata": "HLD",
@@ -3990,7 +4302,11 @@
    "coord": [
     119.82,
     49.21
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 323.9,
+   "cargo": 0.6,
+   "rank": 61
   },
   {
    "iata": "NZH",
@@ -4029,7 +4345,11 @@
    "coord": [
     117.38,
     49.57
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 34.7,
+   "cargo": 0.0,
+   "rank": 165
   },
   {
    "iata": "CIF",
@@ -4073,7 +4393,11 @@
    "coord": [
     118.91,
     42.15
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 190.0,
+   "cargo": 0.2,
+   "rank": 83
   },
   {
    "iata": "TGO",
@@ -4113,7 +4437,11 @@
    "coord": [
     122.25,
     43.56
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 135.7,
+   "cargo": 0.2,
+   "rank": 92
   },
   {
    "iata": "XIL",
@@ -4151,7 +4479,11 @@
    "coord": [
     116.08,
     43.91
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 118.6,
+   "cargo": 0.1,
+   "rank": 99
   },
   {
    "iata": "HLH",
@@ -4189,7 +4521,11 @@
    "coord": [
     121.99,
     46.18
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 110.7,
+   "cargo": 0.1,
+   "rank": 104
   },
   {
    "iata": "JNZ",
@@ -4227,7 +4563,11 @@
    "coord": [
     121.33,
     40.88
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 28.5,
+   "cargo": 0.1,
+   "rank": 178
   },
   {
    "iata": "DDG",
@@ -4266,7 +4606,11 @@
    "coord": [
     119.28,
     40.05
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 9.5,
+   "cargo": 0.0,
+   "rank": 224
   },
   {
    "iata": "YKH",
@@ -4304,7 +4648,11 @@
    "coord": [
     122.22,
     40.54
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 15.8,
+   "cargo": 0.1,
+   "rank": 205
   },
   {
    "iata": "YNJ",
@@ -4343,7 +4691,11 @@
    "coord": [
     129.45,
     42.88
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 138.4,
+   "cargo": 0.3,
+   "rank": 91
   },
   {
    "iata": "NBS",
@@ -4388,7 +4740,11 @@
    "coord": [
     127.53,
     42.06
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 63.4,
+   "cargo": 0.0,
+   "rank": 133
   },
   {
    "iata": "MDG",
@@ -4426,7 +4782,11 @@
    "coord": [
     129.57,
     44.53
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 22.1,
+   "cargo": 0.0,
+   "rank": 186
   },
   {
    "iata": "JMU",
@@ -4465,7 +4825,11 @@
    "coord": [
     130.44,
     46.84
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 87.6,
+   "cargo": 0.1,
+   "rank": 120
   },
   {
    "iata": "HEK",
@@ -4504,7 +4868,11 @@
    "coord": [
     127.32,
     50.24
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 34.5,
+   "cargo": 0.0,
+   "rank": 166
   },
   {
    "iata": "OHE",
@@ -4542,7 +4910,11 @@
    "coord": [
     122.45,
     52.97
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 27.1,
+   "cargo": 0.0,
+   "rank": 180
   },
   {
    "iata": "DQA",
@@ -4585,7 +4957,11 @@
    "coord": [
     125.22,
     46.71
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 90.0,
+   "cargo": 0.2,
+   "rank": 116
   },
   {
    "iata": "BPE",
@@ -4623,7 +4999,11 @@
    "coord": [
     119.19,
     39.69
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 29.3,
+   "cargo": 0.0,
+   "rank": 177
   },
   {
    "iata": "TVS",
@@ -4661,7 +5041,11 @@
    "coord": [
     118.0,
     39.72
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 65.3,
+   "cargo": 0.1,
+   "rank": 131
   },
   {
    "iata": "ZQZ",
@@ -4705,7 +5089,11 @@
    "coord": [
     114.94,
     40.62
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 19.5,
+   "cargo": 0.0,
+   "rank": 194
   },
   {
    "iata": "DAT",
@@ -4751,7 +5139,11 @@
    "coord": [
     113.48,
     40.06
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 95.1,
+   "cargo": 0.2,
+   "rank": 114
   },
   {
    "iata": "YCU",
@@ -4796,7 +5188,11 @@
    "coord": [
     110.99,
     35.15
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 287.3,
+   "cargo": 0.9,
+   "rank": 70
   },
   {
    "iata": "CIH",
@@ -4834,7 +5230,11 @@
    "coord": [
     113.06,
     36.31
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 85.1,
+   "cargo": 0.2,
+   "rank": 121
   },
   {
    "iata": "LFQ",
@@ -4872,7 +5272,11 @@
    "coord": [
     111.55,
     36.23
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 89.0,
+   "cargo": 0.2,
+   "rank": 118
   },
   {
    "iata": "WEH",
@@ -4910,7 +5314,11 @@
    "coord": [
     122.23,
     37.31
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 290.8,
+   "cargo": 2.9,
+   "rank": 68
   },
   {
    "iata": "LYI",
@@ -4950,7 +5358,11 @@
    "coord": [
     118.41,
     35.05
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 246.7,
+   "cargo": 0.8,
+   "rank": 72
   },
   {
    "iata": "RIZ",
@@ -4988,7 +5400,11 @@
    "coord": [
     119.22,
     35.42
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 78.4,
+   "cargo": 0.2,
+   "rank": 126
   },
   {
    "iata": "JNG",
@@ -5026,7 +5442,11 @@
    "coord": [
     116.84,
     35.57
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 150.4,
+   "cargo": 0.3,
+   "rank": 87
   },
   {
    "iata": "CZX",
@@ -5064,7 +5484,11 @@
    "coord": [
     119.78,
     31.92
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 513.9,
+   "cargo": 2.3,
+   "rank": 51
   },
   {
    "iata": "XUZ",
@@ -5110,7 +5534,11 @@
    "coord": [
     117.56,
     34.06
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 408.3,
+   "cargo": 1.8,
+   "rank": 54
   },
   {
    "iata": "YTY",
@@ -5153,7 +5581,11 @@
    "coord": [
     119.72,
     32.56
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 416.4,
+   "cargo": 1.5,
+   "rank": 52
   },
   {
    "iata": "HIA",
@@ -5193,7 +5625,11 @@
    "coord": [
     119.18,
     33.58
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 200.8,
+   "cargo": 1.0,
+   "rank": 79
   },
   {
    "iata": "YNZ",
@@ -5239,7 +5675,11 @@
    "coord": [
     120.15,
     33.41
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 203.5,
+   "cargo": 0.8,
+   "rank": 78
   },
   {
    "iata": "LYG",
@@ -5277,7 +5717,11 @@
    "coord": [
     119.34,
     34.61
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 174.7,
+   "cargo": 0.3,
+   "rank": 85
   },
   {
    "iata": "YIW",
@@ -5317,7 +5761,11 @@
    "coord": [
     120.03,
     29.34
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 368.5,
+   "cargo": 2.4,
+   "rank": 56
   },
   {
    "iata": "HSN",
@@ -5354,7 +5802,11 @@
    "coord": [
     122.36,
     29.93
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 288.8,
+   "cargo": 0.5,
+   "rank": 69
   },
   {
    "iata": "HYN",
@@ -5392,7 +5844,11 @@
    "coord": [
     121.43,
     28.56
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 244.7,
+   "cargo": 1.3,
+   "rank": 73
   },
   {
    "iata": "FUG",
@@ -5431,7 +5887,11 @@
    "coord": [
     115.82,
     32.92
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 102.2,
+   "cargo": 0.1,
+   "rank": 108
   },
   {
    "iata": "HKG",
@@ -5548,7 +6008,11 @@
    "coord": [
     109.98,
     27.44
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 41.7,
+   "cargo": 0.0,
+   "rank": 157
   },
   {
    "iata": "ZHA",
@@ -5586,7 +6050,11 @@
    "coord": [
     110.36,
     21.21
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 312.2,
+   "cargo": 1.2,
+   "rank": 63
   },
   {
    "iata": "MXZ",
@@ -5632,7 +6100,11 @@
    "coord": [
     116.1,
     24.27
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 12.6,
+   "cargo": 0.0,
+   "rank": 211
   },
   {
    "iata": "BHY",
@@ -5672,7 +6144,11 @@
    "coord": [
     109.29,
     21.54
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 295.6,
+   "cargo": 0.5,
+   "rank": 67
   },
   {
    "iata": "LZH",
@@ -5711,7 +6187,11 @@
    "coord": [
     109.61,
     24.21
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 121.0,
+   "cargo": 0.5,
+   "rank": 98
   },
   {
    "iata": "BAR",
@@ -5749,7 +6229,11 @@
    "coord": [
     110.46,
     19.14
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 84.9,
+   "cargo": 0.3,
+   "rank": 122
   },
   {
    "iata": "WXN",
@@ -5793,7 +6277,11 @@
    "coord": [
     108.44,
     30.73
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 89.2,
+   "cargo": 0.1,
+   "rank": 117
   },
   {
    "iata": "JIQ",
@@ -5832,7 +6320,11 @@
    "coord": [
     108.75,
     29.47
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 9.8,
+   "cargo": 0.0,
+   "rank": 223
   },
   {
    "iata": "MIG",
@@ -5876,7 +6368,11 @@
    "coord": [
     104.68,
     31.42
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 328.6,
+   "cargo": 0.7,
+   "rank": 60
   },
   {
    "iata": "YBP",
@@ -5914,7 +6410,11 @@
    "coord": [
     104.61,
     28.75
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 209.2,
+   "cargo": 0.8,
+   "rank": 76
   },
   {
    "iata": "LZO",
@@ -5952,7 +6452,11 @@
    "coord": [
     105.37,
     29.16
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 238.2,
+   "cargo": 0.7,
+   "rank": 74
   },
   {
    "iata": "XIC",
@@ -5990,7 +6494,11 @@
    "coord": [
     102.19,
     27.98
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 95.5,
+   "cargo": 0.1,
+   "rank": 111
   },
   {
    "iata": "PZI",
@@ -6028,7 +6536,11 @@
    "coord": [
     101.81,
     26.53
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 16.7,
+   "cargo": 0.0,
+   "rank": 203
   },
   {
    "iata": "GYS",
@@ -6066,7 +6578,11 @@
    "coord": [
     105.69,
     32.43
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 59.5,
+   "cargo": 0.0,
+   "rank": 138
   },
   {
    "iata": "DAX",
@@ -6104,7 +6620,11 @@
    "coord": [
     107.6,
     31.2
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 114.3,
+   "cargo": 0.1,
+   "rank": 102
   },
   {
    "iata": "DCY",
@@ -6141,7 +6661,11 @@
    "coord": [
     100.06,
     29.28
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 9.0,
+   "cargo": 0.0,
+   "rank": 227
   },
   {
    "iata": "TEN",
@@ -6187,7 +6711,11 @@
    "coord": [
     109.23,
     27.92
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 60.5,
+   "cargo": 0.0,
+   "rank": 137
   },
   {
    "iata": "ACX",
@@ -6227,7 +6755,11 @@
    "coord": [
     104.9,
     25.08
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 146.6,
+   "cargo": 0.3,
+   "rank": 88
   },
   {
    "iata": "ZYI",
@@ -6266,7 +6798,11 @@
    "coord": [
     107.24,
     27.83
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 138.9,
+   "cargo": 0.1,
+   "rank": 90
   },
   {
    "iata": "BFJ",
@@ -6312,7 +6848,11 @@
    "coord": [
     105.42,
     27.19
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 9.3,
+   "cargo": 0.0,
+   "rank": 226
   },
   {
    "iata": "DLU",
@@ -6355,7 +6895,11 @@
    "coord": [
     100.32,
     25.65
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 375.0,
+   "cargo": 1.2,
+   "rank": 55
   },
   {
    "iata": "LUM",
@@ -6393,7 +6937,11 @@
    "coord": [
     98.53,
     24.41
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 307.5,
+   "cargo": 1.6,
+   "rank": 65
   },
   {
    "iata": "TCZ",
@@ -6436,7 +6984,11 @@
    "coord": [
     98.51,
     24.96
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 84.2,
+   "cargo": 0.2,
+   "rank": 123
   },
   {
    "iata": "DIG",
@@ -6482,7 +7034,11 @@
    "coord": [
     99.66,
     27.83
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 42.8,
+   "cargo": 0.2,
+   "rank": 156
   },
   {
    "iata": "ZAT",
@@ -6520,7 +7076,11 @@
    "coord": [
     103.73,
     27.34
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 45.5,
+   "cargo": 0.2,
+   "rank": 153
   },
   {
    "iata": "WNH",
@@ -6558,7 +7118,11 @@
    "coord": [
     104.25,
     23.57
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 19.4,
+   "cargo": 0.0,
+   "rank": 196
   },
   {
    "iata": "BSD",
@@ -6605,7 +7169,11 @@
    "coord": [
     99.16,
     25.11
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 47.4,
+   "cargo": 0.2,
+   "rank": 149
   },
   {
    "iata": "TXN",
@@ -6643,7 +7211,11 @@
    "coord": [
     118.26,
     29.74
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 31.8,
+   "cargo": 0.1,
+   "rank": 173
   },
   {
    "iata": "AQG",
@@ -6682,7 +7254,11 @@
    "coord": [
     117.05,
     30.58
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 33.1,
+   "cargo": 0.0,
+   "rank": 168
   },
   {
    "iata": "JUH",
@@ -6720,7 +7296,11 @@
    "coord": [
     117.74,
     30.66
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 32.4,
+   "cargo": 0.1,
+   "rank": 171
   },
   {
    "iata": "WUS",
@@ -6759,7 +7339,11 @@
    "coord": [
     118.0,
     27.72
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 31.9,
+   "cargo": 0.0,
+   "rank": 172
   },
   {
    "iata": "KOW",
@@ -6798,7 +7382,11 @@
    "coord": [
     114.8,
     25.85
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 223.6,
+   "cargo": 0.8,
+   "rank": 75
   },
   {
    "iata": "JDZ",
@@ -6836,7 +7424,11 @@
    "coord": [
     117.27,
     29.2
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 33.1,
+   "cargo": 0.0,
+   "rank": 167
   },
   {
    "iata": "JIU",
@@ -6874,7 +7466,10 @@
    "coord": [
     116.2,
     29.6
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 38.2,
+   "rank": 161
   },
   {
    "iata": "YIH",
@@ -6913,7 +7508,11 @@
    "coord": [
     111.48,
     30.54
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 340.6,
+   "cargo": 1.3,
+   "rank": 58
   },
   {
    "iata": "XFN",
@@ -6952,7 +7551,11 @@
    "coord": [
     112.27,
     32.08
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 190.0,
+   "cargo": 0.3,
+   "rank": 84
   },
   {
    "iata": "ENH",
@@ -6992,7 +7595,11 @@
    "coord": [
     109.48,
     30.34
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 194.8,
+   "cargo": 0.2,
+   "rank": 81
   },
   {
    "iata": "WDS",
@@ -7030,7 +7637,11 @@
    "coord": [
     110.66,
     32.4
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 153.4,
+   "cargo": 0.3,
+   "rank": 86
   },
   {
    "iata": "DYX",
@@ -7074,7 +7685,11 @@
    "coord": [
     110.45,
     29.11
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 206.3,
+   "cargo": 0.0,
+   "rank": 77
   },
   {
    "iata": "CGD",
@@ -7113,7 +7728,10 @@
    "coord": [
     111.64,
     28.92
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 78.3,
+   "rank": 127
   },
   {
    "iata": "MFM",
@@ -7575,7 +8193,11 @@
     114.35,
     36.55
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 95.2,
+   "cargo": 0.1,
+   "rank": 113
   },
   {
    "iata": "CDE",
@@ -7613,7 +8235,11 @@
     117.9,
     40.7
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 11.5,
+   "cargo": 0.0,
+   "rank": 216
   },
   {
    "iata": "XNT",
@@ -7651,7 +8277,11 @@
     114.5,
     36.9
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 15.4,
+   "cargo": 0.0,
+   "rank": 206
   },
   {
    "iata": "WUT",
@@ -7689,7 +8319,11 @@
     112.7,
     38.5
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 51.9,
+   "cargo": 0.0,
+   "rank": 145
   },
   {
    "iata": "LLV",
@@ -7727,7 +8361,11 @@
     111.15,
     37.55
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 57.5,
+   "cargo": 0.1,
+   "rank": 140
   },
   {
    "iata": "SZH",
@@ -7763,7 +8401,11 @@
    "coord": [
     112.7,
     39.3
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 19.6,
+   "cargo": 0.0,
+   "rank": 192
   },
   {
    "iata": "NZL",
@@ -7801,7 +8443,11 @@
     122.77,
     47.99
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 18.5,
+   "cargo": 0.0,
+   "rank": 201
   },
   {
    "iata": "YIE",
@@ -7839,7 +8485,11 @@
     119.93,
     47.28
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 6.7,
+   "cargo": 0.0,
+   "rank": 231
   },
   {
    "iata": "HUO",
@@ -7875,7 +8525,11 @@
    "coord": [
     119.63,
     45.52
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 17.0,
+   "cargo": 0.0,
+   "rank": 202
   },
   {
    "iata": "ERL",
@@ -7913,7 +8567,11 @@
     111.97,
     43.65
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 32.8,
+   "cargo": 0.0,
+   "rank": 170
   },
   {
    "iata": "UCB",
@@ -7951,7 +8609,11 @@
     113.1,
     40.98
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 10.7,
+   "cargo": 0.0,
+   "rank": 220
   },
   {
    "iata": "RLK",
@@ -7989,7 +8651,11 @@
     107.45,
     40.75
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 36.7,
+   "cargo": 0.1,
+   "rank": 162
   },
   {
    "iata": "WUA",
@@ -8027,7 +8693,11 @@
     106.79,
     39.69
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 77.1,
+   "cargo": 0.1,
+   "rank": 128
   },
   {
    "iata": "AXF",
@@ -8063,7 +8733,11 @@
    "coord": [
     105.68,
     38.83
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 10.9,
+   "cargo": 0.0,
+   "rank": 219
   },
   {
    "iata": "BHT",
@@ -8099,7 +8773,10 @@
    "coord": [
     100.99,
     39.22
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 0.4,
+   "rank": 263
   },
   {
    "iata": "EJN",
@@ -8137,7 +8814,10 @@
     101.05,
     41.95
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 0.4,
+   "rank": 262
   },
   {
    "iata": "AOG",
@@ -8175,7 +8855,10 @@
     122.55,
     41.1
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 13.0,
+   "rank": 208
   },
   {
    "iata": "CHG",
@@ -8213,7 +8896,11 @@
     120.4,
     41.55
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 5.1,
+   "cargo": 0.0,
+   "rank": 238
   },
   {
    "iata": "CNI",
@@ -8251,7 +8938,10 @@
     122.6,
     39.25
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 0.2,
+   "rank": 264
   },
   {
    "iata": "TNH",
@@ -8289,7 +8979,11 @@
     125.7,
     41.7
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 19.8,
+   "cargo": 0.0,
+   "rank": 190
   },
   {
    "iata": "YSQ",
@@ -8325,7 +9019,11 @@
    "coord": [
     124.8,
     45.15
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 15.8,
+   "cargo": 0.0,
+   "rank": 204
   },
   {
    "iata": "",
@@ -8439,7 +9137,11 @@
     134.3,
     47.85
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 8.6,
+   "cargo": 0.0,
+   "rank": 228
   },
   {
    "iata": "JSJ",
@@ -8477,7 +9179,10 @@
     132.85,
     47.35
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 8.6,
+   "rank": 229
   },
   {
    "iata": "HSF",
@@ -8515,7 +9220,11 @@
     130.9,
     44.2
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 5.0,
+   "cargo": 0.0,
+   "rank": 239
   },
   {
    "iata": "DTU",
@@ -8551,7 +9260,10 @@
    "coord": [
     126.15,
     48.55
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 4.4,
+   "rank": 242
   },
   {
    "iata": "JGD",
@@ -8589,7 +9301,11 @@
     124.1,
     50.35
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 23.6,
+   "cargo": 0.0,
+   "rank": 184
   },
   {
    "iata": "NDG",
@@ -8627,7 +9343,11 @@
     123.9,
     47.25
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 59.1,
+   "cargo": 0.1,
+   "rank": 139
   },
   {
    "iata": "JXA",
@@ -8665,7 +9385,11 @@
     130.95,
     45.35
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 43.8,
+   "cargo": 0.1,
+   "rank": 155
   },
   {
    "iata": "LDS",
@@ -8703,7 +9427,11 @@
     128.85,
     47.75
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 26.9,
+   "cargo": 0.0,
+   "rank": 181
   },
   {
    "iata": "LIJ",
@@ -8739,7 +9467,11 @@
    "coord": [
     119.85,
     28.45
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 14.6,
+   "cargo": 0.0,
+   "rank": 207
   },
   {
    "iata": "JUZ",
@@ -8777,7 +9509,11 @@
     118.85,
     28.95
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 111.1,
+   "cargo": 0.1,
+   "rank": 103
   },
   {
    "iata": "WHA",
@@ -8813,7 +9549,11 @@
    "coord": [
     118.55,
     31.05
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 100.8,
+   "cargo": 7.1,
+   "rank": 109
   },
   {
    "iata": "BZJ",
@@ -8851,7 +9591,11 @@
     115.75,
     33.3
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 3.7,
+   "cargo": 0.0,
+   "rank": 245
   },
   {
    "iata": "BFY",
@@ -8927,7 +9671,9 @@
     116.6,
     25.55
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "rank": 267
   },
   {
    "iata": "SQJ",
@@ -8965,7 +9711,11 @@
     117.8,
     26.4
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 39.0,
+   "cargo": 0.1,
+   "rank": 159
   },
   {
    "iata": "YIC",
@@ -9003,7 +9753,11 @@
     114.35,
     27.8
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 47.8,
+   "cargo": 0.0,
+   "rank": 148
   },
   {
    "iata": "JGS",
@@ -9041,7 +9795,11 @@
     114.85,
     26.85
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 72.3,
+   "cargo": 0.1,
+   "rank": 129
   },
   {
    "iata": "JRJ",
@@ -9077,7 +9835,10 @@
    "coord": [
     116.0,
     25.9
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 4.3,
+   "rank": 243
   },
   {
    "iata": "SQD",
@@ -9113,7 +9874,11 @@
    "coord": [
     118.0,
     28.45
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 83.4,
+   "cargo": 0.0,
+   "rank": 125
   },
   {
    "iata": "WEF",
@@ -9151,7 +9916,11 @@
     119.2,
     36.7
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 46.9,
+   "cargo": 1.7,
+   "rank": 150
   },
   {
    "iata": "DOY",
@@ -9189,7 +9958,11 @@
     118.8,
     37.5
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 130.1,
+   "cargo": 0.1,
+   "rank": 93
   },
   {
    "iata": "HZA",
@@ -9225,7 +9998,11 @@
    "coord": [
     115.65,
     35.1
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 83.8,
+   "cargo": 0.2,
+   "rank": 124
   },
   {
    "iata": "XAI",
@@ -9263,7 +10040,10 @@
     114.15,
     32.45
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 30.4,
+   "rank": 175
   },
   {
    "iata": "EHU",
@@ -9306,7 +10086,11 @@
     115.0,
     30.4
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 26.2,
+   "cargo": 114.6,
+   "rank": 182
   },
   {
    "iata": "SHS",
@@ -9342,7 +10126,11 @@
    "coord": [
     112.3,
     30.35
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 125.1,
+   "cargo": 0.1,
+   "rank": 96
   },
   {
    "iata": "HPG",
@@ -9378,7 +10166,10 @@
    "coord": [
     110.65,
     31.6
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 0.7,
+   "rank": 258
   },
   {
    "iata": "WGN",
@@ -9414,7 +10205,10 @@
    "coord": [
     110.6,
     26.7
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 19.5,
+   "rank": 193
   },
   {
    "iata": "YYA",
@@ -9450,7 +10244,11 @@
    "coord": [
     113.25,
     29.35
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 31.7,
+   "cargo": 0.0,
+   "rank": 174
   },
   {
    "iata": "HNY",
@@ -9488,7 +10286,11 @@
     112.6,
     26.75
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 114.5,
+   "cargo": 0.0,
+   "rank": 101
   },
   {
    "iata": "LLF",
@@ -9526,7 +10328,11 @@
     111.6,
     26.35
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 18.7,
+   "cargo": 0.0,
+   "rank": 199
   },
   {
    "iata": "DXJ",
@@ -9562,7 +10368,11 @@
    "coord": [
     109.5,
     28.35
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 36.1,
+   "cargo": 0.0,
+   "rank": 164
   },
   {
    "iata": "FUO",
@@ -9600,7 +10410,10 @@
     113.0,
     23.2
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 146.0,
+   "rank": 89
   },
   {
    "iata": "HUZ",
@@ -9638,7 +10451,11 @@
     114.65,
     23.05
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 336.5,
+   "cargo": 1.2,
+   "rank": 59
   },
   {
    "iata": "YLX",
@@ -9674,7 +10491,11 @@
    "coord": [
     110.05,
     22.4
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 24.2,
+   "cargo": 0.0,
+   "rank": 183
   },
   {
    "iata": "AEB",
@@ -9712,7 +10533,11 @@
     106.9,
     23.75
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 2.3,
+   "cargo": 0.0,
+   "rank": 249
   },
   {
    "iata": "HCJ",
@@ -9750,7 +10575,10 @@
     108.05,
     24.75
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 0.2,
+   "rank": 265
   },
   {
    "iata": "WUZ",
@@ -9786,7 +10614,11 @@
    "coord": [
     111.25,
     23.5
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 12.3,
+   "cargo": 0.0,
+   "rank": 213
   },
   {
    "iata": "XYI",
@@ -9824,7 +10656,11 @@
     112.34,
     16.83
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 5.8,
+   "cargo": 0.0,
+   "rank": 236
   },
   {
    "iata": "WSK",
@@ -9860,7 +10696,11 @@
    "coord": [
     109.85,
     30.9
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 3.1,
+   "cargo": 0.0,
+   "rank": 247
   },
   {
    "iata": "CQW",
@@ -9898,7 +10738,11 @@
     107.75,
     29.35
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 1.0,
+   "cargo": 0.0,
+   "rank": 254
   },
   {
    "iata": "NAO",
@@ -9936,7 +10780,11 @@
     106.15,
     30.75
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 107.3,
+   "cargo": 0.2,
+   "rank": 106
   },
   {
    "iata": "BZX",
@@ -9974,7 +10822,11 @@
     106.75,
     31.75
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 56.4,
+   "cargo": 0.0,
+   "rank": 142
   },
   {
    "iata": "AVJ",
@@ -10012,7 +10864,10 @@
     102.35,
     32.8
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 2.8,
+   "rank": 248
   },
   {
    "iata": "KGT",
@@ -10050,7 +10905,10 @@
     101.75,
     30.15
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 0.6,
+   "rank": 259
   },
   {
    "iata": "LZG",
@@ -10088,7 +10946,10 @@
     106.0,
     31.55
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 21.3,
+   "rank": 188
   },
   {
    "iata": "GZG",
@@ -10126,7 +10987,11 @@
     100.15,
     31.85
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 5.4,
+   "cargo": 0.0,
+   "rank": 237
   },
   {
    "iata": "WMT",
@@ -10162,7 +11027,11 @@
    "coord": [
     106.35,
     27.8
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 122.2,
+   "cargo": 0.2,
+   "rank": 97
   },
   {
    "iata": "LPF",
@@ -10198,7 +11067,11 @@
    "coord": [
     104.85,
     26.55
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 6.1,
+   "cargo": 0.0,
+   "rank": 235
   },
   {
    "iata": "AVA",
@@ -10236,7 +11109,11 @@
     105.9,
     26.25
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 6.6,
+   "cargo": 0.0,
+   "rank": 232
   },
   {
    "iata": "HZH",
@@ -10274,7 +11151,9 @@
     109.1,
     26.2
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "rank": 268
   },
   {
    "iata": "LLB",
@@ -10312,7 +11191,11 @@
     107.9,
     25.4
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 6.6,
+   "cargo": 0.0,
+   "rank": 233
   },
   {
    "iata": "KJH",
@@ -10350,7 +11233,10 @@
     107.9,
     26.9
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 1.4,
+   "rank": 252
   },
   {
    "iata": "",
@@ -10464,7 +11350,11 @@
     101.0,
     22.8
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 18.6,
+   "cargo": 0.1,
+   "rank": 200
   },
   {
    "iata": "JMJ",
@@ -10500,7 +11390,11 @@
    "coord": [
     100.15,
     22.35
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 11.4,
+   "cargo": 0.1,
+   "rank": 217
   },
   {
    "iata": "LNJ",
@@ -10538,7 +11432,11 @@
     100.1,
     23.75
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 19.7,
+   "cargo": 0.1,
+   "rank": 191
   },
   {
    "iata": "CWJ",
@@ -10576,7 +11474,11 @@
     99.35,
     23.2
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 12.6,
+   "cargo": 0.1,
+   "rank": 210
   },
   {
    "iata": "NLH",
@@ -10612,7 +11514,11 @@
    "coord": [
     100.75,
     27.7
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 0.8,
+   "cargo": 0.0,
+   "rank": 256
   },
   {
    "iata": "",
@@ -10762,7 +11668,11 @@
    "coord": [
     108.95,
     32.7
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 47.9,
+   "cargo": 0.1,
+   "rank": 147
   },
   {
    "iata": "THQ",
@@ -10800,7 +11710,10 @@
     105.85,
     34.6
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 2.1,
+   "rank": 250
   },
   {
    "iata": "JIC",
@@ -10838,7 +11751,11 @@
     102.6,
     38.45
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 23.2,
+   "cargo": 0.0,
+   "rank": 185
   },
   {
    "iata": "YZY",
@@ -10876,7 +11793,11 @@
     100.55,
     38.95
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 29.8,
+   "cargo": 0.0,
+   "rank": 176
   },
   {
    "iata": "GXH",
@@ -10912,7 +11833,11 @@
    "coord": [
     102.85,
     35.0
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 11.2,
+   "cargo": 0.0,
+   "rank": 218
   },
   {
    "iata": "LNL",
@@ -10948,7 +11873,11 @@
    "coord": [
     105.75,
     33.75
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 38.9,
+   "cargo": 0.0,
+   "rank": 160
   },
   {
    "iata": "HXD",
@@ -10986,7 +11915,11 @@
     97.35,
     37.35
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 4.7,
+   "cargo": 0.0,
+   "rank": 241
   },
   {
    "iata": "HTT",
@@ -11024,7 +11957,11 @@
     92.1,
     38.35
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 7.6,
+   "cargo": 0.1,
+   "rank": 230
   },
   {
    "iata": "GMQ",
@@ -11062,7 +11999,11 @@
     100.25,
     34.45
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 10.6,
+   "cargo": 0.0,
+   "rank": 221
   },
   {
    "iata": "HBQ",
@@ -11098,7 +12039,11 @@
    "coord": [
     100.9,
     38.1
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 1.0,
+   "cargo": 0.0,
+   "rank": 255
   },
   {
    "iata": "AAT",
@@ -11136,7 +12081,11 @@
     88.83,
     47.75
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 117.5,
+   "cargo": 0.0,
+   "rank": 100
   },
   {
    "iata": "TCG",
@@ -11174,7 +12123,11 @@
     83.0,
     46.72
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 61.2,
+   "cargo": 0.0,
+   "rank": 135
   },
   {
    "iata": "BPL",
@@ -11212,7 +12165,11 @@
     82.07,
     44.9
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 56.9,
+   "cargo": 0.0,
+   "rank": 141
   },
   {
    "iata": "KJI",
@@ -11250,7 +12207,11 @@
     87.05,
     48.35
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 4.3,
+   "cargo": 0.0,
+   "rank": 244
   },
   {
    "iata": "FYN",
@@ -11288,7 +12249,11 @@
     89.35,
     46.98
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 9.4,
+   "cargo": 0.0,
+   "rank": 225
   },
   {
    "iata": "NLT",
@@ -11326,7 +12291,11 @@
     83.45,
     43.45
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 4.9,
+   "cargo": 0.0,
+   "rank": 240
   },
   {
    "iata": "ZFL",
@@ -11362,7 +12331,11 @@
    "coord": [
     81.1,
     42.85
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 11.7,
+   "cargo": 0.0,
+   "rank": 214
   },
   {
    "iata": "SHF",
@@ -11400,7 +12373,11 @@
     86.0,
     44.3
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 62.8,
+   "cargo": 0.1,
+   "rank": 134
   },
   {
    "iata": "TLQ",
@@ -11438,7 +12415,11 @@
     89.2,
     42.93
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 88.7,
+   "cargo": 0.0,
+   "rank": 119
   },
   {
    "iata": "QSZ",
@@ -11476,7 +12457,11 @@
     77.25,
     38.4
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 52.2,
+   "cargo": 0.1,
+   "rank": 144
   },
   {
    "iata": "RQA",
@@ -11514,7 +12499,11 @@
     88.15,
     39.0
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 11.7,
+   "cargo": 0.0,
+   "rank": 215
   },
   {
    "iata": "TWC",
@@ -11552,7 +12541,11 @@
     79.1,
     39.85
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 45.2,
+   "cargo": 0.0,
+   "rank": 154
   },
   {
    "iata": "ACF",
@@ -11588,7 +12581,11 @@
    "coord": [
     81.25,
     40.55
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 51.1,
+   "cargo": 0.1,
+   "rank": 146
   },
   {
    "iata": "YTW",
@@ -11626,7 +12623,11 @@
     81.65,
     36.85
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 19.5,
+   "cargo": 0.0,
+   "rank": 195
   },
   {
    "iata": "HQL",
@@ -11664,7 +12665,11 @@
     75.2,
     37.75
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 1.6,
+   "cargo": 0.0,
+   "rank": 251
   },
   {
    "iata": "IQM",
@@ -11702,7 +12707,11 @@
     85.55,
     38.1
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 10.1,
+   "cargo": 0.0,
+   "rank": 222
   },
   {
    "iata": "HJB",
@@ -11740,7 +12749,10 @@
     84.15,
     42.75
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 0.0,
+   "rank": 266
   },
   {
    "iata": "JBK",
@@ -11776,7 +12788,11 @@
    "coord": [
     89.55,
     44.1
-   ]
+   ],
+   "paxYear": 2025,
+   "pax": 28.2,
+   "cargo": 0.0,
+   "rank": 179
   },
   {
    "iata": "DHH",
@@ -11814,7 +12830,11 @@
     93.0,
     43.6
    ],
-   "approx": true
+   "approx": true,
+   "paxYear": 2025,
+   "pax": 6.2,
+   "cargo": 0.0,
+   "rank": 234
   },
   {
    "iata": "TNN",
@@ -12156,5 +13176,7 @@
     23.37
    ]
   }
- ]
+ ],
+ "paxSource": "https://www.caac.gov.cn/xxgk/fdzdgknr/tjsj/ndjcscgb/art/2026/art_912805555.html",
+ "paxNote": "pax = 年旅客吞吐量(万人次),cargo = 年货邮吞吐量(万吨),rank = 全国旅客吞吐量名次;取自中国民用航空局《中国民用航空局《2025年全国民用运输机场生产统计公报》》"
 }

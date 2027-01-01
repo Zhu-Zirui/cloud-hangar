@@ -223,7 +223,7 @@ export function render(container) {
     const a = data.byId.get(p.id);
     const spec = (k, v) => `<span class="gz-k">${k}</span><b>${v}</b>`;
     host.querySelector('#gz-facts').innerHTML = `
-      <p class="gz-line"><span class="gz-k">图中机型</span><b>${esc(a.cn)}</b>${p.livery ? `<span class="gz-livery">彩绘:${esc(p.livery)}</span>` : ''}<span class="v-chip">${CLS_CN[groups[p.group].cls] || ''}</span></p>
+      <p class="gz-line"><span class="gz-k">图中机型</span><b>${esc(a.cn)}</b>${p.an ? `<span class="gz-livery">航司:${esc(p.an)}</span>` : ''}${p.livery ? `<span class="gz-livery">彩绘:${esc(p.livery)}</span>` : ''}<span class="v-chip">${CLS_CN[groups[p.group].cls] || ''}</span></p>
       <p class="gz-specs">${spec('机身长', `${a.length.toFixed(1)} m`)}${spec('翼展', `${a.span.toFixed(1)} m`)}${spec('发动机', `${a.engineCount} × ${esc(a.engines)}`)}</p>`;
     host.querySelector('#gz-credit').innerHTML = p.page
       ? `<span>摄影:${esc(p.author) || '见文件页'} · ${esc(p.license)}</span> · <a href="${esc(p.page)}" target="_blank" rel="noopener">维基共享资源原始文件页</a>`
